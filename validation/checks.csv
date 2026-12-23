@@ -1,0 +1,16 @@
+check,source_file,where,item,expected,got,gap,ok
+splits,annual,2013Q4,_market: life lines,495798562.0,495798562.0,0.0,1
+splits,annual,2013Q4,_market: non-life lines,1077239169.0,1001832427.17,-75406741.83000004,0
+splits,annual,2014Q4,_market: life lines,619823611.0,619823611.0,0.0,1
+splits,annual,2014Q4,_market: non-life lines,1215814876.0,1215814876.0,0.0,1
+splits,annual,2015Q4,_market: life lines,717683044.0,717683044.0,0.0,1
+splits,annual,2016Q4,_market: life lines,815167927.0,815167927.0099999,0.009999871253967285,1
+splits,annual,2016Q4,_market: non-life lines,1639711174.0,1639711174.87,0.869999885559082,1
+splits,annual,2021Q4,_market: life lines,1830785995.0,1830785995.0,0.0,1
+splits,annual,2021Q4,_market: non-life lines,3513110188.0,3530675738.95,17565550.94999981,1
+splits,annual,2022Q4,_market: life lines,2166104474.0,2166104474.0,0.0,1
+splits,annual,2022Q4,_market: non-life lines,3866783238.0,3864076489.74,-2706748.260000229,1
+splits,annual,2023Q4,_market: life lines,2600801891.0,2600801891.0000005,4.76837158203125e-07,1
+splits,annual,2023Q4,_market: non-life lines,5039449529.0,4989055033.71,-50394495.28999996,1
+splits,annual,2025Q4,_market: life lines,2938419831.0,2938419831.0,0.0,1
+splits,annual,2025Q4,_market: non-life lines,6663575597.0,6663575597.01,0.010000228881835938,1

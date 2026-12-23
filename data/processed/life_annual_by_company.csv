@@ -1,0 +1,305 @@
+company_id,stream_id,display_name,year,line,gross_premium,net_premium,claims,benefits,risk_loss_ratio,claims_ratio,loss_ratio_basis,benefits_ratio,market_share,rank,printed_share_pct
+picz_general_zm,picz_general_zm,Professional Insurance (PICZ),2013,nl_total,266078074.74,,,,,,,,0.24724724723779687,1.0,24.7
+madison_general_zm,madison_general_zm,Madison General,2013,nl_total,234838138.84,,,,,,,,0.21821821821047932,2.0,21.8
+zsic_general_zm,zsic_general_zm,ZSIC General,2013,nl_total,177744462.89,,,,,,,,0.1651651651653605,3.0,16.5
+nico_general_zm,nico_general_zm,NICO,2013,nl_total,109878395.24,,,,,,,,0.10210210210120915,4.0,10.2
+goldman_general_zm,goldman_general_zm,Goldman,2013,nl_total,72175024.32,,,,,,,,0.06706706706247209,5.0,6.7
+hollard_general_zm,hollard_general_zm,Hollard,2013,nl_total,56016436.79,,,,,,,,0.05205205205250783,6.0,5.2
+diamond_general_zm,diamond_general_zm,Diamond (to 2017),2013,nl_total,54939197.62,,,,,,,,0.051051051050604576,7.0,5.1
+phoenix_general_zm,phoenix_general_zm,Phoenix,2013,nl_total,26930979.23,,,,,,,,0.025025025028996804,8.0,2.5
+mayfair_general_zm,mayfair_general_zm,Mayfair,2013,nl_total,23699261.72,,,,,,,,0.022022022023287038,9.0,2.2
+meanwood_general_zm,meanwood_general_zm,Meanwood (to 2017),2013,nl_total,15081348.37,,,,,,,,0.014014014017353284,10.0,1.4
+african_grey_general_zm,african_grey_general_zm,African Grey,2013,nl_total,14004109.2,,,,,,,,0.013013013015450029,11.0,1.3
+advantage_general_zm,advantage_general_zm,Advantage,2013,nl_total,12926870.03,,,,,,,,0.012012012013546774,12.0,1.2
+a_plus_general_zm,a_plus_general_zm,A-Plus,2013,nl_total,4308956.68,,,,,,,,0.004004004007613018,13.0,0.4
+focus_general_zm,focus_general_zm,Focus General (to 2017),2013,nl_total,4308956.68,,,,,,,,0.004004004007613018,13.0,0.4
+general_alliance_general_zm,general_alliance_general_zm,General Alliance,2013,nl_total,3231717.51,,,,,,,,0.003003003005709764,15.0,0.3
+sanlam_life_zm,sanlam_life_zm,Sanlam Life (formerly African Life),2013,total,165051341.29,,,,,,,,0.3329000000071178,1.0,33.29
+madison_life_zm,madison_life_zm,Madison Life,2013,total,125982414.6,,,,,,,,0.2540999999966539,2.0,25.41
+zsic_life_zm,zsic_life_zm,ZSIC Life,2013,total,102729462.05,,,,,,,,0.20720000001144012,3.0,20.72
+prudential_life_zm,prudential_life_zm,"Prudential Life (formerly Professional Life, PLAL)",2013,total,56620195.78,,,,,,,,0.11420000000149658,4.0,11.42
+absa_life_zm,absa_life_zm,Absa Life (formerly Barclays Life; to 2023),2013,total,33615142.5,,,,,,,,0.06779999999410648,5.0,6.78
+hollard_life_zm,hollard_life_zm,Hollard Life,2013,total,5156305.04,,,,,,,,0.010399999990528411,6.0,1.04
+blue_life_zm,blue_life_zm,Blue Insurance (to 2013),2013,total,4957985.62,,,,,,,,0.010000000000201695,7.0,1.0
+onelife_life_zm,onelife_life_zm,One Life (Metropolitan Life to 2020),2013,total,1685715.11,,,,,,,,0.003399999998455018,8.0,0.34
+picz_general_zm,picz_general_zm,Professional Insurance (PICZ),2014,nl_total,279637421.48,,,,,,,,0.23,1.0,23.0
+zsic_general_zm,zsic_general_zm,ZSIC General,2014,nl_total,206688528.92,,,,,,,,0.16999999999999998,2.0,17.0
+madison_general_zm,madison_general_zm,Madison General,2014,nl_total,194530380.16,,,,,,,,0.16,3.0,16.0
+nico_general_zm,nico_general_zm,NICO,2014,nl_total,170214082.64,,,,,,,,0.13999999999999999,4.0,14.0
+hollard_general_zm,hollard_general_zm,Hollard,2014,nl_total,85107041.32,,,,,,,,0.06999999999999999,5.0,7.0
+goldman_general_zm,goldman_general_zm,Goldman,2014,nl_total,72948892.56,,,,,,,,0.060000000000000005,6.0,6.0
+diamond_general_zm,diamond_general_zm,Diamond (to 2017),2014,nl_total,48632595.04,,,,,,,,0.04,7.0,4.0
+mayfair_general_zm,mayfair_general_zm,Mayfair,2014,nl_total,36474446.28,,,,,,,,0.030000000000000002,8.0,3.0
+african_grey_general_zm,african_grey_general_zm,African Grey,2014,nl_total,24316297.52,,,,,,,,0.02,9.0,2.0
+meanwood_general_zm,meanwood_general_zm,Meanwood (to 2017),2014,nl_total,24316297.52,,,,,,,,0.02,9.0,2.0
+phoenix_general_zm,phoenix_general_zm,Phoenix,2014,nl_total,24316297.52,,,,,,,,0.02,9.0,2.0
+a_plus_general_zm,a_plus_general_zm,A-Plus,2014,nl_total,12158148.76,,,,,,,,0.01,12.0,1.0
+advantage_general_zm,advantage_general_zm,Advantage,2014,nl_total,12158148.76,,,,,,,,0.01,12.0,1.0
+focus_general_zm,focus_general_zm,Focus General (to 2017),2014,nl_total,12158148.76,,,,,,,,0.01,12.0,1.0
+general_alliance_general_zm,general_alliance_general_zm,General Alliance,2014,nl_total,12158148.76,,,,,,,,0.01,12.0,1.0
+sanlam_life_zm,sanlam_life_zm,Sanlam Life (formerly African Life),2014,total,223136499.96,,,,,,,,0.36,1.0,36.0
+madison_life_zm,madison_life_zm,Madison Life,2014,total,130162958.31,,,,,,,,0.21,2.0,21.0
+zsic_life_zm,zsic_life_zm,ZSIC Life,2014,total,130162958.31,,,,,,,,0.21,2.0,21.0
+prudential_life_zm,prudential_life_zm,"Prudential Life (formerly Professional Life, PLAL)",2014,total,92973541.65,,,,,,,,0.15000000000000002,4.0,15.0
+absa_life_zm,absa_life_zm,Absa Life (formerly Barclays Life; to 2023),2014,total,37189416.66,,,,,,,,0.05999999999999999,5.0,6.0
+hollard_life_zm,hollard_life_zm,Hollard Life,2014,total,6198236.11,,,,,,,,0.01,6.0,1.0
+picz_general_zm,picz_general_zm,Professional Insurance (PICZ),2015,nl_total,319443473.41,,,,,,,,0.22977022977138667,1.0,23.0
+nico_general_zm,nico_general_zm,NICO,2015,nl_total,209721584.72,,,,,,,,0.1508491508520682,2.0,15.1
+madison_general_zm,madison_general_zm,Madison General,2015,nl_total,208332700.05,,,,,,,,0.14985014985090434,3.0,15.0
+zsic_general_zm,zsic_general_zm,ZSIC General,2015,nl_total,180555006.71,,,,,,,,0.12987012987078375,4.0,13.0
+hollard_general_zm,hollard_general_zm,Hollard,2015,nl_total,101388580.69,,,,,,,,0.07292707292672082,5.0,7.3
+goldman_general_zm,goldman_general_zm,Goldman,2015,nl_total,81944195.35,,,,,,,,0.05894105893919785,6.0,5.9
+diamond_general_zm,diamond_general_zm,Diamond (to 2017),2015,nl_total,56944271.35,,,,,,,,0.040959040961405034,7.0,4.1
+phoenix_general_zm,phoenix_general_zm,Phoenix,2015,nl_total,44444309.34,,,,,,,,0.031968031965315793,8.0,3.2
+mayfair_general_zm,mayfair_general_zm,Mayfair,2015,nl_total,43055424.68,,,,,,,,0.030969030971344746,9.0,3.1
+meanwood_general_zm,meanwood_general_zm,Meanwood (to 2017),2015,nl_total,41666540.01,,,,,,,,0.029970029970180865,10.0,3.0
+african_grey_general_zm,african_grey_general_zm,African Grey,2015,nl_total,31944347.34,,,,,,,,0.022977022976419383,11.0,2.3
+focus_general_zm,focus_general_zm,Focus General (to 2017),2015,nl_total,30555462.67,,,,,,,,0.021978021975255505,12.0,2.2
+a_plus_general_zm,a_plus_general_zm,A-Plus,2015,nl_total,13888846.67,,,,,,,,0.009990009990060288,13.0,1.0
+advantage_general_zm,advantage_general_zm,Advantage,2015,nl_total,13888846.67,,,,,,,,0.009990009990060288,13.0,1.0
+african_pride_general_zm,african_pride_general_zm,African Pride,2015,nl_total,6944423.33,,,,,,,,0.00499500499143373,15.0,0.5
+general_alliance_general_zm,general_alliance_general_zm,General Alliance,2015,nl_total,5555538.67,,,,,,,,0.003996003997462682,16.0,0.4
+sanlam_life_zm,sanlam_life_zm,Sanlam Life (formerly African Life),2015,total,236835404.52,,,,,,,,0.33,1.0,33.0
+zsic_life_zm,zsic_life_zm,ZSIC Life,2015,total,150713439.24,,,,,,,,0.21000000000000002,2.0,21.0
+madison_life_zm,madison_life_zm,Madison Life,2015,total,136359778.36,,,,,,,,0.19000000000000003,3.0,19.0
+prudential_life_zm,prudential_life_zm,"Prudential Life (formerly Professional Life, PLAL)",2015,total,86121965.28,,,,,,,,0.12,4.0,12.0
+absa_life_zm,absa_life_zm,Absa Life (formerly Barclays Life; to 2023),2015,total,43060982.64,,,,,,,,0.06,5.0,6.0
+onelife_life_zm,onelife_life_zm,One Life (Metropolitan Life to 2020),2015,total,28707321.76,,,,,,,,0.04,6.0,4.0
+liberty_life_zm,liberty_life_zm,Liberty Life,2015,total,21530491.32,,,,,,,,0.03,7.0,3.0
+focus_life_zm,focus_life_zm,Focus Life (to 2017),2015,total,7176830.44,,,,,,,,0.01,8.0,1.0
+hollard_life_zm,hollard_life_zm,Hollard Life,2015,total,7176830.44,,,,,,,,0.01,8.0,1.0
+picz_general_zm,picz_general_zm,Professional Insurance (PICZ),2016,nl_total,349258480.06,,,,,,,,0.21299999999878028,1.0,21.3
+zsic_general_zm,zsic_general_zm,ZSIC General,2016,nl_total,250875809.62,,,,,,,,0.15299999999878028,2.0,15.3
+nico_general_zm,nico_general_zm,NICO,2016,nl_total,234478697.88,,,,,,,,0.14299999999878027,3.0,14.3
+madison_general_zm,madison_general_zm,Madison General,2016,nl_total,213162452.62,,,,,,,,0.13,4.0,13.0
+hollard_general_zm,hollard_general_zm,Hollard,2016,nl_total,127897471.57,,,,,,,,0.07799999999878027,5.0,7.8
+goldman_general_zm,goldman_general_zm,Goldman,2016,nl_total,98382670.44,,,,,,,,0.06,6.0,6.0
+diamond_general_zm,diamond_general_zm,Diamond (to 2017),2016,nl_total,57389891.09,,,,,,,,0.035,7.0,3.5
+mayfair_general_zm,mayfair_general_zm,Mayfair,2016,nl_total,52470757.57,,,,,,,,0.032000000001219726,8.0,3.2
+phoenix_general_zm,phoenix_general_zm,Phoenix,2016,nl_total,49191335.22,,,,,,,,0.03,9.0,3.0
+meanwood_general_zm,meanwood_general_zm,Meanwood (to 2017),2016,nl_total,37713357.0,,,,,,,,0.022999999998780274,10.0,2.3
+african_grey_general_zm,african_grey_general_zm,African Grey,2016,nl_total,34433934.65,,,,,,,,0.020999999997560546,11.0,2.1
+focus_general_zm,focus_general_zm,Focus General (to 2017),2016,nl_total,24595667.61,,,,,,,,0.015,12.0,1.5
+african_pride_general_zm,african_pride_general_zm,African Pride,2016,nl_total,22955956.44,,,,,,,,0.014000000002439455,13.0,1.4
+advantage_general_zm,advantage_general_zm,Advantage,2016,nl_total,18036822.91,,,,,,,,0.010999999997560546,14.0,1.1
+a_plus_general_zm,a_plus_general_zm,A-Plus,2016,nl_total,14757400.57,,,,,,,,0.009000000002439454,15.0,0.9
+general_alliance_general_zm,general_alliance_general_zm,General Alliance,2016,nl_total,14757400.57,,,,,,,,0.009000000002439454,15.0,0.9
+golden_lotus_general_zm,golden_lotus_general_zm,Golden Lotus,2016,nl_total,14757400.57,,,,,,,,0.009000000002439454,15.0,0.9
+innovate_general_zm,innovate_general_zm,Innovate,2016,nl_total,8198555.87,,,,,,,,0.005,18.0,0.5
+acacia_general_zm,acacia_general_zm,Acacia (to 2017),2016,nl_total,4919133.52,,,,,,,,0.0029999999987802726,19.0,0.3
+savenda_general_zm,savenda_general_zm,Savenda,2016,nl_total,4919133.52,,,,,,,,0.0029999999987802726,19.0,0.3
+ultimate_general_zm,ultimate_general_zm,Ultimate (to 2019),2016,nl_total,3279422.35,,,,,,,,0.002000000001219727,21.0,0.2
+veritas_general_zm,veritas_general_zm,Veritas,2016,nl_total,3279422.35,,,,,,,,0.002000000001219727,21.0,0.2
+sanlam_life_zm,sanlam_life_zm,Sanlam Life (formerly African Life),2016,total,236398698.83,,,,,,,,0.29000000000000004,1.0,29.0
+madison_life_zm,madison_life_zm,Madison Life,2016,total,171185264.67,,,,,,,,0.21,2.0,21.0
+zsic_life_zm,zsic_life_zm,ZSIC Life,2016,total,122275189.05,,,,,,,,0.15,3.0,15.0
+prudential_life_zm,prudential_life_zm,"Prudential Life (formerly Professional Life, PLAL)",2016,total,105971830.51,,,,,,,,0.13,4.0,13.0
+onelife_life_zm,onelife_life_zm,One Life (Metropolitan Life to 2020),2016,total,65213434.16,,,,,,,,0.08,5.0,8.0
+absa_life_zm,absa_life_zm,Absa Life (formerly Barclays Life; to 2023),2016,total,40758396.35,,,,,,,,0.05,6.0,5.0
+liberty_life_zm,liberty_life_zm,Liberty Life,2016,total,40758396.35,,,,,,,,0.05,6.0,5.0
+focus_life_zm,focus_life_zm,Focus Life (to 2017),2016,total,16303358.54,,,,,,,,0.02,8.0,2.0
+hollard_life_zm,hollard_life_zm,Hollard Life,2016,total,16303358.54,,,,,,,,0.02,8.0,2.0
+picz_general_zm,picz_general_zm,Professional Insurance (PICZ),2017,nl_total,418775001.97,,,,,,,,0.23253493014120574,1.0,23.3
+madison_general_zm,madison_general_zm,Madison General,2017,nl_total,255219099.91,,,,,,,,0.14171656686548054,2.0,14.2
+zsic_general_zm,zsic_general_zm,ZSIC General,2017,nl_total,249827147.1,,,,,,,,0.13872255489222562,3.0,13.9
+nico_general_zm,nico_general_zm,NICO,2017,nl_total,235448606.25,,,,,,,,0.1307385229505895,4.0,13.1
+hollard_general_zm,hollard_general_zm,Hollard,2017,nl_total,133001502.77,,,,,,,,0.07385229540877156,5.0,7.4
+mayfair_general_zm,mayfair_general_zm,Mayfair,2017,nl_total,100649785.88,,,,,,,,0.055888223552583875,6.0,5.6
+goldman_general_zm,goldman_general_zm,Goldman,2017,nl_total,80879292.22,,,,,,,,0.04491017963769282,7.0,4.5
+phoenix_general_zm,phoenix_general_zm,Phoenix,2017,nl_total,48527575.34,,,,,,,,0.026946107787057885,8.0,2.7
+diamond_general_zm,diamond_general_zm,Diamond (to 2017),2017,nl_total,44932940.12,,,,,,,,0.024950099797484287,9.0,2.5
+meanwood_general_zm,meanwood_general_zm,Meanwood (to 2017),2017,nl_total,43135622.52,,,,,,,,0.023952095808250234,10.0,2.4
+african_grey_general_zm,african_grey_general_zm,African Grey,2017,nl_total,34149034.49,,,,,,,,0.01896207584542173,11.0,1.9
+african_pride_general_zm,african_pride_general_zm,African Pride,2017,nl_total,30554399.29,,,,,,,,0.016966067866953618,12.0,1.7
+advantage_general_zm,advantage_general_zm,Advantage,2017,nl_total,21567811.26,,,,,,,,0.011976047904125117,13.0,1.2
+focus_general_zm,focus_general_zm,Focus General (to 2017),2017,nl_total,21567811.26,,,,,,,,0.011976047904125117,13.0,1.2
+a_plus_general_zm,a_plus_general_zm,A-Plus,2017,nl_total,16175858.45,,,,,,,,0.008982035930870208,15.0,0.9
+general_alliance_general_zm,general_alliance_general_zm,General Alliance,2017,nl_total,16175858.45,,,,,,,,0.008982035930870208,15.0,0.9
+innovate_general_zm,innovate_general_zm,Innovate,2017,nl_total,14378540.84,,,,,,,,0.007984031936083411,17.0,0.8
+golden_lotus_general_zm,golden_lotus_general_zm,Golden Lotus,2017,nl_total,12581223.23,,,,,,,,0.006986027941296614,18.0,0.7
+savenda_general_zm,savenda_general_zm,Savenda,2017,nl_total,10783905.63,,,,,,,,0.0059880239520625584,19.0,0.6
+acacia_general_zm,acacia_general_zm,Acacia (to 2017),2017,nl_total,5391952.82,,,,,,,,0.00299401197880765,20.0,0.3
+ultimate_general_zm,ultimate_general_zm,Ultimate (to 2019),2017,nl_total,3594635.21,,,,,,,,0.001996007984020853,21.0,0.2
+veritas_general_zm,veritas_general_zm,Veritas,2017,nl_total,3594635.21,,,,,,,,0.001996007984020853,21.0,0.2
+sanlam_life_zm,sanlam_life_zm,Sanlam Life (formerly African Life),2017,total,320140598.3,,,,,,,,0.34,1.0,34.0
+madison_life_zm,madison_life_zm,Madison Life,2017,total,150654399.2,,,,,,,,0.15999999999999998,2.0,16.0
+prudential_life_zm,prudential_life_zm,"Prudential Life (formerly Professional Life, PLAL)",2017,total,141238499.25,,,,,,,,0.15,3.0,15.0
+zsic_life_zm,zsic_life_zm,ZSIC Life,2017,total,122406699.35,,,,,,,,0.13,4.0,13.0
+onelife_life_zm,onelife_life_zm,One Life (Metropolitan Life to 2020),2017,total,65911299.65,,,,,,,,0.06999999999999999,5.0,7.0
+absa_life_zm,absa_life_zm,Absa Life (formerly Barclays Life; to 2023),2017,total,56495399.7,,,,,,,,0.060000000000000005,6.0,6.0
+liberty_life_zm,liberty_life_zm,Liberty Life,2017,total,56495399.7,,,,,,,,0.060000000000000005,6.0,6.0
+hollard_life_zm,hollard_life_zm,Hollard Life,2017,total,18831799.9,,,,,,,,0.019999999999999997,8.0,2.0
+focus_life_zm,focus_life_zm,Focus Life (to 2017),2017,total,9415899.95,,,,,,,,0.009999999999999998,9.0,1.0
+picz_general_zm,picz_general_zm,Professional Insurance (PICZ),2019,nl_total,573018202.0,,,,,,,,0.25252525252525254,1.0,25.0
+madison_general_zm,madison_general_zm,Madison General,2019,nl_total,343810921.2,,,,,,,,0.1515151515151515,2.0,15.0
+mayfair_general_zm,mayfair_general_zm,Mayfair,2019,nl_total,275048736.96,,,,,,,,0.1212121212121212,3.0,12.0
+nico_general_zm,nico_general_zm,NICO,2019,nl_total,252128008.88,,,,,,,,0.1111111111111111,4.0,11.0
+zsic_general_zm,zsic_general_zm,ZSIC General,2019,nl_total,252128008.88,,,,,,,,0.1111111111111111,4.0,11.0
+hollard_general_zm,hollard_general_zm,Hollard,2019,nl_total,183365824.64,,,,,,,,0.0808080808080808,6.0,8.0
+goldman_general_zm,goldman_general_zm,Goldman,2019,nl_total,91682912.32,,,,,,,,0.0404040404040404,7.0,4.0
+african_pride_general_zm,african_pride_general_zm,African Pride,2019,nl_total,45841456.16,,,,,,,,0.0202020202020202,8.0,2.0
+golden_lotus_general_zm,golden_lotus_general_zm,Golden Lotus,2019,nl_total,45841456.16,,,,,,,,0.0202020202020202,8.0,2.0
+phoenix_general_zm,phoenix_general_zm,Phoenix,2019,nl_total,45841456.16,,,,,,,,0.0202020202020202,8.0,2.0
+a_plus_general_zm,a_plus_general_zm,A-Plus,2019,nl_total,22920728.08,,,,,,,,0.0101010101010101,11.0,1.0
+advantage_general_zm,advantage_general_zm,Advantage,2019,nl_total,22920728.08,,,,,,,,0.0101010101010101,11.0,1.0
+african_grey_general_zm,african_grey_general_zm,African Grey,2019,nl_total,22920728.08,,,,,,,,0.0101010101010101,11.0,1.0
+general_alliance_general_zm,general_alliance_general_zm,General Alliance,2019,nl_total,22920728.08,,,,,,,,0.0101010101010101,11.0,1.0
+innovate_general_zm,innovate_general_zm,Innovate,2019,nl_total,22920728.08,,,,,,,,0.0101010101010101,11.0,1.0
+savenda_general_zm,savenda_general_zm,Savenda,2019,nl_total,22920728.08,,,,,,,,0.0101010101010101,11.0,1.0
+ultimate_general_zm,ultimate_general_zm,Ultimate (to 2019),2019,nl_total,22920728.08,,,,,,,,0.0101010101010101,11.0,1.0
+sanlam_life_zm,sanlam_life_zm,Sanlam Life (formerly African Life),2019,total,454064270.43,,,,,,,,0.3069306930693069,1.0,31.0
+prudential_life_zm,prudential_life_zm,"Prudential Life (formerly Professional Life, PLAL)",2019,total,249002987.01,,,,,,,,0.1683168316831683,2.0,17.0
+madison_life_zm,madison_life_zm,Madison Life,2019,total,190414048.89,,,,,,,,0.12871287128712872,3.0,13.0
+zsic_life_zm,zsic_life_zm,ZSIC Life,2019,total,161119579.83,,,,,,,,0.10891089108910892,4.0,11.0
+ses_life_zm,ses_life_zm,SES (Specialty Emergency Services),2019,total,146472345.3,,,,,,,,0.09900990099009901,5.0,10.0
+liberty_life_zm,liberty_life_zm,Liberty Life,2019,total,117177876.24,,,,,,,,0.07920792079207921,6.0,8.0
+absa_life_zm,absa_life_zm,Absa Life (formerly Barclays Life; to 2023),2019,total,73236172.65,,,,,,,,0.04950495049504951,7.0,5.0
+onelife_life_zm,onelife_life_zm,One Life (Metropolitan Life to 2020),2019,total,58588938.12,,,,,,,,0.039603960396039604,8.0,4.0
+hollard_life_zm,hollard_life_zm,Hollard Life,2019,total,29294469.06,,,,,,,,0.019801980198019802,9.0,2.0
+picz_general_zm,picz_general_zm,Professional Insurance (PICZ),2020,nl_total,814789088.3,,,,,,,,0.2740274027406608,1.0,27.4
+zsic_general_zm,zsic_general_zm,ZSIC General,2020,nl_total,372899823.62,,,,,,,,0.12541254125314866,2.0,12.54
+madison_general_zm,madison_general_zm,Madison General,2020,nl_total,350894570.87,,,,,,,,0.11801180117903261,3.0,11.8
+nico_general_zm,nico_general_zm,NICO,2020,nl_total,342270890.74,,,,,,,,0.11511151115057797,4.0,11.51
+mayfair_general_zm,mayfair_general_zm,Mayfair,2020,nl_total,309263011.62,,,,,,,,0.10401040104108548,5.0,10.4
+hollard_general_zm,hollard_general_zm,Hollard,2020,nl_total,216484108.13,,,,,,,,0.07280728072741456,6.0,7.28
+goldman_general_zm,goldman_general_zm,Goldman,2020,nl_total,108539422.35,,,,,,,,0.03650365036625409,7.0,3.65
+african_pride_general_zm,african_pride_general_zm,African Pride,2020,nl_total,70178914.17,,,,,,,,0.023602360234461255,8.0,2.36
+swan_general_zm,swan_general_zm,Swan General,2020,nl_total,66610494.81,,,,,,,,0.022402240224078572,9.0,2.24
+phoenix_general_zm,phoenix_general_zm,Phoenix,2020,nl_total,49957871.11,,,,,,,,0.016801680168899723,10.0,1.68
+advantage_general_zm,advantage_general_zm,Advantage,2020,nl_total,45199978.62,,,,,,,,0.015201520151692977,11.0,1.52
+general_alliance_general_zm,general_alliance_general_zm,General Alliance,2020,nl_total,42821032.38,,,,,,,,0.014401440144771191,12.0,1.44
+golden_lotus_general_zm,golden_lotus_general_zm,Golden Lotus,2020,nl_total,41928927.54,,,,,,,,0.01410141014217552,13.0,1.41
+a_plus_general_zm,a_plus_general_zm,A-Plus,2020,nl_total,35981561.93,,,,,,,,0.012101210121507881,14.0,1.21
+savenda_general_zm,savenda_general_zm,Savenda,2020,nl_total,34494720.53,,,,,,,,0.011601160117181765,15.0,1.16
+african_grey_general_zm,african_grey_general_zm,African Grey,2020,nl_total,33007879.12,,,,,,,,0.011101110109492478,16.0,1.11
+innovate_general_zm,innovate_general_zm,Innovate,2020,nl_total,24978935.55,,,,,,,,0.008400840082768276,17.0,0.84
+adelvis_general_zm,adelvis_general_zm,Adelvis,2020,nl_total,7731575.29,,,,,,,,0.0026002600258589787,18.0,0.26
+veritas_general_zm,veritas_general_zm,Veritas,2020,nl_total,5352629.05,,,,,,,,0.0018001800189371912,19.0,0.18
+sanlam_life_zm,sanlam_life_zm,Sanlam Life (formerly African Life),2020,total,486100958.91,,,,,,,,0.3047695230453951,1.0,30.48
+prudential_life_zm,prudential_life_zm,"Prudential Life (formerly Professional Life, PLAL)",2020,total,282283037.16,,,,,,,,0.17698230176704333,2.0,17.7
+ses_life_zm,ses_life_zm,SES (Specialty Emergency Services),2020,total,198076571.84,,,,,,,,0.12418758124137053,3.0,12.42
+madison_life_zm,madison_life_zm,Madison Life,2020,total,195205896.89,,,,,,,,0.12238776122601472,4.0,12.24
+zsic_life_zm,zsic_life_zm,ZSIC Life,2020,total,131732084.01,,,,,,,,0.08259174082587416,5.0,8.26
+liberty_life_zm,liberty_life_zm,Liberty Life,2020,total,122322649.44,,,,,,,,0.07669233076822664,6.0,7.67
+onelife_life_zm,onelife_life_zm,One Life (Metropolitan Life to 2020),2020,total,71766873.86,,,,,,,,0.04499550045286133,7.0,4.5
+absa_life_zm,absa_life_zm,Absa Life (formerly Barclays Life; to 2023),2020,total,64749668.41,,,,,,,,0.040595940404875484,8.0,4.06
+hollard_life_zm,hollard_life_zm,Hollard Life,2020,total,42741160.43,,,,,,,,0.026797320268338688,9.0,2.68
+picz_general_zm,picz_general_zm,Professional Insurance (PICZ),2021,nl_total,1053933056.4,,,,,,,,0.3061224489795918,1.0,30.0
+nico_general_zm,nico_general_zm,NICO,2021,nl_total,456704324.44,,,,,,,,0.13265306122448978,2.0,13.0
+zsic_general_zm,zsic_general_zm,ZSIC General,2021,nl_total,421573222.56,,,,,,,,0.12244897959183673,3.0,12.0
+hollard_general_zm,hollard_general_zm,Hollard,2021,nl_total,281048815.04,,,,,,,,0.08163265306122448,4.0,8.0
+madison_general_zm,madison_general_zm,Madison General,2021,nl_total,281048815.04,,,,,,,,0.08163265306122448,4.0,8.0
+mayfair_general_zm,mayfair_general_zm,Mayfair,2021,nl_total,281048815.04,,,,,,,,0.08163265306122448,4.0,8.0
+african_pride_general_zm,african_pride_general_zm,African Pride,2021,nl_total,105393305.64,,,,,,,,0.030612244897959183,7.0,3.0
+goldman_general_zm,goldman_general_zm,Goldman,2021,nl_total,105393305.64,,,,,,,,0.030612244897959183,7.0,3.0
+swan_general_zm,swan_general_zm,Swan General,2021,nl_total,105393305.64,,,,,,,,0.030612244897959183,7.0,3.0
+golden_lotus_general_zm,golden_lotus_general_zm,Golden Lotus,2021,nl_total,70262203.76,,,,,,,,0.02040816326530612,10.0,2.0
+phoenix_general_zm,phoenix_general_zm,Phoenix,2021,nl_total,70262203.76,,,,,,,,0.02040816326530612,10.0,2.0
+a_plus_general_zm,a_plus_general_zm,A-Plus,2021,nl_total,35131101.88,,,,,,,,0.01020408163265306,12.0,1.0
+advantage_general_zm,advantage_general_zm,Advantage,2021,nl_total,35131101.88,,,,,,,,0.01020408163265306,12.0,1.0
+african_grey_general_zm,african_grey_general_zm,African Grey,2021,nl_total,35131101.88,,,,,,,,0.01020408163265306,12.0,1.0
+general_alliance_general_zm,general_alliance_general_zm,General Alliance,2021,nl_total,35131101.88,,,,,,,,0.01020408163265306,12.0,1.0
+innovate_general_zm,innovate_general_zm,Innovate,2021,nl_total,35131101.88,,,,,,,,0.01020408163265306,12.0,1.0
+savenda_general_zm,savenda_general_zm,Savenda,2021,nl_total,35131101.88,,,,,,,,0.01020408163265306,12.0,1.0
+sanlam_life_zm,sanlam_life_zm,Sanlam Life (formerly African Life),2021,total,457696498.75,,,,,,,,0.25,1.0,25.0
+prudential_life_zm,prudential_life_zm,"Prudential Life (formerly Professional Life, PLAL)",2021,total,384465058.95,,,,,,,,0.21,2.0,21.0
+madison_life_zm,madison_life_zm,Madison Life,2021,total,219694319.4,,,,,,,,0.12000000000000001,3.0,12.0
+ses_life_zm,ses_life_zm,SES (Specialty Emergency Services),2021,total,201386459.45,,,,,,,,0.10999999999999999,4.0,11.0
+zsic_life_zm,zsic_life_zm,ZSIC Life,2021,total,164770739.55,,,,,,,,0.09000000000000001,5.0,9.0
+liberty_life_zm,liberty_life_zm,Liberty Life,2021,total,146462879.6,,,,,,,,0.08,6.0,8.0
+onelife_life_zm,onelife_life_zm,One Life (Metropolitan Life to 2020),2021,total,109847159.7,,,,,,,,0.060000000000000005,7.0,6.0
+absa_life_zm,absa_life_zm,Absa Life (formerly Barclays Life; to 2023),2021,total,91539299.75,,,,,,,,0.05,8.0,5.0
+hollard_life_zm,hollard_life_zm,Hollard Life,2021,total,54923579.85,,,,,,,,0.030000000000000002,9.0,3.0
+picz_general_zm,picz_general_zm,Professional Insurance (PICZ),2022,nl_total,1198702803.78,,,,,,,,0.31313131313131315,1.0,31.0
+zsic_general_zm,zsic_general_zm,ZSIC General,2022,nl_total,580017485.7,,,,,,,,0.15151515151515152,2.0,15.0
+nico_general_zm,nico_general_zm,NICO,2022,nl_total,502681820.94,,,,,,,,0.13131313131313133,3.0,13.0
+hollard_general_zm,hollard_general_zm,Hollard,2022,nl_total,348010491.42,,,,,,,,0.09090909090909091,4.0,9.0
+madison_general_zm,madison_general_zm,Madison General,2022,nl_total,270674826.66,,,,,,,,0.07070707070707072,5.0,7.0
+mayfair_general_zm,mayfair_general_zm,Mayfair,2022,nl_total,154671329.52,,,,,,,,0.04040404040404041,6.0,4.0
+swan_general_zm,swan_general_zm,Swan General,2022,nl_total,154671329.52,,,,,,,,0.04040404040404041,6.0,4.0
+african_pride_general_zm,african_pride_general_zm,African Pride,2022,nl_total,116003497.14,,,,,,,,0.030303030303030304,8.0,3.0
+goldman_general_zm,goldman_general_zm,Goldman,2022,nl_total,116003497.14,,,,,,,,0.030303030303030304,8.0,3.0
+golden_lotus_general_zm,golden_lotus_general_zm,Golden Lotus,2022,nl_total,77335664.76,,,,,,,,0.020202020202020204,10.0,2.0
+a_plus_general_zm,a_plus_general_zm,A-Plus,2022,nl_total,38667832.38,,,,,,,,0.010101010101010102,11.0,1.0
+adelvis_general_zm,adelvis_general_zm,Adelvis,2022,nl_total,38667832.38,,,,,,,,0.010101010101010102,11.0,1.0
+advantage_general_zm,advantage_general_zm,Advantage,2022,nl_total,38667832.38,,,,,,,,0.010101010101010102,11.0,1.0
+african_grey_general_zm,african_grey_general_zm,African Grey,2022,nl_total,38667832.38,,,,,,,,0.010101010101010102,11.0,1.0
+general_alliance_general_zm,general_alliance_general_zm,General Alliance,2022,nl_total,38667832.38,,,,,,,,0.010101010101010102,11.0,1.0
+innovate_general_zm,innovate_general_zm,Innovate,2022,nl_total,38667832.38,,,,,,,,0.010101010101010102,11.0,1.0
+phoenix_general_zm,phoenix_general_zm,Phoenix,2022,nl_total,38667832.38,,,,,,,,0.010101010101010102,11.0,1.0
+savenda_general_zm,savenda_general_zm,Savenda,2022,nl_total,38667832.38,,,,,,,,0.010101010101010102,11.0,1.0
+prudential_life_zm,prudential_life_zm,"Prudential Life (formerly Professional Life, PLAL)",2022,total,606509252.72,,,,,,,,0.28,1.0,28.0
+sanlam_life_zm,sanlam_life_zm,Sanlam Life (formerly African Life),2022,total,389898805.32,,,,,,,,0.18,2.0,18.0
+madison_life_zm,madison_life_zm,Madison Life,2022,total,238271492.14,,,,,,,,0.10999999999999999,3.0,11.0
+onelife_life_zm,onelife_life_zm,One Life (Metropolitan Life to 2020),2022,total,216610447.4,,,,,,,,0.1,4.0,10.0
+zsic_life_zm,zsic_life_zm,ZSIC Life,2022,total,216610447.4,,,,,,,,0.1,4.0,10.0
+ses_life_zm,ses_life_zm,SES (Specialty Emergency Services),2022,total,194949402.66,,,,,,,,0.09,6.0,9.0
+liberty_life_zm,liberty_life_zm,Liberty Life,2022,total,151627313.18,,,,,,,,0.07,7.0,7.0
+absa_life_zm,absa_life_zm,Absa Life (formerly Barclays Life; to 2023),2022,total,86644178.96,,,,,,,,0.039999999999999994,8.0,4.0
+hollard_life_zm,hollard_life_zm,Hollard Life,2022,total,64983134.22,,,,,,,,0.03,9.0,3.0
+picz_general_zm,picz_general_zm,Professional Insurance (PICZ),2023,nl_total,1552150454.93,,,,,,,,0.30799999999899197,1.0,30.8
+zsic_general_zm,zsic_general_zm,ZSIC General,2023,nl_total,826469722.76,,,,,,,,0.1640000000004683,2.0,16.4
+nico_general_zm,nico_general_zm,NICO,2023,nl_total,503944952.9,,,,,,,,0.09999999999980155,3.0,10.0
+hollard_general_zm,hollard_general_zm,Hollard,2023,nl_total,418274310.91,,,,,,,,0.0830000000004306,4.0,8.3
+swan_general_zm,swan_general_zm,Swan General,2023,nl_total,362840366.09,,,,,,,,0.07200000000025399,5.0,7.2
+madison_general_zm,madison_general_zm,Madison General,2023,nl_total,297327522.21,,,,,,,,0.058999999999684485,6.0,5.9
+mayfair_general_zm,mayfair_general_zm,Mayfair,2023,nl_total,226775228.8,,,,,,,,0.04499999999891853,7.0,4.5
+african_pride_general_zm,african_pride_general_zm,African Pride,2023,nl_total,176380733.52,,,,,,,,0.035000000000922724,8.0,3.5
+goldman_general_zm,goldman_general_zm,Goldman,2023,nl_total,141104586.81,,,,,,,,0.027999999999547567,9.0,2.8
+savenda_general_zm,savenda_general_zm,Savenda,2023,nl_total,95749541.05,,,,,,,,0.018999999999763862,10.0,1.9
+golden_lotus_general_zm,golden_lotus_general_zm,Golden Lotus,2023,nl_total,80631192.46,,,,,,,,0.01599999999917451,11.0,1.6
+phoenix_general_zm,phoenix_general_zm,Phoenix,2023,nl_total,65512843.88,,,,,,,,0.013000000000569507,12.0,1.3
+a_plus_general_zm,a_plus_general_zm,A-Plus,2023,nl_total,50394495.29,,,,,,,,0.009999999999980157,13.0,1.0
+advantage_general_zm,advantage_general_zm,Advantage,2023,nl_total,45355045.76,,,,,,,,0.008999999999783705,14.0,0.9
+discover_general_zm,discover_general_zm,Discover,2023,nl_total,40315596.23,,,,,,,,0.007999999999587256,15.0,0.8
+general_alliance_general_zm,general_alliance_general_zm,General Alliance,2023,nl_total,40315596.23,,,,,,,,0.007999999999587256,15.0,0.8
+african_grey_general_zm,african_grey_general_zm,African Grey,2023,nl_total,35276146.7,,,,,,,,0.006999999999390807,17.0,0.7
+adelvis_general_zm,adelvis_general_zm,Adelvis,2023,nl_total,20157798.12,,,,,,,,0.0040000000007858,18.0,0.4
+innovate_general_zm,innovate_general_zm,Innovate,2023,nl_total,20157798.12,,,,,,,,0.0040000000007858,18.0,0.4
+klapton_general_zm,klapton_general_zm,Klapton,2023,nl_total,15118348.59,,,,,,,,0.00300000000058935,20.0,0.3
+veritas_general_zm,veritas_general_zm,Veritas,2023,nl_total,15118348.59,,,,,,,,0.00300000000058935,20.0,0.3
+indigo_general_zm,indigo_general_zm,Indigo,2023,nl_total,10078899.06,,,,,,,,0.0020000000003929,22.0,0.2
+prudential_life_zm,prudential_life_zm,"Prudential Life (formerly Professional Life, PLAL)",2023,total,728224529.48,,,,,,,,0.27944111776361324,1.0,28.0
+sanlam_life_zm,sanlam_life_zm,Sanlam Life (formerly African Life),2023,total,395321887.43,,,,,,,,0.151696606785194,2.0,15.2
+madison_life_zm,madison_life_zm,Madison Life,2023,total,296491415.57,,,,,,,,0.11377245508793618,3.0,11.4
+onelife_life_zm,onelife_life_zm,One Life (Metropolitan Life to 2020),2023,total,275685000.45,,,,,,,,0.10578842315490278,4.0,10.6
+ses_life_zm,ses_life_zm,SES (Specialty Emergency Services),2023,total,262680990.99,,,,,,,,0.10079840319291962,5.0,10.1
+zsic_life_zm,zsic_life_zm,ZSIC Life,2023,total,254878585.32,,,,,,,,0.09780439121803208,6.0,9.8
+liberty_life_zm,liberty_life_zm,Liberty Life,2023,total,200261745.61,,,,,,,,0.07684630738614483,7.0,7.7
+absa_life_zm,absa_life_zm,Absa Life (formerly Barclays Life; to 2023),2023,total,96229669.97,,,,,,,,0.03692614770562865,8.0,3.7
+hollard_life_zm,hollard_life_zm,Hollard Life,2023,total,91028066.19,,,,,,,,0.0349301397223703,9.0,3.5
+best_life_zm,best_life_zm,Best Life,2023,total,5201603.78,,,,,,,,0.0019960079832583503,10.0,0.2
+picz_general_zm,picz_general_zm,Professional Insurance (PICZ),2024,nl_total,1803183119.77,,,,,,,,0.3099219620961415,1.0,27.8
+zsic_general_zm,zsic_general_zm,ZSIC General,2024,nl_total,927536640.75,,,,,,,,0.15942028985606882,2.0,14.3
+nico_general_zm,nico_general_zm,NICO,2024,nl_total,791324966.23,,,,,,,,0.13600891861773115,3.0,12.2
+hollard_general_zm,hollard_general_zm,Hollard,2024,nl_total,518901617.2,,,,,,,,0.08918617614277452,4.0,8.0
+swan_general_zm,swan_general_zm,Swan General,2024,nl_total,460525185.26,,,,,,,,0.07915273132585302,5.0,7.1
+madison_general_zm,madison_general_zm,Madison General,2024,nl_total,428093834.19,,,,,,,,0.07357859531778897,6.0,6.6
+goldman_general_zm,goldman_general_zm,Goldman,2024,nl_total,356744861.82,,,,,,,,0.061315496097298104,7.0,5.5
+mayfair_general_zm,mayfair_general_zm,Mayfair,2024,nl_total,324313510.75,,,,,,,,0.055741360089234075,8.0,5.0
+african_pride_general_zm,african_pride_general_zm,African Pride,2024,nl_total,207560646.88,,,,,,,,0.03567447045710981,9.0,3.2
+prudential_life_zm,prudential_life_zm,"Prudential Life (formerly Professional Life, PLAL)",2024,total,863942345.64,,,,,,,,0.29805615550755943,1.0,27.6
+sanlam_life_zm,sanlam_life_zm,Sanlam Life (formerly African Life),2024,total,532138401.3,,,,,,,,0.18358531317494603,2.0,17.0
+ses_life_zm,ses_life_zm,SES (Specialty Emergency Services),2024,total,353715525.57,,,,,,,,0.12203023758099352,3.0,11.3
+madison_life_zm,madison_life_zm,Madison Life,2024,total,350585299.68,,,,,,,,0.12095032397408208,4.0,11.2
+onelife_life_zm,onelife_life_zm,One Life (Metropolitan Life to 2020),2024,total,281720330.1,,,,,,,,0.09719222462203025,5.0,9.0
+zsic_life_zm,zsic_life_zm,ZSIC Life,2024,total,269199426.54,,,,,,,,0.09287257019438445,6.0,8.6
+liberty_life_zm,liberty_life_zm,Liberty Life,2024,total,247287845.31,,,,,,,,0.08531317494600432,7.0,7.9
+picz_general_zm,picz_general_zm,Professional Insurance (PICZ),2025,nl_total,1846422587.79,,,,,,,,0.3103448275862069,1.0,27.0
+zsic_general_zm,zsic_general_zm,ZSIC General,2025,nl_total,889018283.01,,,,,,,,0.14942528735632185,2.0,13.0
+nico_general_zm,nico_general_zm,NICO,2025,nl_total,752246239.47,,,,,,,,0.12643678160919541,3.0,11.0
+hollard_general_zm,hollard_general_zm,Hollard,2025,nl_total,615474195.93,,,,,,,,0.10344827586206896,4.0,9.0
+goldman_general_zm,goldman_general_zm,Goldman,2025,nl_total,547088174.16,,,,,,,,0.09195402298850575,5.0,8.0
+madison_general_zm,madison_general_zm,Madison General,2025,nl_total,410316130.62,,,,,,,,0.06896551724137931,6.0,6.0
+mayfair_general_zm,mayfair_general_zm,Mayfair,2025,nl_total,341930108.85,,,,,,,,0.0574712643678161,7.0,5.0
+swan_general_zm,swan_general_zm,Swan General,2025,nl_total,341930108.85,,,,,,,,0.0574712643678161,7.0,5.0
+african_pride_general_zm,african_pride_general_zm,African Pride,2025,nl_total,205158065.31,,,,,,,,0.034482758620689655,9.0,3.0
+prudential_life_zm,prudential_life_zm,"Prudential Life (formerly Professional Life, PLAL)",2025,total,1012936265.04,,,,,,,,0.27999999999999997,1.0,28.0
+sanlam_life_zm,sanlam_life_zm,Sanlam Life (formerly African Life),2025,total,542644427.7,,,,,,,,0.15000000000000002,2.0,15.0
+madison_life_zm,madison_life_zm,Madison Life,2025,total,434115542.16,,,,,,,,0.12000000000000001,3.0,12.0
+onelife_life_zm,onelife_life_zm,One Life (Metropolitan Life to 2020),2025,total,397939246.98,,,,,,,,0.11,4.0,11.0
+ses_life_zm,ses_life_zm,SES (Specialty Emergency Services),2025,total,397939246.98,,,,,,,,0.11,4.0,11.0
+liberty_life_zm,liberty_life_zm,Liberty Life,2025,total,289410361.44,,,,,,,,0.08,6.0,8.0
+zsic_life_zm,zsic_life_zm,ZSIC Life,2025,total,289410361.44,,,,,,,,0.08,6.0,8.0
+hollard_life_zm,hollard_life_zm,Hollard Life,2025,total,217057771.08,,,,,,,,0.060000000000000005,8.0,6.0
+best_life_zm,best_life_zm,Best Life,2025,total,36176295.18,,,,,,,,0.01,9.0,1.0

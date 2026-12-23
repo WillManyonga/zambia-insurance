@@ -1,0 +1,40 @@
+order,pattern,company_id,valid_from,valid_to,notes
+10,^SANLAM LIFE ZM$,sanlam_life_zm,,,ids are resolved in tools/build_figures.py
+20,^MADISON LIFE ZM$,madison_life_zm,,,ids are resolved in tools/build_figures.py
+30,^ZSIC LIFE ZM$,zsic_life_zm,,,ids are resolved in tools/build_figures.py
+40,^PRUDENTIAL LIFE ZM$,prudential_life_zm,,,ids are resolved in tools/build_figures.py
+50,^ABSA LIFE ZM$,absa_life_zm,,,ids are resolved in tools/build_figures.py
+60,^HOLLARD LIFE ZM$,hollard_life_zm,,,ids are resolved in tools/build_figures.py
+70,^ONELIFE LIFE ZM$,onelife_life_zm,,,ids are resolved in tools/build_figures.py
+80,^LIBERTY LIFE ZM$,liberty_life_zm,,,ids are resolved in tools/build_figures.py
+90,^SES LIFE ZM$,ses_life_zm,,,ids are resolved in tools/build_figures.py
+100,^FOCUS LIFE ZM$,focus_life_zm,,,ids are resolved in tools/build_figures.py
+110,^BLUE LIFE ZM$,blue_life_zm,,,ids are resolved in tools/build_figures.py
+120,^BEST LIFE ZM$,best_life_zm,,,ids are resolved in tools/build_figures.py
+130,^PICZ GENERAL ZM$,picz_general_zm,,,ids are resolved in tools/build_figures.py
+140,^ZSIC GENERAL ZM$,zsic_general_zm,,,ids are resolved in tools/build_figures.py
+150,^NICO GENERAL ZM$,nico_general_zm,,,ids are resolved in tools/build_figures.py
+160,^MADISON GENERAL ZM$,madison_general_zm,,,ids are resolved in tools/build_figures.py
+170,^HOLLARD GENERAL ZM$,hollard_general_zm,,,ids are resolved in tools/build_figures.py
+180,^SWAN GENERAL ZM$,swan_general_zm,,,ids are resolved in tools/build_figures.py
+190,^GOLDMAN GENERAL ZM$,goldman_general_zm,,,ids are resolved in tools/build_figures.py
+200,^MAYFAIR GENERAL ZM$,mayfair_general_zm,,,ids are resolved in tools/build_figures.py
+210,^AFRICAN PRIDE GENERAL ZM$,african_pride_general_zm,,,ids are resolved in tools/build_figures.py
+220,^GOLDEN LOTUS GENERAL ZM$,golden_lotus_general_zm,,,ids are resolved in tools/build_figures.py
+230,^DIAMOND GENERAL ZM$,diamond_general_zm,,,ids are resolved in tools/build_figures.py
+240,^PHOENIX GENERAL ZM$,phoenix_general_zm,,,ids are resolved in tools/build_figures.py
+250,^MEANWOOD GENERAL ZM$,meanwood_general_zm,,,ids are resolved in tools/build_figures.py
+260,^AFRICAN GREY GENERAL ZM$,african_grey_general_zm,,,ids are resolved in tools/build_figures.py
+270,^ADVANTAGE GENERAL ZM$,advantage_general_zm,,,ids are resolved in tools/build_figures.py
+280,^A PLUS GENERAL ZM$,a_plus_general_zm,,,ids are resolved in tools/build_figures.py
+290,^GENERAL ALLIANCE GENERAL ZM$,general_alliance_general_zm,,,ids are resolved in tools/build_figures.py
+300,^FOCUS GENERAL ZM$,focus_general_zm,,,ids are resolved in tools/build_figures.py
+310,^INNOVATE GENERAL ZM$,innovate_general_zm,,,ids are resolved in tools/build_figures.py
+320,^SAVENDA GENERAL ZM$,savenda_general_zm,,,ids are resolved in tools/build_figures.py
+330,^ACACIA GENERAL ZM$,acacia_general_zm,,,ids are resolved in tools/build_figures.py
+340,^ULTIMATE GENERAL ZM$,ultimate_general_zm,,,ids are resolved in tools/build_figures.py
+350,^VERITAS GENERAL ZM$,veritas_general_zm,,,ids are resolved in tools/build_figures.py
+360,^ADELVIS GENERAL ZM$,adelvis_general_zm,,,ids are resolved in tools/build_figures.py
+370,^DISCOVER GENERAL ZM$,discover_general_zm,,,ids are resolved in tools/build_figures.py
+380,^KLAPTON GENERAL ZM$,klapton_general_zm,,,ids are resolved in tools/build_figures.py
+390,^INDIGO GENERAL ZM$,indigo_general_zm,,,ids are resolved in tools/build_figures.py

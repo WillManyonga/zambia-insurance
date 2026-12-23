@@ -1,0 +1,95 @@
+source_file,year,quarter,where,title,rows_read,table_key,layout
+data/raw/annual_report_2013.pdf,2013,4,32,Market share chart,15,market_share_chart,figures
+data/raw/annual_report_2013.pdf,2013,4,32,Market share chart: printed share x market premium,15,market_share_chart_printed_share_x_marke,figures
+data/raw/annual_report_2013.pdf,2013,4,37,Market share chart,8,market_share_chart,figures
+data/raw/annual_report_2013.pdf,2013,4,37,Market share chart: printed share x market premium,8,market_share_chart_printed_share_x_marke,figures
+data/raw/annual_report_2014.pdf,2013,4,23,Premium per class of business: printed share x market,5,premium_per_class_of_business_printed_sh,figures
+data/raw/annual_report_2014.pdf,2013,4,24,Statement of comprehensive income / financial position,10,statement_of_comprehensive_income_financ,figures
+data/raw/annual_report_2014.pdf,2013,4,26,Premium per class of business: printed share x market,3,premium_per_class_of_business_printed_sh,figures
+data/raw/annual_report_2014.pdf,2013,4,26,Statement of comprehensive income / financial position,10,statement_of_comprehensive_income_financ,figures
+data/raw/annual_report_2014.pdf,2014,4,23,Premium per class of business: printed share x market,8,premium_per_class_of_business_printed_sh,figures
+data/raw/annual_report_2014.pdf,2014,4,24,Statement of comprehensive income / financial position,10,statement_of_comprehensive_income_financ,figures
+data/raw/annual_report_2014.pdf,2014,4,26,Premium per class of business: printed share x market,3,premium_per_class_of_business_printed_sh,figures
+data/raw/annual_report_2014.pdf,2014,4,26,Statement of comprehensive income / financial position,10,statement_of_comprehensive_income_financ,figures
+data/raw/annual_report_2014.pdf,2014,4,27,Market share chart,21,market_share_chart,figures
+data/raw/annual_report_2014.pdf,2014,4,27,Market share chart: printed share x market premium,21,market_share_chart_printed_share_x_marke,figures
+data/raw/annual_report_2015.pdf,2015,4,24,Market share chart,25,market_share_chart,figures
+data/raw/annual_report_2015.pdf,2015,4,24,Market share chart: printed share x market premium,25,market_share_chart_printed_share_x_marke,figures
+data/raw/annual_report_2016.pdf,2015,4,43,Statement of comprehensive income / financial position,10,statement_of_comprehensive_income_financ,figures
+data/raw/annual_report_2016.pdf,2015,4,46,Statement of comprehensive income / financial position,9,statement_of_comprehensive_income_financ,figures
+data/raw/annual_report_2016.pdf,2015,4,47,Premium per class of business: printed share x market,3,premium_per_class_of_business_printed_sh,figures
+data/raw/annual_report_2016.pdf,2016,4,43,Performance per class of business,41,performance_per_class_of_business,figures
+data/raw/annual_report_2016.pdf,2016,4,43,Statement of comprehensive income / financial position,10,statement_of_comprehensive_income_financ,figures
+data/raw/annual_report_2016.pdf,2016,4,48,Performance per class of business,25,performance_per_class_of_business,figures
+data/raw/annual_report_2016.pdf,2016,4,51,Market share chart,22,market_share_chart,figures
+data/raw/annual_report_2016.pdf,2016,4,51,Market share chart: printed share x market premium,22,market_share_chart_printed_share_x_marke,figures
+data/raw/annual_report_2016.pdf,2016,4,52,Market share chart,9,market_share_chart,figures
+data/raw/annual_report_2016.pdf,2016,4,52,Market share chart: printed share x market premium,9,market_share_chart_printed_share_x_marke,figures
+data/raw/annual_report_2017.pdf,2016,4,46,Statement of comprehensive income / financial position,9,statement_of_comprehensive_income_financ,figures
+data/raw/annual_report_2017.pdf,2017,4,43,Statement of comprehensive income / financial position,10,statement_of_comprehensive_income_financ,figures
+data/raw/annual_report_2017.pdf,2017,4,46,Statement of comprehensive income / financial position,9,statement_of_comprehensive_income_financ,figures
+data/raw/annual_report_2017.pdf,2017,4,50,Market share chart,9,market_share_chart,figures
+data/raw/annual_report_2017.pdf,2017,4,50,Market share chart: printed share x market premium,9,market_share_chart_printed_share_x_marke,figures
+data/raw/annual_report_2017.pdf,2017,4,51,Market share chart,22,market_share_chart,figures
+data/raw/annual_report_2017.pdf,2017,4,51,Market share chart: printed share x market premium,22,market_share_chart_printed_share_x_marke,figures
+data/raw/annual_report_2019.md,2018,4,13.3,Statement of comprehensive income / financial position,19,statement_of_comprehensive_income_financ,figures
+data/raw/annual_report_2019.md,2019,4,fig 11,Market share chart,17,market_share_chart,figures
+data/raw/annual_report_2019.md,2019,4,fig 11,Market share chart: printed share x market premium,17,market_share_chart_printed_share_x_marke,figures
+data/raw/annual_report_2019.md,2019,4,fig 12,Market share chart,9,market_share_chart,figures
+data/raw/annual_report_2019.md,2019,4,fig 12,Market share chart: printed share x market premium,9,market_share_chart_printed_share_x_marke,figures
+data/raw/annual_report_2020.pdf,2019,4,51,Statement of comprehensive income / financial position,10,statement_of_comprehensive_income_financ,figures
+data/raw/annual_report_2020.pdf,2019,4,54,Statement of comprehensive income / financial position,9,statement_of_comprehensive_income_financ,figures
+data/raw/annual_report_2020.pdf,2020,4,57,Market share chart,19,market_share_chart,figures
+data/raw/annual_report_2020.pdf,2020,4,57,Market share chart: printed share x market premium,19,market_share_chart_printed_share_x_marke,figures
+data/raw/annual_report_2020.pdf,2020,4,58,Market share chart,9,market_share_chart,figures
+data/raw/annual_report_2020.pdf,2020,4,58,Market share chart: printed share x market premium,9,market_share_chart_printed_share_x_marke,figures
+data/raw/annual_report_2021.pdf,2020,4,66,Statement of comprehensive income / financial position,11,statement_of_comprehensive_income_financ,figures
+data/raw/annual_report_2021.pdf,2020,4,71,Statement of comprehensive income / financial position,10,statement_of_comprehensive_income_financ,figures
+data/raw/annual_report_2021.pdf,2021,4,65,Premium per class of business: printed share x market,9,premium_per_class_of_business_printed_sh,figures
+data/raw/annual_report_2021.pdf,2021,4,70,Premium per class of business: printed share x market,5,premium_per_class_of_business_printed_sh,figures
+data/raw/annual_report_2021.pdf,2021,4,71,Statement of comprehensive income / financial position,10,statement_of_comprehensive_income_financ,figures
+data/raw/annual_report_2021.pdf,2021,4,78,Market share chart,17,market_share_chart,figures
+data/raw/annual_report_2021.pdf,2021,4,78,Market share chart: printed share x market premium,17,market_share_chart_printed_share_x_marke,figures
+data/raw/annual_report_2021.pdf,2021,4,79,Market share chart,9,market_share_chart,figures
+data/raw/annual_report_2021.pdf,2021,4,79,Market share chart: printed share x market premium,9,market_share_chart_printed_share_x_marke,figures
+data/raw/annual_report_2022.pdf,2021,4,87,Statement of comprehensive income / financial position,11,statement_of_comprehensive_income_financ,figures
+data/raw/annual_report_2022.pdf,2022,4,84,Market share chart,18,market_share_chart,figures
+data/raw/annual_report_2022.pdf,2022,4,84,Market share chart: printed share x market premium,18,market_share_chart_printed_share_x_marke,figures
+data/raw/annual_report_2022.pdf,2022,4,85,Market share chart,9,market_share_chart,figures
+data/raw/annual_report_2022.pdf,2022,4,85,Market share chart: printed share x market premium,9,market_share_chart_printed_share_x_marke,figures
+data/raw/annual_report_2022.pdf,2022,4,86,Premium per class of business: printed share x market,9,premium_per_class_of_business_printed_sh,figures
+data/raw/annual_report_2022.pdf,2022,4,87,Statement of comprehensive income / financial position,11,statement_of_comprehensive_income_financ,figures
+data/raw/annual_report_2022.pdf,2022,4,90,Premium per class of business: printed share x market,5,premium_per_class_of_business_printed_sh,figures
+data/raw/annual_report_2023.pdf,2022,4,85,Statement of comprehensive income / financial position,10,statement_of_comprehensive_income_financ,figures
+data/raw/annual_report_2023.pdf,2023,4,76,Market share chart,22,market_share_chart,figures
+data/raw/annual_report_2023.pdf,2023,4,76,Market share chart: printed share x market premium,22,market_share_chart_printed_share_x_marke,figures
+data/raw/annual_report_2023.pdf,2023,4,77,Market share chart,10,market_share_chart,figures
+data/raw/annual_report_2023.pdf,2023,4,77,Market share chart: printed share x market premium,10,market_share_chart_printed_share_x_marke,figures
+data/raw/annual_report_2023.pdf,2023,4,79,Premium per class of business: printed share x market,8,premium_per_class_of_business_printed_sh,figures
+data/raw/annual_report_2023.pdf,2023,4,80,Statement of comprehensive income / financial position,11,statement_of_comprehensive_income_financ,figures
+data/raw/annual_report_2023.pdf,2023,4,84,Premium per class of business: printed share x market,3,premium_per_class_of_business_printed_sh,figures
+data/raw/annual_report_2023.pdf,2023,4,85,Statement of comprehensive income / financial position,10,statement_of_comprehensive_income_financ,figures
+data/raw/annual_report_2025.pdf,2025,4,100,IFRS 17 statement (audited),10,ifrs_17_statement_audited,figures
+data/raw/annual_report_2025.pdf,2025,4,91,Premium per class of business: printed share x market,8,premium_per_class_of_business_printed_sh,figures
+data/raw/annual_report_2025.pdf,2025,4,94,IFRS 17 statement (audited),6,ifrs_17_statement_audited,figures
+data/raw/annual_report_2025.pdf,2025,4,98,Premium per class of business: printed share x market,4,premium_per_class_of_business_printed_sh,figures
+data/raw/insurance_report_2024_Q4.pdf,2024,4,17,Market share chart,7,market_share_chart,figures
+data/raw/insurance_report_2024_Q4.pdf,2024,4,17,Market share chart: printed share x market premium,7,market_share_chart_printed_share_x_marke,figures
+data/raw/insurance_report_2024_Q4.pdf,2024,4,18,Statement of comprehensive income / financial position,11,statement_of_comprehensive_income_financ,figures
+data/raw/insurance_report_2024_Q4.pdf,2024,4,21,Market share chart,9,market_share_chart,figures
+data/raw/insurance_report_2024_Q4.pdf,2024,4,21,Market share chart: printed share x market premium,9,market_share_chart_printed_share_x_marke,figures
+data/raw/insurance_report_2025_Q4.pdf,2024,4,16,Statement of comprehensive income / financial position,9,statement_of_comprehensive_income_financ,figures
+data/raw/insurance_report_2025_Q4.pdf,2025,4,16,Statement of comprehensive income / financial position,9,statement_of_comprehensive_income_financ,figures
+data/raw/insurance_report_2025_Q4.pdf,2025,4,19,Market share chart,9,market_share_chart,figures
+data/raw/insurance_report_2025_Q4.pdf,2025,4,19,Market share chart: printed share x market premium,9,market_share_chart_printed_share_x_marke,figures
+data/raw/insurance_report_2025_Q4.pdf,2025,4,20,Statement of comprehensive income / financial position,11,statement_of_comprehensive_income_financ,figures
+data/raw/insurance_report_2025_Q4.pdf,2025,4,23,Market share chart,9,market_share_chart,figures
+data/raw/insurance_report_2025_Q4.pdf,2025,4,23,Market share chart: printed share x market premium,9,market_share_chart_printed_share_x_marke,figures
+data/raw/insurance_report_2026_Q3.pdf,2025,3,14,Statement of comprehensive income / financial position,8,statement_of_comprehensive_income_financ,figures
+data/raw/insurance_report_2026_Q3.pdf,2025,3,18,Statement of comprehensive income / financial position,11,statement_of_comprehensive_income_financ,figures
+data/raw/insurance_report_2026_Q3.pdf,2026,3,14,Statement of comprehensive income / financial position,8,statement_of_comprehensive_income_financ,figures
+data/raw/insurance_report_2026_Q3.pdf,2026,3,17,Market share chart,7,market_share_chart,figures
+data/raw/insurance_report_2026_Q3.pdf,2026,3,17,Market share chart: printed share x market premium,7,market_share_chart_printed_share_x_marke,figures
+data/raw/insurance_report_2026_Q3.pdf,2026,3,18,Statement of comprehensive income / financial position,11,statement_of_comprehensive_income_financ,figures
+data/raw/insurance_report_2026_Q3.pdf,2026,3,21,Market share chart,9,market_share_chart,figures
+data/raw/insurance_report_2026_Q3.pdf,2026,3,21,Market share chart: printed share x market premium,9,market_share_chart_printed_share_x_marke,figures

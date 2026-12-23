@@ -1,0 +1,15 @@
+kind,year,quarter,status,path,bytes,sha256,url
+annual_report,2013,,ok,annual_report_2013.pdf,3618674,29e75882faa2148553a075fb689c159a777c1af69939174ca268916ac1e3c5cd,https://www.pia.org.zm/?wpdmdl=9915
+annual_report,2014,,ok,annual_report_2014.pdf,4007301,9375e9d5da6254bcfe2bbb76dab4473131a842657ace890c6c149b8748bbfb15,https://www.pia.org.zm/?wpdmdl=9917
+annual_report,2015,,ok,annual_report_2015.pdf,3438516,35491234c14f46d7f5703dc13f8675f3148129f72e2fcb72c9ccb206341021cf,https://www.pia.org.zm/?wpdmdl=9918
+annual_report,2016,,ok,annual_report_2016.pdf,2665924,eda447b6d8132acac0271a82f81fa391f0822b66e43fda4d5e663c58dd8b55d4,https://www.pia.org.zm/?wpdmdl=9919
+annual_report,2017,,ok,annual_report_2017.pdf,3538511,05cb90e618ffaf88b9195bae49502a300600371b9becdb60b451af147843f600,https://www.pia.org.zm/?wpdmdl=10449
+annual_report,2019,,ok,annual_report_2019.md,265311,2d4ddde0b9b01d066084907c9f14fa344f07d33e11657b01f8855303f7809000,https://www.pia.org.zm/?wpdmdl=11032
+annual_report,2021,,ok,annual_report_2021.pdf,3790223,e270ececbdd216dc68d89903c6a0192c73afecc18ba6acf9d7405929ba17e40a,https://www.pia.org.zm/?wpdmdl=11318
+annual_report,2022,,ok,annual_report_2022.pdf,5325410,fc482bc5a7c417672320cee180f5a59a7a014ba62e8c84408fa726b50d734873,https://www.pia.org.zm/?wpdmdl=11448
+annual_report,2023,,ok,annual_report_2023.pdf,3466646,83a0239d49cade37e5015bfb31297112ad6c7cf95e877240897d5250be1dfc27,https://www.pia.org.zm/?wpdmdl=11582
+annual_report,2025,,ok,annual_report_2025.pdf,7209560,031e34b07a9a9a42f04c287dd87019683764cefd9904ad47590030cec600f443,https://www.pia.org.zm/?wpdmdl=11909
+annual_report,2020,,ok,annual_report_2020.pdf,3458412,c21db21abfebda97fef10c63725cc6e1eddfc80e18d97b70d9497f554c4a00c8,https://fair1964.org/sites/default/files/2023-08/ZAMBIA%20INSURANCE%20REPORT%202020.pdf
+insurance_report,2024,4,ok,insurance_report_2024_Q4.pdf,918513,5e185d7c68530e566a145da1d0288202fba0f0b265909ee8e6ea8f289bb8df2e,https://www.pia.org.zm/?wpdmdl=11638
+insurance_report,2025,4,ok,insurance_report_2025_Q4.pdf,1110302,3dd15062f9772799364df0c05cf4e99228109ca04f4e87af937efeb583180f9a,https://www.pia.org.zm/?wpdmdl=11816
+insurance_report,2026,3,ok,insurance_report_2026_Q3.pdf,1341341,e2c336daad3dccf78840b4fad5fd91873bf66e97c93b3398a862861060380e2a,https://www.pia.org.zm/?wpdmdl=11915

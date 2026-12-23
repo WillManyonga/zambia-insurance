@@ -1,0 +1,41 @@
+{
+  "name": "Zambia",
+  "iso3": "ZMB",
+  "regulator": "Pensions and Insurance Authority (PIA)",
+  "regulator_url": "https://www.pia.org.zm",
+  "currency": "ZMW",
+  "unit_multiplier": 1,
+  "strict": true,
+  "highlight_company": "sanlam_life_zm",
+  "detail_lines": [],
+  "line_labels": {
+    "credit_life": "Credit life",
+    "individual_life": "Life, individual and group together",
+    "nl_bonds": "Bonds and guarantees",
+    "nl_marine_aviation": "Marine, transport and aviation",
+    "other_life": "Funds, disability, microinsurance and other"
+  },
+  "source_label": "PIA's annual reports for 2013 to 2025 and its quarterly insurance reports",
+  "amounts_note": "Market totals as printed by PIA. An insurer's premium is its printed market share times the market premium.",
+  "notes": [
+    "Source: PIA's annual reports (2013 to 2017, 2019 to 2023 and 2025) and quarterly insurance reports (Q4 2024, Q4 2025, Q3 2026). The 2018 and 2024 annual reports were too large to download; 2018 comes from the 2019 report and 2024 from the Q4 2025 report.",
+    "PIA does not publish insurers' accounts. It prints market shares in pie charts, which were read by eye. Insurer premium here is share x market premium. In 2014, 2016 (life), 2017 (life), 2019, 2021, 2022, 2025 and 2026 shares are printed to a whole percent, so a small insurer's premium can be out by half or more.",
+    "Insurers with a printed share of 0%, and those grouped as 'Others' from 2024, have no figure. There are no insurer shares for 2018.",
+    "PIA does not split claims by insurer or, except in 2016, by class, and never separates group life. A group risk loss ratio cannot be worked out.",
+    "The life claims figure is net benefits and claims of all kinds, including health, maturities and surrenders.",
+    "IFRS 17: from 2024 the audited statements are on a new basis. The ratios here stay on the old premium basis by using the unaudited quarterly reports for 2024 and later. Audited insurance revenue is added as separate measures for 2024 and 2025 (life profit for those years is also from the audited statement); the 2025 classes are shares of that revenue.",
+    "The Q4 2025 report gives general premium of K6,839m; the 2025 annual report gives K6,900m. For life the two are K3,618m and K3,657m.",
+    "Classes other than 2016 are printed percentages of the market x market premium. 2023 general percentages add to 99.",
+    "2013 profit for life was restated in the 2014 report, and the restated figures are used. 2019 life profit is as restated in the 2020 report.",
+    "Quarters are year to date: Q3 2026 is January to September.",
+    "The switch from Metropolitan Life to One Life is inferred from the order of the charts and needs confirming."
+  ],
+  "coverage": [
+    "Market income statements, life and non-life: 2013 to 2025, and Q3 of 2025 and 2026.",
+    "Insurer premium from market shares: 12 life and 27 non-life insurers, 2013 to 2025 except 2018, and Q3 2026.",
+    "Classes: 2016 in kwacha with claims; percentages for 2013, 2014, 2021 to 2023 and 2025 (life also 2015)."
+  ],
+  "known_exceptions": [
+    "splits: _market: non-life lines 2013Q4"
+  ]
+}

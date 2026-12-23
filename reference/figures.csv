@@ -1,0 +1,1093 @@
+report,year,quarter,segment,company_id,printed_name,product,line,measure,value,file,page,table
+2013,2013,4,non_life,_market,,gross premium,nl_total,gross_premium,1077239169.0,data/raw/annual_report_2014.pdf,24,Statement of comprehensive income / financial position
+2013,2013,4,non_life,_market,,ceded premium,nl_total,ceded_premium,471848890.0,data/raw/annual_report_2014.pdf,24,Statement of comprehensive income / financial position
+2013,2013,4,non_life,_market,,net premium,nl_total,net_premium,605390279.0,data/raw/annual_report_2014.pdf,24,Statement of comprehensive income / financial position
+2013,2013,4,non_life,_market,,investment income,nl_total,investment_income,13964510.0,data/raw/annual_report_2014.pdf,24,Statement of comprehensive income / financial position
+2013,2013,4,non_life,_market,,claims,nl_total,claims,250339555.0,data/raw/annual_report_2014.pdf,24,Statement of comprehensive income / financial position
+2013,2013,4,non_life,_market,,commission,nl_total,commission,68169820.0,data/raw/annual_report_2014.pdf,24,Statement of comprehensive income / financial position
+2013,2013,4,non_life,_market,,management expenses,nl_total,management_expenses,328519044.0,data/raw/annual_report_2014.pdf,24,Statement of comprehensive income / financial position
+2013,2013,4,non_life,_market,,profit before tax,nl_total,profit_before_tax,69391848.0,data/raw/annual_report_2014.pdf,24,Statement of comprehensive income / financial position
+2013,2013,4,non_life,_market,,profit after tax,nl_total,profit_after_tax,50274733.0,data/raw/annual_report_2014.pdf,24,Statement of comprehensive income / financial position
+2013,2013,4,non_life,_market,,total assets,nl_total,total_assets,1014203665.0,data/raw/annual_report_2014.pdf,24,Statement of comprehensive income / financial position
+2014,2014,4,non_life,_market,,gross premium,nl_total,gross_premium,1215814876.0,data/raw/annual_report_2014.pdf,24,Statement of comprehensive income / financial position
+2014,2014,4,non_life,_market,,ceded premium,nl_total,ceded_premium,508503363.0,data/raw/annual_report_2014.pdf,24,Statement of comprehensive income / financial position
+2014,2014,4,non_life,_market,,net premium,nl_total,net_premium,707311513.0,data/raw/annual_report_2014.pdf,24,Statement of comprehensive income / financial position
+2014,2014,4,non_life,_market,,investment income,nl_total,investment_income,16205612.0,data/raw/annual_report_2014.pdf,24,Statement of comprehensive income / financial position
+2014,2014,4,non_life,_market,,claims,nl_total,claims,266252797.0,data/raw/annual_report_2014.pdf,24,Statement of comprehensive income / financial position
+2014,2014,4,non_life,_market,,commission,nl_total,commission,80546675.0,data/raw/annual_report_2014.pdf,24,Statement of comprehensive income / financial position
+2014,2014,4,non_life,_market,,management expenses,nl_total,management_expenses,348333914.0,data/raw/annual_report_2014.pdf,24,Statement of comprehensive income / financial position
+2014,2014,4,non_life,_market,,profit before tax,nl_total,profit_before_tax,48579196.0,data/raw/annual_report_2014.pdf,24,Statement of comprehensive income / financial position
+2014,2014,4,non_life,_market,,profit after tax,nl_total,profit_after_tax,25586557.0,data/raw/annual_report_2014.pdf,24,Statement of comprehensive income / financial position
+2014,2014,4,non_life,_market,,total assets,nl_total,total_assets,1116499004.0,data/raw/annual_report_2014.pdf,24,Statement of comprehensive income / financial position
+2015,2015,4,non_life,_market,,gross premium,nl_total,gross_premium,1388884667.0,data/raw/annual_report_2016.pdf,43,Statement of comprehensive income / financial position
+2015,2015,4,non_life,_market,,ceded premium,nl_total,ceded_premium,550080169.0,data/raw/annual_report_2016.pdf,43,Statement of comprehensive income / financial position
+2015,2015,4,non_life,_market,,net premium,nl_total,net_premium,838804498.0,data/raw/annual_report_2016.pdf,43,Statement of comprehensive income / financial position
+2015,2015,4,non_life,_market,,investment income,nl_total,investment_income,29190606.0,data/raw/annual_report_2016.pdf,43,Statement of comprehensive income / financial position
+2015,2015,4,non_life,_market,,claims,nl_total,claims,353392361.0,data/raw/annual_report_2016.pdf,43,Statement of comprehensive income / financial position
+2015,2015,4,non_life,_market,,commission,nl_total,commission,88468709.0,data/raw/annual_report_2016.pdf,43,Statement of comprehensive income / financial position
+2015,2015,4,non_life,_market,,management expenses,nl_total,management_expenses,406805826.0,data/raw/annual_report_2016.pdf,43,Statement of comprehensive income / financial position
+2015,2015,4,non_life,_market,,profit before tax,nl_total,profit_before_tax,98776925.0,data/raw/annual_report_2016.pdf,43,Statement of comprehensive income / financial position
+2015,2015,4,non_life,_market,,profit after tax,nl_total,profit_after_tax,75865873.0,data/raw/annual_report_2016.pdf,43,Statement of comprehensive income / financial position
+2015,2015,4,non_life,_market,,total assets,nl_total,total_assets,1330607460.0,data/raw/annual_report_2016.pdf,43,Statement of comprehensive income / financial position
+2016,2016,4,non_life,_market,,gross premium,nl_total,gross_premium,1639711174.0,data/raw/annual_report_2016.pdf,43,Statement of comprehensive income / financial position
+2016,2016,4,non_life,_market,,ceded premium,nl_total,ceded_premium,728029034.0,data/raw/annual_report_2016.pdf,43,Statement of comprehensive income / financial position
+2016,2016,4,non_life,_market,,net premium,nl_total,net_premium,911682140.0,data/raw/annual_report_2016.pdf,43,Statement of comprehensive income / financial position
+2016,2016,4,non_life,_market,,investment income,nl_total,investment_income,24416350.0,data/raw/annual_report_2016.pdf,43,Statement of comprehensive income / financial position
+2016,2016,4,non_life,_market,,claims,nl_total,claims,381013666.0,data/raw/annual_report_2016.pdf,43,Statement of comprehensive income / financial position
+2016,2016,4,non_life,_market,,commission,nl_total,commission,101906682.0,data/raw/annual_report_2016.pdf,43,Statement of comprehensive income / financial position
+2016,2016,4,non_life,_market,,management expenses,nl_total,management_expenses,503030604.0,data/raw/annual_report_2016.pdf,43,Statement of comprehensive income / financial position
+2016,2016,4,non_life,_market,,profit before tax,nl_total,profit_before_tax,13484686.0,data/raw/annual_report_2016.pdf,43,Statement of comprehensive income / financial position
+2016,2016,4,non_life,_market,,profit after tax,nl_total,profit_after_tax,-7445382.0,data/raw/annual_report_2016.pdf,43,Statement of comprehensive income / financial position
+2016,2016,4,non_life,_market,,total assets,nl_total,total_assets,1514623412.0,data/raw/annual_report_2016.pdf,43,Statement of comprehensive income / financial position
+2017,2017,4,non_life,_market,,gross premium,nl_total,gross_premium,1797317605.0,data/raw/annual_report_2017.pdf,43,Statement of comprehensive income / financial position
+2017,2017,4,non_life,_market,,ceded premium,nl_total,ceded_premium,890534458.0,data/raw/annual_report_2017.pdf,43,Statement of comprehensive income / financial position
+2017,2017,4,non_life,_market,,net premium,nl_total,net_premium,906783147.0,data/raw/annual_report_2017.pdf,43,Statement of comprehensive income / financial position
+2017,2017,4,non_life,_market,,investment income,nl_total,investment_income,36472861.0,data/raw/annual_report_2017.pdf,43,Statement of comprehensive income / financial position
+2017,2017,4,non_life,_market,,claims,nl_total,claims,334314540.0,data/raw/annual_report_2017.pdf,43,Statement of comprehensive income / financial position
+2017,2017,4,non_life,_market,,commission,nl_total,commission,122289142.0,data/raw/annual_report_2017.pdf,43,Statement of comprehensive income / financial position
+2017,2017,4,non_life,_market,,management expenses,nl_total,management_expenses,556567983.0,data/raw/annual_report_2017.pdf,43,Statement of comprehensive income / financial position
+2017,2017,4,non_life,_market,,profit before tax,nl_total,profit_before_tax,114888801.0,data/raw/annual_report_2017.pdf,43,Statement of comprehensive income / financial position
+2017,2017,4,non_life,_market,,profit after tax,nl_total,profit_after_tax,91433232.0,data/raw/annual_report_2017.pdf,43,Statement of comprehensive income / financial position
+2017,2017,4,non_life,_market,,total assets,nl_total,total_assets,1852689729.0,data/raw/annual_report_2017.pdf,43,Statement of comprehensive income / financial position
+2018,2018,4,non_life,_market,,gross premium,nl_total,gross_premium,1907626219.0,data/raw/annual_report_2019.md,13.3,Statement of comprehensive income / financial position
+2018,2018,4,non_life,_market,,ceded premium,nl_total,ceded_premium,913800953.0,data/raw/annual_report_2019.md,13.3,Statement of comprehensive income / financial position
+2018,2018,4,non_life,_market,,net premium,nl_total,net_premium,993825266.0,data/raw/annual_report_2019.md,13.3,Statement of comprehensive income / financial position
+2018,2018,4,non_life,_market,,investment income,nl_total,investment_income,46626753.0,data/raw/annual_report_2019.md,13.3,Statement of comprehensive income / financial position
+2018,2018,4,non_life,_market,,claims,nl_total,claims,379588639.0,data/raw/annual_report_2019.md,13.3,Statement of comprehensive income / financial position
+2018,2018,4,non_life,_market,,commission,nl_total,commission,161091165.0,data/raw/annual_report_2019.md,13.3,Statement of comprehensive income / financial position
+2018,2018,4,non_life,_market,,management expenses,nl_total,management_expenses,569296030.0,data/raw/annual_report_2019.md,13.3,Statement of comprehensive income / financial position
+2018,2018,4,non_life,_market,,profit before tax,nl_total,profit_before_tax,122719791.0,data/raw/annual_report_2019.md,13.3,Statement of comprehensive income / financial position
+2018,2018,4,non_life,_market,,profit after tax,nl_total,profit_after_tax,91780647.0,data/raw/annual_report_2019.md,13.3,Statement of comprehensive income / financial position
+2018,2018,4,non_life,_market,,total assets,nl_total,total_assets,1922882820.0,data/raw/annual_report_2019.md,13.3,Statement of comprehensive income / financial position
+2019,2019,4,non_life,_market,,gross premium,nl_total,gross_premium,2292072808.0,data/raw/annual_report_2020.pdf,51,Statement of comprehensive income / financial position
+2019,2019,4,non_life,_market,,ceded premium,nl_total,ceded_premium,1102771906.0,data/raw/annual_report_2020.pdf,51,Statement of comprehensive income / financial position
+2019,2019,4,non_life,_market,,net premium,nl_total,net_premium,1189300902.0,data/raw/annual_report_2020.pdf,51,Statement of comprehensive income / financial position
+2019,2019,4,non_life,_market,,investment income,nl_total,investment_income,69012169.0,data/raw/annual_report_2020.pdf,51,Statement of comprehensive income / financial position
+2019,2019,4,non_life,_market,,claims,nl_total,claims,516190332.0,data/raw/annual_report_2020.pdf,51,Statement of comprehensive income / financial position
+2019,2019,4,non_life,_market,,commission,nl_total,commission,189698418.0,data/raw/annual_report_2020.pdf,51,Statement of comprehensive income / financial position
+2019,2019,4,non_life,_market,,management expenses,nl_total,management_expenses,583193682.0,data/raw/annual_report_2020.pdf,51,Statement of comprehensive income / financial position
+2019,2019,4,non_life,_market,,profit before tax,nl_total,profit_before_tax,26940660.0,data/raw/annual_report_2020.pdf,51,Statement of comprehensive income / financial position
+2019,2019,4,non_life,_market,,profit after tax,nl_total,profit_after_tax,-10072460.0,data/raw/annual_report_2020.pdf,51,Statement of comprehensive income / financial position
+2019,2019,4,non_life,_market,,total assets,nl_total,total_assets,2259200575.0,data/raw/annual_report_2020.pdf,51,Statement of comprehensive income / financial position
+2020,2020,4,non_life,_market,,gross premium,nl_total,gross_premium,2973682804.0,data/raw/annual_report_2021.pdf,66,Statement of comprehensive income / financial position
+2020,2020,4,non_life,_market,,ceded premium,nl_total,ceded_premium,1687625888.0,data/raw/annual_report_2021.pdf,66,Statement of comprehensive income / financial position
+2020,2020,4,non_life,_market,,net premium,nl_total,net_premium,1286056916.0,data/raw/annual_report_2021.pdf,66,Statement of comprehensive income / financial position
+2020,2020,4,non_life,_market,,net earned premium,nl_total,net_earned_premium,1219329307.0,data/raw/annual_report_2021.pdf,66,Statement of comprehensive income / financial position
+2020,2020,4,non_life,_market,,investment income,nl_total,investment_income,60762508.0,data/raw/annual_report_2021.pdf,66,Statement of comprehensive income / financial position
+2020,2020,4,non_life,_market,,claims,nl_total,claims,595364218.0,data/raw/annual_report_2021.pdf,66,Statement of comprehensive income / financial position
+2020,2020,4,non_life,_market,,commission,nl_total,commission,199957564.0,data/raw/annual_report_2021.pdf,66,Statement of comprehensive income / financial position
+2020,2020,4,non_life,_market,,management expenses,nl_total,management_expenses,686475539.0,data/raw/annual_report_2021.pdf,66,Statement of comprehensive income / financial position
+2020,2020,4,non_life,_market,,profit before tax,nl_total,profit_before_tax,139514992.0,data/raw/annual_report_2021.pdf,66,Statement of comprehensive income / financial position
+2020,2020,4,non_life,_market,,profit after tax,nl_total,profit_after_tax,101676956.0,data/raw/annual_report_2021.pdf,66,Statement of comprehensive income / financial position
+2020,2020,4,non_life,_market,,total assets,nl_total,total_assets,2851169475.0,data/raw/annual_report_2021.pdf,66,Statement of comprehensive income / financial position
+2021,2021,4,non_life,_market,,gross premium,nl_total,gross_premium,3513110188.0,data/raw/annual_report_2022.pdf,87,Statement of comprehensive income / financial position
+2021,2021,4,non_life,_market,,ceded premium,nl_total,ceded_premium,1952154071.0,data/raw/annual_report_2022.pdf,87,Statement of comprehensive income / financial position
+2021,2021,4,non_life,_market,,net premium,nl_total,net_premium,1560956116.0,data/raw/annual_report_2022.pdf,87,Statement of comprehensive income / financial position
+2021,2021,4,non_life,_market,,net earned premium,nl_total,net_earned_premium,1506223702.0,data/raw/annual_report_2022.pdf,87,Statement of comprehensive income / financial position
+2021,2021,4,non_life,_market,,investment income,nl_total,investment_income,78340613.0,data/raw/annual_report_2022.pdf,87,Statement of comprehensive income / financial position
+2021,2021,4,non_life,_market,,claims,nl_total,claims,671102624.0,data/raw/annual_report_2022.pdf,87,Statement of comprehensive income / financial position
+2021,2021,4,non_life,_market,,commission,nl_total,commission,203539445.0,data/raw/annual_report_2022.pdf,87,Statement of comprehensive income / financial position
+2021,2021,4,non_life,_market,,management expenses,nl_total,management_expenses,775884060.0,data/raw/annual_report_2022.pdf,87,Statement of comprehensive income / financial position
+2021,2021,4,non_life,_market,,profit before tax,nl_total,profit_before_tax,155492471.0,data/raw/annual_report_2022.pdf,87,Statement of comprehensive income / financial position
+2021,2021,4,non_life,_market,,profit after tax,nl_total,profit_after_tax,94378174.0,data/raw/annual_report_2022.pdf,87,Statement of comprehensive income / financial position
+2021,2021,4,non_life,_market,,total assets,nl_total,total_assets,2892249311.0,data/raw/annual_report_2022.pdf,87,Statement of comprehensive income / financial position
+2022,2022,4,non_life,_market,,gross premium,nl_total,gross_premium,3866783238.0,data/raw/annual_report_2022.pdf,87,Statement of comprehensive income / financial position
+2022,2022,4,non_life,_market,,ceded premium,nl_total,ceded_premium,2204621130.0,data/raw/annual_report_2022.pdf,87,Statement of comprehensive income / financial position
+2022,2022,4,non_life,_market,,net premium,nl_total,net_premium,1662162108.0,data/raw/annual_report_2022.pdf,87,Statement of comprehensive income / financial position
+2022,2022,4,non_life,_market,,net earned premium,nl_total,net_earned_premium,1688837208.0,data/raw/annual_report_2022.pdf,87,Statement of comprehensive income / financial position
+2022,2022,4,non_life,_market,,investment income,nl_total,investment_income,82365256.0,data/raw/annual_report_2022.pdf,87,Statement of comprehensive income / financial position
+2022,2022,4,non_life,_market,,claims,nl_total,claims,734708439.0,data/raw/annual_report_2022.pdf,87,Statement of comprehensive income / financial position
+2022,2022,4,non_life,_market,,commission,nl_total,commission,271807984.0,data/raw/annual_report_2022.pdf,87,Statement of comprehensive income / financial position
+2022,2022,4,non_life,_market,,management expenses,nl_total,management_expenses,904681099.0,data/raw/annual_report_2022.pdf,87,Statement of comprehensive income / financial position
+2022,2022,4,non_life,_market,,profit before tax,nl_total,profit_before_tax,155838575.0,data/raw/annual_report_2022.pdf,87,Statement of comprehensive income / financial position
+2022,2022,4,non_life,_market,,profit after tax,nl_total,profit_after_tax,83492592.0,data/raw/annual_report_2022.pdf,87,Statement of comprehensive income / financial position
+2022,2022,4,non_life,_market,,total assets,nl_total,total_assets,4033594442.0,data/raw/annual_report_2022.pdf,87,Statement of comprehensive income / financial position
+2023,2023,4,non_life,_market,,gross premium,nl_total,gross_premium,5039449529.0,data/raw/annual_report_2023.pdf,80,Statement of comprehensive income / financial position
+2023,2023,4,non_life,_market,,ceded premium,nl_total,ceded_premium,2832150072.0,data/raw/annual_report_2023.pdf,80,Statement of comprehensive income / financial position
+2023,2023,4,non_life,_market,,net premium,nl_total,net_premium,2207299457.0,data/raw/annual_report_2023.pdf,80,Statement of comprehensive income / financial position
+2023,2023,4,non_life,_market,,net earned premium,nl_total,net_earned_premium,1965600395.0,data/raw/annual_report_2023.pdf,80,Statement of comprehensive income / financial position
+2023,2023,4,non_life,_market,,investment income,nl_total,investment_income,198149673.0,data/raw/annual_report_2023.pdf,80,Statement of comprehensive income / financial position
+2023,2023,4,non_life,_market,,claims,nl_total,claims,883440064.0,data/raw/annual_report_2023.pdf,80,Statement of comprehensive income / financial position
+2023,2023,4,non_life,_market,,commission,nl_total,commission,300768510.0,data/raw/annual_report_2023.pdf,80,Statement of comprehensive income / financial position
+2023,2023,4,non_life,_market,,management expenses,nl_total,management_expenses,1060129025.0,data/raw/annual_report_2023.pdf,80,Statement of comprehensive income / financial position
+2023,2023,4,non_life,_market,,profit before tax,nl_total,profit_before_tax,232076648.0,data/raw/annual_report_2023.pdf,80,Statement of comprehensive income / financial position
+2023,2023,4,non_life,_market,,profit after tax,nl_total,profit_after_tax,164517214.0,data/raw/annual_report_2023.pdf,80,Statement of comprehensive income / financial position
+2023,2023,4,non_life,_market,,total assets,nl_total,total_assets,4376543968.0,data/raw/annual_report_2023.pdf,80,Statement of comprehensive income / financial position
+2024,2024,4,non_life,_market,,gross premium,nl_total,gross_premium,6486270215.0,data/raw/insurance_report_2024_Q4.pdf,18,Statement of comprehensive income / financial position
+2024,2024,4,non_life,_market,,ceded premium,nl_total,ceded_premium,3560433974.0,data/raw/insurance_report_2024_Q4.pdf,18,Statement of comprehensive income / financial position
+2024,2024,4,non_life,_market,,net premium,nl_total,net_premium,2925836241.0,data/raw/insurance_report_2024_Q4.pdf,18,Statement of comprehensive income / financial position
+2024,2024,4,non_life,_market,,net earned premium,nl_total,net_earned_premium,2413825248.0,data/raw/insurance_report_2024_Q4.pdf,18,Statement of comprehensive income / financial position
+2024,2024,4,non_life,_market,,investment income,nl_total,investment_income,158300089.0,data/raw/insurance_report_2024_Q4.pdf,18,Statement of comprehensive income / financial position
+2024,2024,4,non_life,_market,,claims,nl_total,claims,1093791044.0,data/raw/insurance_report_2024_Q4.pdf,18,Statement of comprehensive income / financial position
+2024,2024,4,non_life,_market,,commission,nl_total,commission,495526573.0,data/raw/insurance_report_2024_Q4.pdf,18,Statement of comprehensive income / financial position
+2024,2024,4,non_life,_market,,management expenses,nl_total,management_expenses,1096746355.0,data/raw/insurance_report_2024_Q4.pdf,18,Statement of comprehensive income / financial position
+2024,2024,4,non_life,_market,,profit before tax,nl_total,profit_before_tax,231061999.0,data/raw/insurance_report_2024_Q4.pdf,18,Statement of comprehensive income / financial position
+2024,2024,4,non_life,_market,,profit after tax,nl_total,profit_after_tax,140920171.0,data/raw/insurance_report_2024_Q4.pdf,18,Statement of comprehensive income / financial position
+2024,2024,4,non_life,_market,,total assets,nl_total,total_assets,6503121907.0,data/raw/insurance_report_2024_Q4.pdf,18,Statement of comprehensive income / financial position
+2025,2025,4,non_life,_market,,gross premium,nl_total,gross_premium,6838602177.0,data/raw/insurance_report_2025_Q4.pdf,20,Statement of comprehensive income / financial position
+2025,2025,4,non_life,_market,,ceded premium,nl_total,ceded_premium,3212235783.0,data/raw/insurance_report_2025_Q4.pdf,20,Statement of comprehensive income / financial position
+2025,2025,4,non_life,_market,,net premium,nl_total,net_premium,3626366394.0,data/raw/insurance_report_2025_Q4.pdf,20,Statement of comprehensive income / financial position
+2025,2025,4,non_life,_market,,net earned premium,nl_total,net_earned_premium,3301402991.0,data/raw/insurance_report_2025_Q4.pdf,20,Statement of comprehensive income / financial position
+2025,2025,4,non_life,_market,,investment income,nl_total,investment_income,166678686.0,data/raw/insurance_report_2025_Q4.pdf,20,Statement of comprehensive income / financial position
+2025,2025,4,non_life,_market,,claims,nl_total,claims,1304505307.0,data/raw/insurance_report_2025_Q4.pdf,20,Statement of comprehensive income / financial position
+2025,2025,4,non_life,_market,,commission,nl_total,commission,443842778.0,data/raw/insurance_report_2025_Q4.pdf,20,Statement of comprehensive income / financial position
+2025,2025,4,non_life,_market,,management expenses,nl_total,management_expenses,1412331369.0,data/raw/insurance_report_2025_Q4.pdf,20,Statement of comprehensive income / financial position
+2025,2025,4,non_life,_market,,profit before tax,nl_total,profit_before_tax,553299907.0,data/raw/insurance_report_2025_Q4.pdf,20,Statement of comprehensive income / financial position
+2025,2025,4,non_life,_market,,profit after tax,nl_total,profit_after_tax,422567779.0,data/raw/insurance_report_2025_Q4.pdf,20,Statement of comprehensive income / financial position
+2025,2025,4,non_life,_market,,total assets,nl_total,total_assets,6915476779.0,data/raw/insurance_report_2025_Q4.pdf,20,Statement of comprehensive income / financial position
+2025,2025,3,non_life,_market,,gross premium,nl_total,gross_premium,5250211981.0,data/raw/insurance_report_2026_Q3.pdf,18,Statement of comprehensive income / financial position
+2025,2025,3,non_life,_market,,ceded premium,nl_total,ceded_premium,2541185326.0,data/raw/insurance_report_2026_Q3.pdf,18,Statement of comprehensive income / financial position
+2025,2025,3,non_life,_market,,net premium,nl_total,net_premium,2709026655.0,data/raw/insurance_report_2026_Q3.pdf,18,Statement of comprehensive income / financial position
+2025,2025,3,non_life,_market,,net earned premium,nl_total,net_earned_premium,2373426159.0,data/raw/insurance_report_2026_Q3.pdf,18,Statement of comprehensive income / financial position
+2025,2025,3,non_life,_market,,investment income,nl_total,investment_income,124206227.0,data/raw/insurance_report_2026_Q3.pdf,18,Statement of comprehensive income / financial position
+2025,2025,3,non_life,_market,,claims,nl_total,claims,1020183883.0,data/raw/insurance_report_2026_Q3.pdf,18,Statement of comprehensive income / financial position
+2025,2025,3,non_life,_market,,commission,nl_total,commission,313021506.0,data/raw/insurance_report_2026_Q3.pdf,18,Statement of comprehensive income / financial position
+2025,2025,3,non_life,_market,,management expenses,nl_total,management_expenses,1049361622.0,data/raw/insurance_report_2026_Q3.pdf,18,Statement of comprehensive income / financial position
+2025,2025,3,non_life,_market,,profit before tax,nl_total,profit_before_tax,334453296.0,data/raw/insurance_report_2026_Q3.pdf,18,Statement of comprehensive income / financial position
+2025,2025,3,non_life,_market,,profit after tax,nl_total,profit_after_tax,253196995.0,data/raw/insurance_report_2026_Q3.pdf,18,Statement of comprehensive income / financial position
+2025,2025,3,non_life,_market,,total assets,nl_total,total_assets,6743855026.0,data/raw/insurance_report_2026_Q3.pdf,18,Statement of comprehensive income / financial position
+2026,2026,3,non_life,_market,,gross premium,nl_total,gross_premium,5361120241.0,data/raw/insurance_report_2026_Q3.pdf,18,Statement of comprehensive income / financial position
+2026,2026,3,non_life,_market,,ceded premium,nl_total,ceded_premium,2468545701.0,data/raw/insurance_report_2026_Q3.pdf,18,Statement of comprehensive income / financial position
+2026,2026,3,non_life,_market,,net premium,nl_total,net_premium,2892574540.0,data/raw/insurance_report_2026_Q3.pdf,18,Statement of comprehensive income / financial position
+2026,2026,3,non_life,_market,,net earned premium,nl_total,net_earned_premium,2582793039.0,data/raw/insurance_report_2026_Q3.pdf,18,Statement of comprehensive income / financial position
+2026,2026,3,non_life,_market,,investment income,nl_total,investment_income,150652576.0,data/raw/insurance_report_2026_Q3.pdf,18,Statement of comprehensive income / financial position
+2026,2026,3,non_life,_market,,claims,nl_total,claims,1135920034.0,data/raw/insurance_report_2026_Q3.pdf,18,Statement of comprehensive income / financial position
+2026,2026,3,non_life,_market,,commission,nl_total,commission,404790247.0,data/raw/insurance_report_2026_Q3.pdf,18,Statement of comprehensive income / financial position
+2026,2026,3,non_life,_market,,management expenses,nl_total,management_expenses,1120701597.0,data/raw/insurance_report_2026_Q3.pdf,18,Statement of comprehensive income / financial position
+2026,2026,3,non_life,_market,,profit before tax,nl_total,profit_before_tax,342590798.0,data/raw/insurance_report_2026_Q3.pdf,18,Statement of comprehensive income / financial position
+2026,2026,3,non_life,_market,,profit after tax,nl_total,profit_after_tax,229829346.0,data/raw/insurance_report_2026_Q3.pdf,18,Statement of comprehensive income / financial position
+2026,2026,3,non_life,_market,,total assets,nl_total,total_assets,7311655344.0,data/raw/insurance_report_2026_Q3.pdf,18,Statement of comprehensive income / financial position
+2013,2013,4,life,_market,,gross premium,total,gross_premium,495798562.0,data/raw/annual_report_2014.pdf,26,Statement of comprehensive income / financial position
+2013,2013,4,life,_market,,ceded premium,total,ceded_premium,64426442.0,data/raw/annual_report_2014.pdf,26,Statement of comprehensive income / financial position
+2013,2013,4,life,_market,,net premium,total,net_premium,431372120.0,data/raw/annual_report_2014.pdf,26,Statement of comprehensive income / financial position
+2013,2013,4,life,_market,,investment income,total,investment_income,58292475.0,data/raw/annual_report_2014.pdf,26,Statement of comprehensive income / financial position
+2013,2013,4,life,_market,,claims,total,claims,135130517.0,data/raw/annual_report_2014.pdf,26,Statement of comprehensive income / financial position
+2013,2013,4,life,_market,,commission,total,commission,87926391.0,data/raw/annual_report_2014.pdf,26,Statement of comprehensive income / financial position
+2013,2013,4,life,_market,,management expenses,total,management_expenses,162657504.0,data/raw/annual_report_2014.pdf,26,Statement of comprehensive income / financial position
+2013,2013,4,life,_market,,profit before tax,total,profit_before_tax,86547328.0,data/raw/annual_report_2014.pdf,26,Statement of comprehensive income / financial position
+2013,2013,4,life,_market,,profit after tax,total,profit_after_tax,86167610.0,data/raw/annual_report_2014.pdf,26,Statement of comprehensive income / financial position
+2013,2013,4,life,_market,,total assets,total,total_assets,765240993.0,data/raw/annual_report_2014.pdf,26,Statement of comprehensive income / financial position
+2014,2014,4,life,_market,,gross premium,total,gross_premium,619823611.0,data/raw/annual_report_2014.pdf,26,Statement of comprehensive income / financial position
+2014,2014,4,life,_market,,ceded premium,total,ceded_premium,105648552.0,data/raw/annual_report_2014.pdf,26,Statement of comprehensive income / financial position
+2014,2014,4,life,_market,,net premium,total,net_premium,514175059.0,data/raw/annual_report_2014.pdf,26,Statement of comprehensive income / financial position
+2014,2014,4,life,_market,,investment income,total,investment_income,76897204.0,data/raw/annual_report_2014.pdf,26,Statement of comprehensive income / financial position
+2014,2014,4,life,_market,,claims,total,claims,206704604.0,data/raw/annual_report_2014.pdf,26,Statement of comprehensive income / financial position
+2014,2014,4,life,_market,,commission,total,commission,89599274.0,data/raw/annual_report_2014.pdf,26,Statement of comprehensive income / financial position
+2014,2014,4,life,_market,,management expenses,total,management_expenses,185050831.0,data/raw/annual_report_2014.pdf,26,Statement of comprehensive income / financial position
+2014,2014,4,life,_market,,profit before tax,total,profit_before_tax,49543826.0,data/raw/annual_report_2014.pdf,26,Statement of comprehensive income / financial position
+2014,2014,4,life,_market,,profit after tax,total,profit_after_tax,50045956.0,data/raw/annual_report_2014.pdf,26,Statement of comprehensive income / financial position
+2014,2014,4,life,_market,,total assets,total,total_assets,918534450.0,data/raw/annual_report_2014.pdf,26,Statement of comprehensive income / financial position
+2015,2015,4,life,_market,,gross premium,total,gross_premium,717683044.0,data/raw/annual_report_2016.pdf,46,Statement of comprehensive income / financial position
+2015,2015,4,life,_market,,ceded premium,total,ceded_premium,69803251.0,data/raw/annual_report_2016.pdf,46,Statement of comprehensive income / financial position
+2015,2015,4,life,_market,,net premium,total,net_premium,647879793.0,data/raw/annual_report_2016.pdf,46,Statement of comprehensive income / financial position
+2015,2015,4,life,_market,,claims,total,claims,307364709.0,data/raw/annual_report_2016.pdf,46,Statement of comprehensive income / financial position
+2015,2015,4,life,_market,,commission,total,commission,101054237.0,data/raw/annual_report_2016.pdf,46,Statement of comprehensive income / financial position
+2015,2015,4,life,_market,,management expenses,total,management_expenses,241324655.0,data/raw/annual_report_2016.pdf,46,Statement of comprehensive income / financial position
+2015,2015,4,life,_market,,profit before tax,total,profit_before_tax,107178573.0,data/raw/annual_report_2016.pdf,46,Statement of comprehensive income / financial position
+2015,2015,4,life,_market,,profit after tax,total,profit_after_tax,106737832.0,data/raw/annual_report_2016.pdf,46,Statement of comprehensive income / financial position
+2015,2015,4,life,_market,,total assets,total,total_assets,1082051830.0,data/raw/annual_report_2016.pdf,46,Statement of comprehensive income / financial position
+2016,2016,4,life,_market,,gross premium,total,gross_premium,815167927.0,data/raw/annual_report_2017.pdf,46,Statement of comprehensive income / financial position
+2016,2016,4,life,_market,,ceded premium,total,ceded_premium,186795300.0,data/raw/annual_report_2017.pdf,46,Statement of comprehensive income / financial position
+2016,2016,4,life,_market,,net premium,total,net_premium,628372627.0,data/raw/annual_report_2017.pdf,46,Statement of comprehensive income / financial position
+2016,2016,4,life,_market,,claims,total,claims,343905966.0,data/raw/annual_report_2017.pdf,46,Statement of comprehensive income / financial position
+2016,2016,4,life,_market,,commission,total,commission,101936500.0,data/raw/annual_report_2017.pdf,46,Statement of comprehensive income / financial position
+2016,2016,4,life,_market,,management expenses,total,management_expenses,325052644.0,data/raw/annual_report_2017.pdf,46,Statement of comprehensive income / financial position
+2016,2016,4,life,_market,,profit before tax,total,profit_before_tax,25669803.0,data/raw/annual_report_2017.pdf,46,Statement of comprehensive income / financial position
+2016,2016,4,life,_market,,profit after tax,total,profit_after_tax,24687467.0,data/raw/annual_report_2017.pdf,46,Statement of comprehensive income / financial position
+2016,2016,4,life,_market,,total assets,total,total_assets,1302924640.0,data/raw/annual_report_2017.pdf,46,Statement of comprehensive income / financial position
+2017,2017,4,life,_market,,gross premium,total,gross_premium,941589995.0,data/raw/annual_report_2017.pdf,46,Statement of comprehensive income / financial position
+2017,2017,4,life,_market,,ceded premium,total,ceded_premium,171451931.0,data/raw/annual_report_2017.pdf,46,Statement of comprehensive income / financial position
+2017,2017,4,life,_market,,net premium,total,net_premium,770138064.0,data/raw/annual_report_2017.pdf,46,Statement of comprehensive income / financial position
+2017,2017,4,life,_market,,claims,total,claims,362072184.0,data/raw/annual_report_2017.pdf,46,Statement of comprehensive income / financial position
+2017,2017,4,life,_market,,commission,total,commission,136184310.0,data/raw/annual_report_2017.pdf,46,Statement of comprehensive income / financial position
+2017,2017,4,life,_market,,management expenses,total,management_expenses,336408407.0,data/raw/annual_report_2017.pdf,46,Statement of comprehensive income / financial position
+2017,2017,4,life,_market,,profit before tax,total,profit_before_tax,58953670.0,data/raw/annual_report_2017.pdf,46,Statement of comprehensive income / financial position
+2017,2017,4,life,_market,,profit after tax,total,profit_after_tax,51541652.0,data/raw/annual_report_2017.pdf,46,Statement of comprehensive income / financial position
+2017,2017,4,life,_market,,total assets,total,total_assets,1430369061.0,data/raw/annual_report_2017.pdf,46,Statement of comprehensive income / financial position
+2018,2018,4,life,_market,,gross premium,total,gross_premium,1275228870.0,data/raw/annual_report_2019.md,13.3,Statement of comprehensive income / financial position
+2018,2018,4,life,_market,,ceded premium,total,ceded_premium,253863777.0,data/raw/annual_report_2019.md,13.3,Statement of comprehensive income / financial position
+2018,2018,4,life,_market,,net premium,total,net_premium,1021365093.0,data/raw/annual_report_2019.md,13.3,Statement of comprehensive income / financial position
+2018,2018,4,life,_market,,claims,total,claims,473220247.0,data/raw/annual_report_2019.md,13.3,Statement of comprehensive income / financial position
+2018,2018,4,life,_market,,commission,total,commission,172637631.0,data/raw/annual_report_2019.md,13.3,Statement of comprehensive income / financial position
+2018,2018,4,life,_market,,management expenses,total,management_expenses,501592782.0,data/raw/annual_report_2019.md,13.3,Statement of comprehensive income / financial position
+2018,2018,4,life,_market,,profit before tax,total,profit_before_tax,-9532662.0,data/raw/annual_report_2019.md,13.3,Statement of comprehensive income / financial position
+2018,2018,4,life,_market,,profit after tax,total,profit_after_tax,-16039174.0,data/raw/annual_report_2019.md,13.3,Statement of comprehensive income / financial position
+2018,2018,4,life,_market,,total assets,total,total_assets,1673136216.0,data/raw/annual_report_2019.md,13.3,Statement of comprehensive income / financial position
+2019,2019,4,life,_market,,gross premium,total,gross_premium,1464723453.0,data/raw/annual_report_2020.pdf,54,Statement of comprehensive income / financial position
+2019,2019,4,life,_market,,ceded premium,total,ceded_premium,292237653.0,data/raw/annual_report_2020.pdf,54,Statement of comprehensive income / financial position
+2019,2019,4,life,_market,,net premium,total,net_premium,1172485800.0,data/raw/annual_report_2020.pdf,54,Statement of comprehensive income / financial position
+2019,2019,4,life,_market,,claims,total,claims,571172417.0,data/raw/annual_report_2020.pdf,54,Statement of comprehensive income / financial position
+2019,2019,4,life,_market,,commission,total,commission,202378588.0,data/raw/annual_report_2020.pdf,54,Statement of comprehensive income / financial position
+2019,2019,4,life,_market,,management expenses,total,management_expenses,567051377.0,data/raw/annual_report_2020.pdf,54,Statement of comprehensive income / financial position
+2019,2019,4,life,_market,,profit before tax,total,profit_before_tax,47776502.0,data/raw/annual_report_2020.pdf,54,Statement of comprehensive income / financial position
+2019,2019,4,life,_market,,profit after tax,total,profit_after_tax,43726252.0,data/raw/annual_report_2020.pdf,54,Statement of comprehensive income / financial position
+2019,2019,4,life,_market,,total assets,total,total_assets,1822685365.0,data/raw/annual_report_2020.pdf,54,Statement of comprehensive income / financial position
+2020,2020,4,life,_market,,gross premium,total,gross_premium,1594819419.0,data/raw/annual_report_2021.pdf,71,Statement of comprehensive income / financial position
+2020,2020,4,life,_market,,ceded premium,total,ceded_premium,327124596.0,data/raw/annual_report_2021.pdf,71,Statement of comprehensive income / financial position
+2020,2020,4,life,_market,,net premium,total,net_premium,1267694823.0,data/raw/annual_report_2021.pdf,71,Statement of comprehensive income / financial position
+2020,2020,4,life,_market,,investment income,total,investment_income,194926969.0,data/raw/annual_report_2021.pdf,71,Statement of comprehensive income / financial position
+2020,2020,4,life,_market,,claims,total,claims,735390611.0,data/raw/annual_report_2021.pdf,71,Statement of comprehensive income / financial position
+2020,2020,4,life,_market,,commission,total,commission,223978816.0,data/raw/annual_report_2021.pdf,71,Statement of comprehensive income / financial position
+2020,2020,4,life,_market,,management expenses,total,management_expenses,661866950.0,data/raw/annual_report_2021.pdf,71,Statement of comprehensive income / financial position
+2020,2020,4,life,_market,,profit before tax,total,profit_before_tax,79073121.0,data/raw/annual_report_2021.pdf,71,Statement of comprehensive income / financial position
+2020,2020,4,life,_market,,profit after tax,total,profit_after_tax,52978398.0,data/raw/annual_report_2021.pdf,71,Statement of comprehensive income / financial position
+2020,2020,4,life,_market,,total assets,total,total_assets,2539974015.0,data/raw/annual_report_2021.pdf,71,Statement of comprehensive income / financial position
+2021,2021,4,life,_market,,gross premium,total,gross_premium,1830785995.0,data/raw/annual_report_2021.pdf,71,Statement of comprehensive income / financial position
+2021,2021,4,life,_market,,ceded premium,total,ceded_premium,342243692.0,data/raw/annual_report_2021.pdf,71,Statement of comprehensive income / financial position
+2021,2021,4,life,_market,,net premium,total,net_premium,1488542303.0,data/raw/annual_report_2021.pdf,71,Statement of comprehensive income / financial position
+2021,2021,4,life,_market,,investment income,total,investment_income,292385410.0,data/raw/annual_report_2021.pdf,71,Statement of comprehensive income / financial position
+2021,2021,4,life,_market,,claims,total,claims,1064866865.0,data/raw/annual_report_2021.pdf,71,Statement of comprehensive income / financial position
+2021,2021,4,life,_market,,commission,total,commission,343663921.0,data/raw/annual_report_2021.pdf,71,Statement of comprehensive income / financial position
+2021,2021,4,life,_market,,management expenses,total,management_expenses,702118190.0,data/raw/annual_report_2021.pdf,71,Statement of comprehensive income / financial position
+2021,2021,4,life,_market,,profit before tax,total,profit_before_tax,52048916.0,data/raw/annual_report_2021.pdf,71,Statement of comprehensive income / financial position
+2021,2021,4,life,_market,,profit after tax,total,profit_after_tax,45268321.0,data/raw/annual_report_2021.pdf,71,Statement of comprehensive income / financial position
+2021,2021,4,life,_market,,total assets,total,total_assets,2948592751.0,data/raw/annual_report_2021.pdf,71,Statement of comprehensive income / financial position
+2022,2022,4,life,_market,,gross premium,total,gross_premium,2166104474.0,data/raw/annual_report_2023.pdf,85,Statement of comprehensive income / financial position
+2022,2022,4,life,_market,,ceded premium,total,ceded_premium,325477554.0,data/raw/annual_report_2023.pdf,85,Statement of comprehensive income / financial position
+2022,2022,4,life,_market,,net premium,total,net_premium,1840626920.0,data/raw/annual_report_2023.pdf,85,Statement of comprehensive income / financial position
+2022,2022,4,life,_market,,investment income,total,investment_income,296164596.0,data/raw/annual_report_2023.pdf,85,Statement of comprehensive income / financial position
+2022,2022,4,life,_market,,claims,total,claims,1114230994.0,data/raw/annual_report_2023.pdf,85,Statement of comprehensive income / financial position
+2022,2022,4,life,_market,,commission,total,commission,408118607.0,data/raw/annual_report_2023.pdf,85,Statement of comprehensive income / financial position
+2022,2022,4,life,_market,,management expenses,total,management_expenses,820970264.0,data/raw/annual_report_2023.pdf,85,Statement of comprehensive income / financial position
+2022,2022,4,life,_market,,profit before tax,total,profit_before_tax,88071894.0,data/raw/annual_report_2023.pdf,85,Statement of comprehensive income / financial position
+2022,2022,4,life,_market,,profit after tax,total,profit_after_tax,145462012.0,data/raw/annual_report_2023.pdf,85,Statement of comprehensive income / financial position
+2022,2022,4,life,_market,,total assets,total,total_assets,3442688506.0,data/raw/annual_report_2023.pdf,85,Statement of comprehensive income / financial position
+2023,2023,4,life,_market,,gross premium,total,gross_premium,2600801891.0,data/raw/annual_report_2023.pdf,85,Statement of comprehensive income / financial position
+2023,2023,4,life,_market,,ceded premium,total,ceded_premium,350840041.0,data/raw/annual_report_2023.pdf,85,Statement of comprehensive income / financial position
+2023,2023,4,life,_market,,net premium,total,net_premium,2249961850.0,data/raw/annual_report_2023.pdf,85,Statement of comprehensive income / financial position
+2023,2023,4,life,_market,,investment income,total,investment_income,428523132.0,data/raw/annual_report_2023.pdf,85,Statement of comprehensive income / financial position
+2023,2023,4,life,_market,,claims,total,claims,1474518673.0,data/raw/annual_report_2023.pdf,85,Statement of comprehensive income / financial position
+2023,2023,4,life,_market,,commission,total,commission,402597359.0,data/raw/annual_report_2023.pdf,85,Statement of comprehensive income / financial position
+2023,2023,4,life,_market,,management expenses,total,management_expenses,1266140480.0,data/raw/annual_report_2023.pdf,85,Statement of comprehensive income / financial position
+2023,2023,4,life,_market,,profit before tax,total,profit_before_tax,111781879.0,data/raw/annual_report_2023.pdf,85,Statement of comprehensive income / financial position
+2023,2023,4,life,_market,,profit after tax,total,profit_after_tax,117814346.0,data/raw/annual_report_2023.pdf,85,Statement of comprehensive income / financial position
+2023,2023,4,life,_market,,total assets,total,total_assets,4167117065.0,data/raw/annual_report_2023.pdf,85,Statement of comprehensive income / financial position
+2024,2024,4,life,_market,,gross premium,total,gross_premium,3130225890.0,data/raw/insurance_report_2025_Q4.pdf,16,Statement of comprehensive income / financial position
+2024,2024,4,life,_market,,ceded premium,total,ceded_premium,213365406.0,data/raw/insurance_report_2025_Q4.pdf,16,Statement of comprehensive income / financial position
+2024,2024,4,life,_market,,net premium,total,net_premium,2916860484.0,data/raw/insurance_report_2025_Q4.pdf,16,Statement of comprehensive income / financial position
+2024,2024,4,life,_market,,net earned premium,total,net_earned_premium,2916860484.0,data/raw/insurance_report_2025_Q4.pdf,16,Statement of comprehensive income / financial position
+2024,2024,4,life,_market,,investment income,total,investment_income,537564799.0,data/raw/insurance_report_2025_Q4.pdf,16,Statement of comprehensive income / financial position
+2024,2024,4,life,_market,,claims,total,claims,1601745842.0,data/raw/insurance_report_2025_Q4.pdf,16,Statement of comprehensive income / financial position
+2024,2024,4,life,_market,,commission,total,commission,420492158.0,data/raw/insurance_report_2025_Q4.pdf,16,Statement of comprehensive income / financial position
+2024,2024,4,life,_market,,management expenses,total,management_expenses,1319797659.0,data/raw/insurance_report_2025_Q4.pdf,16,Statement of comprehensive income / financial position
+2024,2024,4,life,_market,,total assets,total,total_assets,4652864917.0,data/raw/insurance_report_2025_Q4.pdf,16,Statement of comprehensive income / financial position
+2025,2025,4,life,_market,,gross premium,total,gross_premium,3617629518.0,data/raw/insurance_report_2025_Q4.pdf,16,Statement of comprehensive income / financial position
+2025,2025,4,life,_market,,ceded premium,total,ceded_premium,326857857.0,data/raw/insurance_report_2025_Q4.pdf,16,Statement of comprehensive income / financial position
+2025,2025,4,life,_market,,net premium,total,net_premium,3290771661.0,data/raw/insurance_report_2025_Q4.pdf,16,Statement of comprehensive income / financial position
+2025,2025,4,life,_market,,net earned premium,total,net_earned_premium,3290771661.0,data/raw/insurance_report_2025_Q4.pdf,16,Statement of comprehensive income / financial position
+2025,2025,4,life,_market,,investment income,total,investment_income,733576526.0,data/raw/insurance_report_2025_Q4.pdf,16,Statement of comprehensive income / financial position
+2025,2025,4,life,_market,,claims,total,claims,1963971984.0,data/raw/insurance_report_2025_Q4.pdf,16,Statement of comprehensive income / financial position
+2025,2025,4,life,_market,,commission,total,commission,497638215.0,data/raw/insurance_report_2025_Q4.pdf,16,Statement of comprehensive income / financial position
+2025,2025,4,life,_market,,management expenses,total,management_expenses,1433670798.0,data/raw/insurance_report_2025_Q4.pdf,16,Statement of comprehensive income / financial position
+2025,2025,4,life,_market,,total assets,total,total_assets,5709323703.0,data/raw/insurance_report_2025_Q4.pdf,16,Statement of comprehensive income / financial position
+2025,2025,3,life,_market,,gross premium,total,gross_premium,2776342743.0,data/raw/insurance_report_2026_Q3.pdf,14,Statement of comprehensive income / financial position
+2025,2025,3,life,_market,,ceded premium,total,ceded_premium,316608003.0,data/raw/insurance_report_2026_Q3.pdf,14,Statement of comprehensive income / financial position
+2025,2025,3,life,_market,,net premium,total,net_premium,2459734740.0,data/raw/insurance_report_2026_Q3.pdf,14,Statement of comprehensive income / financial position
+2025,2025,3,life,_market,,investment income,total,investment_income,503422492.0,data/raw/insurance_report_2026_Q3.pdf,14,Statement of comprehensive income / financial position
+2025,2025,3,life,_market,,claims,total,claims,1492596353.0,data/raw/insurance_report_2026_Q3.pdf,14,Statement of comprehensive income / financial position
+2025,2025,3,life,_market,,commission,total,commission,372806339.0,data/raw/insurance_report_2026_Q3.pdf,14,Statement of comprehensive income / financial position
+2025,2025,3,life,_market,,management expenses,total,management_expenses,1086307009.0,data/raw/insurance_report_2026_Q3.pdf,14,Statement of comprehensive income / financial position
+2025,2025,3,life,_market,,total assets,total,total_assets,5578342775.0,data/raw/insurance_report_2026_Q3.pdf,14,Statement of comprehensive income / financial position
+2026,2026,3,life,_market,,gross premium,total,gross_premium,3414026852.0,data/raw/insurance_report_2026_Q3.pdf,14,Statement of comprehensive income / financial position
+2026,2026,3,life,_market,,ceded premium,total,ceded_premium,477327181.0,data/raw/insurance_report_2026_Q3.pdf,14,Statement of comprehensive income / financial position
+2026,2026,3,life,_market,,net premium,total,net_premium,2936699671.0,data/raw/insurance_report_2026_Q3.pdf,14,Statement of comprehensive income / financial position
+2026,2026,3,life,_market,,investment income,total,investment_income,646645127.0,data/raw/insurance_report_2026_Q3.pdf,14,Statement of comprehensive income / financial position
+2026,2026,3,life,_market,,claims,total,claims,1616158912.0,data/raw/insurance_report_2026_Q3.pdf,14,Statement of comprehensive income / financial position
+2026,2026,3,life,_market,,commission,total,commission,488080422.0,data/raw/insurance_report_2026_Q3.pdf,14,Statement of comprehensive income / financial position
+2026,2026,3,life,_market,,management expenses,total,management_expenses,1314468536.0,data/raw/insurance_report_2026_Q3.pdf,14,Statement of comprehensive income / financial position
+2026,2026,3,life,_market,,total assets,total,total_assets,6943475423.0,data/raw/insurance_report_2026_Q3.pdf,14,Statement of comprehensive income / financial position
+2025,2024,4,non_life,_market,,insurance revenue,nl_total,insurance_revenue,6009791327,data/raw/annual_report_2025.pdf,94,IFRS 17 statement (audited)
+2025,2025,4,non_life,_market,,insurance revenue,nl_total,insurance_revenue,6663575597,data/raw/annual_report_2025.pdf,94,IFRS 17 statement (audited)
+2025,2024,4,non_life,_market,,insurance service expenses,nl_total,insurance_service_expenses,5217742232,data/raw/annual_report_2025.pdf,94,IFRS 17 statement (audited)
+2025,2025,4,non_life,_market,,insurance service expenses,nl_total,insurance_service_expenses,3053824005,data/raw/annual_report_2025.pdf,94,IFRS 17 statement (audited)
+2025,2024,4,non_life,_market,,insurance service result,nl_total,insurance_service_result,741215311,data/raw/annual_report_2025.pdf,94,IFRS 17 statement (audited)
+2025,2025,4,non_life,_market,,insurance service result,nl_total,insurance_service_result,1189274021,data/raw/annual_report_2025.pdf,94,IFRS 17 statement (audited)
+2025,2024,4,life,_market,,insurance revenue,total,insurance_revenue,2639877067,data/raw/annual_report_2025.pdf,100,IFRS 17 statement (audited)
+2025,2025,4,life,_market,,insurance revenue,total,insurance_revenue,2938419831,data/raw/annual_report_2025.pdf,100,IFRS 17 statement (audited)
+2025,2024,4,life,_market,,insurance service expenses,total,insurance_service_expenses,2204405026,data/raw/annual_report_2025.pdf,100,IFRS 17 statement (audited)
+2025,2025,4,life,_market,,insurance service expenses,total,insurance_service_expenses,2304780914,data/raw/annual_report_2025.pdf,100,IFRS 17 statement (audited)
+2025,2024,4,life,_market,,insurance service result,total,insurance_service_result,288606851,data/raw/annual_report_2025.pdf,100,IFRS 17 statement (audited)
+2025,2025,4,life,_market,,insurance service result,total,insurance_service_result,421070414,data/raw/annual_report_2025.pdf,100,IFRS 17 statement (audited)
+2025,2024,4,life,_market,,profit before tax,total,profit_before_tax,226369558,data/raw/annual_report_2025.pdf,100,IFRS 17 statement (audited)
+2025,2025,4,life,_market,,profit before tax,total,profit_before_tax,524527705,data/raw/annual_report_2025.pdf,100,IFRS 17 statement (audited)
+2025,2024,4,life,_market,,profit after tax,total,profit_after_tax,272383456,data/raw/annual_report_2025.pdf,100,IFRS 17 statement (audited)
+2025,2025,4,life,_market,,profit after tax,total,profit_after_tax,436360927,data/raw/annual_report_2025.pdf,100,IFRS 17 statement (audited)
+2016,2016,4,non_life,_market,,Property,nl_property,gross_premium,449127745.85,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Accident,nl_accident,gross_premium,172929524.06,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Guarantee,nl_bonds,gross_premium,42084867.83,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Engineering,nl_engineering,gross_premium,143880727.59,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Motor,nl_motor,gross_premium,716825244.58,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Marine,nl_marine_aviation,gross_premium,30142417.2,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Miscellaneous,nl_other,gross_premium,34112633.64,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Agriculture,nl_agriculture,gross_premium,50608014.12,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Property,nl_property,ceded_premium,372550344.93,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Accident,nl_accident,ceded_premium,94593039.02,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Guarantee,nl_bonds,ceded_premium,14205578.49,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Engineering,nl_engineering,ceded_premium,94987889.84,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Motor,nl_motor,ceded_premium,90547999.5,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Marine,nl_marine_aviation,ceded_premium,16908512.45,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Miscellaneous,nl_other,ceded_premium,15250147.54,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Agriculture,nl_agriculture,ceded_premium,28985522.23,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Property,nl_property,net_earned_premium,74691722.67,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Accident,nl_accident,net_earned_premium,77552936.39,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Guarantee,nl_bonds,net_earned_premium,24811348.14,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Engineering,nl_engineering,net_earned_premium,43340201.89,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Motor,nl_motor,net_earned_premium,614388874.94,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Marine,nl_marine_aviation,net_earned_premium,12692151.03,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Miscellaneous,nl_other,net_earned_premium,17402111.29,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Agriculture,nl_agriculture,net_earned_premium,20474600.51,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Net premiums after change in fund,nl_total,net_earned_premium,885353946.86,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Property,nl_property,claims,30062568.62,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Accident,nl_accident,claims,31178269.97,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Guarantee,nl_bonds,claims,2805320.45,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Engineering,nl_engineering,claims,13455398.66,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Motor,nl_motor,claims,280100962.13,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Marine,nl_marine_aviation,claims,5847670.35,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Miscellaneous,nl_other,claims,7568323.83,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Agriculture,nl_agriculture,claims,9995151.99,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Property,nl_property,management_expenses,70368630.11,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Accident,nl_accident,management_expenses,41365439.47,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Guarantee,nl_bonds,management_expenses,14815991.22,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Engineering,nl_engineering,management_expenses,40611769.05,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Motor,nl_motor,management_expenses,286515683.5,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Marine,nl_marine_aviation,management_expenses,10668073.41,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Miscellaneous,nl_other,management_expenses,23017580.5,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,non_life,_market,,Agriculture,nl_agriculture,management_expenses,15667436.73,data/raw/annual_report_2016.pdf,43,Performance per class of business
+2016,2016,4,life,_market,,Life (individual and group),individual_life,gross_premium,595418722.31,data/raw/annual_report_2016.pdf,48,Performance per class of business
+2016,2016,4,life,_market,,Health,health,gross_premium,211920591.41,data/raw/annual_report_2016.pdf,48,Performance per class of business
+2016,2016,4,life,_market,,Fund,other_life,gross_premium,7188518.04,data/raw/annual_report_2016.pdf,48,Performance per class of business
+2016,2016,4,life,_market,,Microinsurance,other_life,gross_premium,640095.25,data/raw/annual_report_2016.pdf,48,Performance per class of business
+2016,2016,4,life,_market,,Life (individual and group),individual_life,ceded_premium,112678558.15,data/raw/annual_report_2016.pdf,48,Performance per class of business
+2016,2016,4,life,_market,,Health,health,ceded_premium,74116741.85,data/raw/annual_report_2016.pdf,48,Performance per class of business
+2016,2016,4,life,_market,,Fund,other_life,ceded_premium,0,data/raw/annual_report_2016.pdf,48,Performance per class of business
+2016,2016,4,life,_market,,Microinsurance,other_life,ceded_premium,0,data/raw/annual_report_2016.pdf,48,Performance per class of business
+2016,2016,4,life,_market,,Life (individual and group),individual_life,net_earned_premium,448508402.71,data/raw/annual_report_2016.pdf,48,Performance per class of business
+2016,2016,4,life,_market,,Health,health,net_earned_premium,132841981.9,data/raw/annual_report_2016.pdf,48,Performance per class of business
+2016,2016,4,life,_market,,Fund,other_life,net_earned_premium,7246663.84,data/raw/annual_report_2016.pdf,48,Performance per class of business
+2016,2016,4,life,_market,,Microinsurance,other_life,net_earned_premium,674208.55,data/raw/annual_report_2016.pdf,48,Performance per class of business
+2016,2016,4,life,_market,,Net premiums after change in fund,total,net_earned_premium,589271257,data/raw/annual_report_2016.pdf,48,Performance per class of business
+2016,2016,4,life,_market,,Life (individual and group),individual_life,claims,240062231.6,data/raw/annual_report_2016.pdf,48,Performance per class of business
+2016,2016,4,life,_market,,Health,health,claims,98377900.05,data/raw/annual_report_2016.pdf,48,Performance per class of business
+2016,2016,4,life,_market,,Fund,other_life,claims,5399451.11,data/raw/annual_report_2016.pdf,48,Performance per class of business
+2016,2016,4,life,_market,,Microinsurance,other_life,claims,66383.24,data/raw/annual_report_2016.pdf,48,Performance per class of business
+2016,2016,4,life,_market,,Life (individual and group),individual_life,commission,76193040.28,data/raw/annual_report_2016.pdf,48,Performance per class of business
+2016,2016,4,life,_market,,Health,health,commission,3652298.43,data/raw/annual_report_2016.pdf,48,Performance per class of business
+2016,2016,4,life,_market,,Fund,other_life,commission,43286.54,data/raw/annual_report_2016.pdf,48,Performance per class of business
+2016,2016,4,life,_market,,Microinsurance,other_life,commission,7599.75,data/raw/annual_report_2016.pdf,48,Performance per class of business
+2016,2016,4,life,_market,,Life (individual and group),individual_life,management_expenses,294475674.61,data/raw/annual_report_2016.pdf,48,Performance per class of business
+2016,2016,4,life,_market,,Health,health,management_expenses,21724430.74,data/raw/annual_report_2016.pdf,48,Performance per class of business
+2016,2016,4,life,_market,,Fund,other_life,management_expenses,7220172.53,data/raw/annual_report_2016.pdf,48,Performance per class of business
+2016,2016,4,life,_market,,Microinsurance,other_life,management_expenses,1632366.12,data/raw/annual_report_2016.pdf,48,Performance per class of business
+2013,2013,4,non_life,_market,,motor,nl_motor,gross_premium,430895667.6,data/raw/annual_report_2014.pdf,23,Premium per class of business: printed share x market
+2013,2013,4,non_life,_market,,property,nl_property,gross_premium,290854575.63,data/raw/annual_report_2014.pdf,23,Premium per class of business: printed share x market
+2013,2013,4,non_life,_market,,engineering,nl_engineering,gross_premium,75406741.83,data/raw/annual_report_2014.pdf,23,Premium per class of business: printed share x market
+2013,2013,4,non_life,_market,,accident,nl_accident,gross_premium,161585875.35,data/raw/annual_report_2014.pdf,23,Premium per class of business: printed share x market
+2013,2013,4,non_life,_market,,marine aviation,nl_marine_aviation,gross_premium,43089566.76,data/raw/annual_report_2014.pdf,23,Premium per class of business: printed share x market
+2014,2014,4,non_life,_market,,motor,nl_motor,gross_premium,522800396.68,data/raw/annual_report_2014.pdf,23,Premium per class of business: printed share x market
+2014,2014,4,non_life,_market,,property,nl_property,gross_premium,316111867.76,data/raw/annual_report_2014.pdf,23,Premium per class of business: printed share x market
+2014,2014,4,non_life,_market,,engineering,nl_engineering,gross_premium,121581487.6,data/raw/annual_report_2014.pdf,23,Premium per class of business: printed share x market
+2014,2014,4,non_life,_market,,accident,nl_accident,gross_premium,109423338.84,data/raw/annual_report_2014.pdf,23,Premium per class of business: printed share x market
+2014,2014,4,non_life,_market,,marine aviation,nl_marine_aviation,gross_premium,48632595.04,data/raw/annual_report_2014.pdf,23,Premium per class of business: printed share x market
+2014,2014,4,non_life,_market,,liability,nl_liability,gross_premium,24316297.52,data/raw/annual_report_2014.pdf,23,Premium per class of business: printed share x market
+2014,2014,4,non_life,_market,,bonds,nl_bonds,gross_premium,24316297.52,data/raw/annual_report_2014.pdf,23,Premium per class of business: printed share x market
+2014,2014,4,non_life,_market,,other,nl_other,gross_premium,48632595.04,data/raw/annual_report_2014.pdf,23,Premium per class of business: printed share x market
+2021,2021,4,non_life,_market,,property,nl_property,gross_premium,1377139193.7,data/raw/annual_report_2021.pdf,65,Premium per class of business: printed share x market
+2021,2021,4,non_life,_market,,motor,nl_motor,gross_premium,1233101675.99,data/raw/annual_report_2021.pdf,65,Premium per class of business: printed share x market
+2021,2021,4,non_life,_market,,accident,nl_accident,gross_premium,281048815.04,data/raw/annual_report_2021.pdf,65,Premium per class of business: printed share x market
+2021,2021,4,non_life,_market,,engineering,nl_engineering,gross_premium,210786611.28,data/raw/annual_report_2021.pdf,65,Premium per class of business: printed share x market
+2021,2021,4,non_life,_market,,marine aviation,nl_marine_aviation,gross_premium,105393305.64,data/raw/annual_report_2021.pdf,65,Premium per class of business: printed share x market
+2021,2021,4,non_life,_market,,agriculture,nl_agriculture,gross_premium,105393305.64,data/raw/annual_report_2021.pdf,65,Premium per class of business: printed share x market
+2021,2021,4,non_life,_market,,other,nl_other,gross_premium,105393305.64,data/raw/annual_report_2021.pdf,65,Premium per class of business: printed share x market
+2021,2021,4,non_life,_market,,bonds,nl_bonds,gross_premium,77288424.14,data/raw/annual_report_2021.pdf,65,Premium per class of business: printed share x market
+2021,2021,4,non_life,_market,,liability,nl_liability,gross_premium,35131101.88,data/raw/annual_report_2021.pdf,65,Premium per class of business: printed share x market
+2022,2022,4,non_life,_market,,property,nl_property,gross_premium,1535112945.49,data/raw/annual_report_2022.pdf,86,Premium per class of business: printed share x market
+2022,2022,4,non_life,_market,,motor,nl_motor,gross_premium,1295372384.73,data/raw/annual_report_2022.pdf,86,Premium per class of business: printed share x market
+2022,2022,4,non_life,_market,,accident,nl_accident,gross_premium,261781225.21,data/raw/annual_report_2022.pdf,86,Premium per class of business: printed share x market
+2022,2022,4,non_life,_market,,engineering,nl_engineering,gross_premium,236260455.84,data/raw/annual_report_2022.pdf,86,Premium per class of business: printed share x market
+2022,2022,4,non_life,_market,,agriculture,nl_agriculture,gross_premium,198752658.43,data/raw/annual_report_2022.pdf,86,Premium per class of business: printed share x market
+2022,2022,4,non_life,_market,,marine aviation,nl_marine_aviation,gross_premium,100536364.19,data/raw/annual_report_2022.pdf,86,Premium per class of business: printed share x market
+2022,2022,4,non_life,_market,,other,nl_other,gross_premium,104403147.43,data/raw/annual_report_2022.pdf,86,Premium per class of business: printed share x market
+2022,2022,4,non_life,_market,,bonds,nl_bonds,gross_premium,95509545.98,data/raw/annual_report_2022.pdf,86,Premium per class of business: printed share x market
+2022,2022,4,non_life,_market,,liability,nl_liability,gross_premium,36347762.44,data/raw/annual_report_2022.pdf,86,Premium per class of business: printed share x market
+2023,2023,4,non_life,_market,,property,nl_property,gross_premium,1965385316.31,data/raw/annual_report_2023.pdf,79,Premium per class of business: printed share x market
+2023,2023,4,non_life,_market,,motor,nl_motor,gross_premium,1713412839.86,data/raw/annual_report_2023.pdf,79,Premium per class of business: printed share x market
+2023,2023,4,non_life,_market,,accident,nl_accident,gross_premium,352761467.03,data/raw/annual_report_2023.pdf,79,Premium per class of business: printed share x market
+2023,2023,4,non_life,_market,,other,nl_other,gross_premium,352761467.03,data/raw/annual_report_2023.pdf,79,Premium per class of business: printed share x market
+2023,2023,4,non_life,_market,,engineering,nl_engineering,gross_premium,302366971.74,data/raw/annual_report_2023.pdf,79,Premium per class of business: printed share x market
+2023,2023,4,non_life,_market,,marine aviation,nl_marine_aviation,gross_premium,151183485.87,data/raw/annual_report_2023.pdf,79,Premium per class of business: printed share x market
+2023,2023,4,non_life,_market,,bonds,nl_bonds,gross_premium,100788990.58,data/raw/annual_report_2023.pdf,79,Premium per class of business: printed share x market
+2023,2023,4,non_life,_market,,liability,nl_liability,gross_premium,50394495.29,data/raw/annual_report_2023.pdf,79,Premium per class of business: printed share x market
+2025,2025,4,non_life,_market,,property,nl_property,insurance_revenue,2285606429.77,data/raw/annual_report_2025.pdf,91,Premium per class of business: printed share x market
+2025,2025,4,non_life,_market,,motor,nl_motor,insurance_revenue,1765847533.21,data/raw/annual_report_2025.pdf,91,Premium per class of business: printed share x market
+2025,2025,4,non_life,_market,,marine aviation,nl_marine_aviation,insurance_revenue,1026190641.94,data/raw/annual_report_2025.pdf,91,Premium per class of business: printed share x market
+2025,2025,4,non_life,_market,,other,nl_other,insurance_revenue,693011862.09,data/raw/annual_report_2025.pdf,91,Premium per class of business: printed share x market
+2025,2025,4,non_life,_market,,accident,nl_accident,insurance_revenue,453123140.6,data/raw/annual_report_2025.pdf,91,Premium per class of business: printed share x market
+2025,2025,4,non_life,_market,,engineering,nl_engineering,insurance_revenue,313188053.06,data/raw/annual_report_2025.pdf,91,Premium per class of business: printed share x market
+2025,2025,4,non_life,_market,,bonds,nl_bonds,insurance_revenue,113280785.15,data/raw/annual_report_2025.pdf,91,Premium per class of business: printed share x market
+2025,2025,4,non_life,_market,,liability,nl_liability,insurance_revenue,13327151.19,data/raw/annual_report_2025.pdf,91,Premium per class of business: printed share x market
+2013,2013,4,life,_market,,individual life,individual_life,gross_premium,332185036.54,data/raw/annual_report_2014.pdf,26,Premium per class of business: printed share x market
+2013,2013,4,life,_market,,health,health,gross_premium,59495827.44,data/raw/annual_report_2014.pdf,26,Premium per class of business: printed share x market
+2013,2013,4,life,_market,,other life,other_life,gross_premium,104117698.02,data/raw/annual_report_2014.pdf,26,Premium per class of business: printed share x market
+2014,2014,4,life,_market,,individual life,individual_life,gross_premium,433876527.7,data/raw/annual_report_2014.pdf,26,Premium per class of business: printed share x market
+2014,2014,4,life,_market,,health,health,gross_premium,86775305.54,data/raw/annual_report_2014.pdf,26,Premium per class of business: printed share x market
+2014,2014,4,life,_market,,other life,other_life,gross_premium,99171777.76,data/raw/annual_report_2014.pdf,26,Premium per class of business: printed share x market
+2015,2015,4,life,_market,,individual life,individual_life,gross_premium,444963487.28,data/raw/annual_report_2016.pdf,47,Premium per class of business: printed share x market
+2015,2015,4,life,_market,,health,health,gross_premium,129182947.92,data/raw/annual_report_2016.pdf,47,Premium per class of business: printed share x market
+2015,2015,4,life,_market,,other life,other_life,gross_premium,143536608.8,data/raw/annual_report_2016.pdf,47,Premium per class of business: printed share x market
+2021,2021,4,life,_market,,individual life,individual_life,gross_premium,915392997.5,data/raw/annual_report_2021.pdf,70,Premium per class of business: printed share x market
+2021,2021,4,life,_market,,health,health,gross_premium,787237977.85,data/raw/annual_report_2021.pdf,70,Premium per class of business: printed share x market
+2021,2021,4,life,_market,,funeral,funeral,gross_premium,54923579.85,data/raw/annual_report_2021.pdf,70,Premium per class of business: printed share x market
+2021,2021,4,life,_market,,credit life,credit_life,gross_premium,18307859.95,data/raw/annual_report_2021.pdf,70,Premium per class of business: printed share x market
+2021,2021,4,life,_market,,other life,other_life,gross_premium,54923579.85,data/raw/annual_report_2021.pdf,70,Premium per class of business: printed share x market
+2022,2022,4,life,_market,,individual life,individual_life,gross_premium,1039730147.52,data/raw/annual_report_2022.pdf,90,Premium per class of business: printed share x market
+2022,2022,4,life,_market,,health,health,gross_premium,931424923.82,data/raw/annual_report_2022.pdf,90,Premium per class of business: printed share x market
+2022,2022,4,life,_market,,credit life,credit_life,gross_premium,86644178.96,data/raw/annual_report_2022.pdf,90,Premium per class of business: printed share x market
+2022,2022,4,life,_market,,funeral,funeral,gross_premium,64983134.22,data/raw/annual_report_2022.pdf,90,Premium per class of business: printed share x market
+2022,2022,4,life,_market,,other life,other_life,gross_premium,43322089.48,data/raw/annual_report_2022.pdf,90,Premium per class of business: printed share x market
+2023,2023,4,life,_market,,individual life,individual_life,gross_premium,1378425002.23,data/raw/annual_report_2023.pdf,84,Premium per class of business: printed share x market
+2023,2023,4,life,_market,,health,health,gross_premium,1170360850.95,data/raw/annual_report_2023.pdf,84,Premium per class of business: printed share x market
+2023,2023,4,life,_market,,other life,other_life,gross_premium,52016037.82,data/raw/annual_report_2023.pdf,84,Premium per class of business: printed share x market
+2025,2025,4,life,_market,,individual life,individual_life,insurance_revenue,1586746708.74,data/raw/annual_report_2025.pdf,98,Premium per class of business: printed share x market
+2025,2025,4,life,_market,,health,health,insurance_revenue,881525949.3,data/raw/annual_report_2025.pdf,98,Premium per class of business: printed share x market
+2025,2025,4,life,_market,,investments,investments,insurance_revenue,235073586.48,data/raw/annual_report_2025.pdf,98,Premium per class of business: printed share x market
+2025,2025,4,life,_market,,annuities,annuities,insurance_revenue,235073586.48,data/raw/annual_report_2025.pdf,98,Premium per class of business: printed share x market
+2013,2013,4,life,sanlam_life_zm,sanlam,share x market,total,gross_premium,165051341.29,data/raw/annual_report_2013.pdf,37,Market share chart: printed share x market premium
+2013,2013,4,life,sanlam_life_zm,sanlam,Market share,total,market_share_pct,33.29,data/raw/annual_report_2013.pdf,37,Market share chart
+2013,2013,4,life,madison_life_zm,madison,share x market,total,gross_premium,125982414.6,data/raw/annual_report_2013.pdf,37,Market share chart: printed share x market premium
+2013,2013,4,life,madison_life_zm,madison,Market share,total,market_share_pct,25.41,data/raw/annual_report_2013.pdf,37,Market share chart
+2013,2013,4,life,zsic_life_zm,zsic,share x market,total,gross_premium,102729462.05,data/raw/annual_report_2013.pdf,37,Market share chart: printed share x market premium
+2013,2013,4,life,zsic_life_zm,zsic,Market share,total,market_share_pct,20.72,data/raw/annual_report_2013.pdf,37,Market share chart
+2013,2013,4,life,prudential_life_zm,prudential,share x market,total,gross_premium,56620195.78,data/raw/annual_report_2013.pdf,37,Market share chart: printed share x market premium
+2013,2013,4,life,prudential_life_zm,prudential,Market share,total,market_share_pct,11.42,data/raw/annual_report_2013.pdf,37,Market share chart
+2013,2013,4,life,absa_life_zm,absa,share x market,total,gross_premium,33615142.5,data/raw/annual_report_2013.pdf,37,Market share chart: printed share x market premium
+2013,2013,4,life,absa_life_zm,absa,Market share,total,market_share_pct,6.78,data/raw/annual_report_2013.pdf,37,Market share chart
+2013,2013,4,life,hollard_life_zm,hollard,share x market,total,gross_premium,5156305.04,data/raw/annual_report_2013.pdf,37,Market share chart: printed share x market premium
+2013,2013,4,life,hollard_life_zm,hollard,Market share,total,market_share_pct,1.04,data/raw/annual_report_2013.pdf,37,Market share chart
+2013,2013,4,life,blue_life_zm,blue,share x market,total,gross_premium,4957985.62,data/raw/annual_report_2013.pdf,37,Market share chart: printed share x market premium
+2013,2013,4,life,blue_life_zm,blue,Market share,total,market_share_pct,1.0,data/raw/annual_report_2013.pdf,37,Market share chart
+2013,2013,4,life,onelife_life_zm,onelife,share x market,total,gross_premium,1685715.11,data/raw/annual_report_2013.pdf,37,Market share chart: printed share x market premium
+2013,2013,4,life,onelife_life_zm,onelife,Market share,total,market_share_pct,0.34,data/raw/annual_report_2013.pdf,37,Market share chart
+2014,2014,4,life,sanlam_life_zm,sanlam,share x market,total,gross_premium,223136499.96,data/raw/annual_report_2014.pdf,27,Market share chart: printed share x market premium
+2014,2014,4,life,sanlam_life_zm,sanlam,Market share,total,market_share_pct,36.0,data/raw/annual_report_2014.pdf,27,Market share chart
+2014,2014,4,life,madison_life_zm,madison,share x market,total,gross_premium,130162958.31,data/raw/annual_report_2014.pdf,27,Market share chart: printed share x market premium
+2014,2014,4,life,madison_life_zm,madison,Market share,total,market_share_pct,21.0,data/raw/annual_report_2014.pdf,27,Market share chart
+2014,2014,4,life,zsic_life_zm,zsic,share x market,total,gross_premium,130162958.31,data/raw/annual_report_2014.pdf,27,Market share chart: printed share x market premium
+2014,2014,4,life,zsic_life_zm,zsic,Market share,total,market_share_pct,21.0,data/raw/annual_report_2014.pdf,27,Market share chart
+2014,2014,4,life,prudential_life_zm,prudential,share x market,total,gross_premium,92973541.65,data/raw/annual_report_2014.pdf,27,Market share chart: printed share x market premium
+2014,2014,4,life,prudential_life_zm,prudential,Market share,total,market_share_pct,15.0,data/raw/annual_report_2014.pdf,27,Market share chart
+2014,2014,4,life,absa_life_zm,absa,share x market,total,gross_premium,37189416.66,data/raw/annual_report_2014.pdf,27,Market share chart: printed share x market premium
+2014,2014,4,life,absa_life_zm,absa,Market share,total,market_share_pct,6.0,data/raw/annual_report_2014.pdf,27,Market share chart
+2014,2014,4,life,hollard_life_zm,hollard,share x market,total,gross_premium,6198236.11,data/raw/annual_report_2014.pdf,27,Market share chart: printed share x market premium
+2014,2014,4,life,hollard_life_zm,hollard,Market share,total,market_share_pct,1.0,data/raw/annual_report_2014.pdf,27,Market share chart
+2015,2015,4,life,sanlam_life_zm,sanlam,share x market,total,gross_premium,236835404.52,data/raw/annual_report_2015.pdf,24,Market share chart: printed share x market premium
+2015,2015,4,life,sanlam_life_zm,sanlam,Market share,total,market_share_pct,33.0,data/raw/annual_report_2015.pdf,24,Market share chart
+2015,2015,4,life,zsic_life_zm,zsic,share x market,total,gross_premium,150713439.24,data/raw/annual_report_2015.pdf,24,Market share chart: printed share x market premium
+2015,2015,4,life,zsic_life_zm,zsic,Market share,total,market_share_pct,21.0,data/raw/annual_report_2015.pdf,24,Market share chart
+2015,2015,4,life,madison_life_zm,madison,share x market,total,gross_premium,136359778.36,data/raw/annual_report_2015.pdf,24,Market share chart: printed share x market premium
+2015,2015,4,life,madison_life_zm,madison,Market share,total,market_share_pct,19.0,data/raw/annual_report_2015.pdf,24,Market share chart
+2015,2015,4,life,prudential_life_zm,prudential,share x market,total,gross_premium,86121965.28,data/raw/annual_report_2015.pdf,24,Market share chart: printed share x market premium
+2015,2015,4,life,prudential_life_zm,prudential,Market share,total,market_share_pct,12.0,data/raw/annual_report_2015.pdf,24,Market share chart
+2015,2015,4,life,absa_life_zm,absa,share x market,total,gross_premium,43060982.64,data/raw/annual_report_2015.pdf,24,Market share chart: printed share x market premium
+2015,2015,4,life,absa_life_zm,absa,Market share,total,market_share_pct,6.0,data/raw/annual_report_2015.pdf,24,Market share chart
+2015,2015,4,life,onelife_life_zm,onelife,share x market,total,gross_premium,28707321.76,data/raw/annual_report_2015.pdf,24,Market share chart: printed share x market premium
+2015,2015,4,life,onelife_life_zm,onelife,Market share,total,market_share_pct,4.0,data/raw/annual_report_2015.pdf,24,Market share chart
+2015,2015,4,life,liberty_life_zm,liberty,share x market,total,gross_premium,21530491.32,data/raw/annual_report_2015.pdf,24,Market share chart: printed share x market premium
+2015,2015,4,life,liberty_life_zm,liberty,Market share,total,market_share_pct,3.0,data/raw/annual_report_2015.pdf,24,Market share chart
+2015,2015,4,life,focus_life_zm,focus,share x market,total,gross_premium,7176830.44,data/raw/annual_report_2015.pdf,24,Market share chart: printed share x market premium
+2015,2015,4,life,focus_life_zm,focus,Market share,total,market_share_pct,1.0,data/raw/annual_report_2015.pdf,24,Market share chart
+2015,2015,4,life,hollard_life_zm,hollard,share x market,total,gross_premium,7176830.44,data/raw/annual_report_2015.pdf,24,Market share chart: printed share x market premium
+2015,2015,4,life,hollard_life_zm,hollard,Market share,total,market_share_pct,1.0,data/raw/annual_report_2015.pdf,24,Market share chart
+2016,2016,4,life,sanlam_life_zm,sanlam,share x market,total,gross_premium,236398698.83,data/raw/annual_report_2016.pdf,52,Market share chart: printed share x market premium
+2016,2016,4,life,sanlam_life_zm,sanlam,Market share,total,market_share_pct,29.0,data/raw/annual_report_2016.pdf,52,Market share chart
+2016,2016,4,life,madison_life_zm,madison,share x market,total,gross_premium,171185264.67,data/raw/annual_report_2016.pdf,52,Market share chart: printed share x market premium
+2016,2016,4,life,madison_life_zm,madison,Market share,total,market_share_pct,21.0,data/raw/annual_report_2016.pdf,52,Market share chart
+2016,2016,4,life,zsic_life_zm,zsic,share x market,total,gross_premium,122275189.05,data/raw/annual_report_2016.pdf,52,Market share chart: printed share x market premium
+2016,2016,4,life,zsic_life_zm,zsic,Market share,total,market_share_pct,15.0,data/raw/annual_report_2016.pdf,52,Market share chart
+2016,2016,4,life,prudential_life_zm,prudential,share x market,total,gross_premium,105971830.51,data/raw/annual_report_2016.pdf,52,Market share chart: printed share x market premium
+2016,2016,4,life,prudential_life_zm,prudential,Market share,total,market_share_pct,13.0,data/raw/annual_report_2016.pdf,52,Market share chart
+2016,2016,4,life,onelife_life_zm,onelife,share x market,total,gross_premium,65213434.16,data/raw/annual_report_2016.pdf,52,Market share chart: printed share x market premium
+2016,2016,4,life,onelife_life_zm,onelife,Market share,total,market_share_pct,8.0,data/raw/annual_report_2016.pdf,52,Market share chart
+2016,2016,4,life,liberty_life_zm,liberty,share x market,total,gross_premium,40758396.35,data/raw/annual_report_2016.pdf,52,Market share chart: printed share x market premium
+2016,2016,4,life,liberty_life_zm,liberty,Market share,total,market_share_pct,5.0,data/raw/annual_report_2016.pdf,52,Market share chart
+2016,2016,4,life,absa_life_zm,absa,share x market,total,gross_premium,40758396.35,data/raw/annual_report_2016.pdf,52,Market share chart: printed share x market premium
+2016,2016,4,life,absa_life_zm,absa,Market share,total,market_share_pct,5.0,data/raw/annual_report_2016.pdf,52,Market share chart
+2016,2016,4,life,focus_life_zm,focus,share x market,total,gross_premium,16303358.54,data/raw/annual_report_2016.pdf,52,Market share chart: printed share x market premium
+2016,2016,4,life,focus_life_zm,focus,Market share,total,market_share_pct,2.0,data/raw/annual_report_2016.pdf,52,Market share chart
+2016,2016,4,life,hollard_life_zm,hollard,share x market,total,gross_premium,16303358.54,data/raw/annual_report_2016.pdf,52,Market share chart: printed share x market premium
+2016,2016,4,life,hollard_life_zm,hollard,Market share,total,market_share_pct,2.0,data/raw/annual_report_2016.pdf,52,Market share chart
+2017,2017,4,life,sanlam_life_zm,sanlam,share x market,total,gross_premium,320140598.3,data/raw/annual_report_2017.pdf,50,Market share chart: printed share x market premium
+2017,2017,4,life,sanlam_life_zm,sanlam,Market share,total,market_share_pct,34.0,data/raw/annual_report_2017.pdf,50,Market share chart
+2017,2017,4,life,madison_life_zm,madison,share x market,total,gross_premium,150654399.2,data/raw/annual_report_2017.pdf,50,Market share chart: printed share x market premium
+2017,2017,4,life,madison_life_zm,madison,Market share,total,market_share_pct,16.0,data/raw/annual_report_2017.pdf,50,Market share chart
+2017,2017,4,life,prudential_life_zm,prudential,share x market,total,gross_premium,141238499.25,data/raw/annual_report_2017.pdf,50,Market share chart: printed share x market premium
+2017,2017,4,life,prudential_life_zm,prudential,Market share,total,market_share_pct,15.0,data/raw/annual_report_2017.pdf,50,Market share chart
+2017,2017,4,life,zsic_life_zm,zsic,share x market,total,gross_premium,122406699.35,data/raw/annual_report_2017.pdf,50,Market share chart: printed share x market premium
+2017,2017,4,life,zsic_life_zm,zsic,Market share,total,market_share_pct,13.0,data/raw/annual_report_2017.pdf,50,Market share chart
+2017,2017,4,life,onelife_life_zm,onelife,share x market,total,gross_premium,65911299.65,data/raw/annual_report_2017.pdf,50,Market share chart: printed share x market premium
+2017,2017,4,life,onelife_life_zm,onelife,Market share,total,market_share_pct,7.0,data/raw/annual_report_2017.pdf,50,Market share chart
+2017,2017,4,life,liberty_life_zm,liberty,share x market,total,gross_premium,56495399.7,data/raw/annual_report_2017.pdf,50,Market share chart: printed share x market premium
+2017,2017,4,life,liberty_life_zm,liberty,Market share,total,market_share_pct,6.0,data/raw/annual_report_2017.pdf,50,Market share chart
+2017,2017,4,life,absa_life_zm,absa,share x market,total,gross_premium,56495399.7,data/raw/annual_report_2017.pdf,50,Market share chart: printed share x market premium
+2017,2017,4,life,absa_life_zm,absa,Market share,total,market_share_pct,6.0,data/raw/annual_report_2017.pdf,50,Market share chart
+2017,2017,4,life,hollard_life_zm,hollard,share x market,total,gross_premium,18831799.9,data/raw/annual_report_2017.pdf,50,Market share chart: printed share x market premium
+2017,2017,4,life,hollard_life_zm,hollard,Market share,total,market_share_pct,2.0,data/raw/annual_report_2017.pdf,50,Market share chart
+2017,2017,4,life,focus_life_zm,focus,share x market,total,gross_premium,9415899.95,data/raw/annual_report_2017.pdf,50,Market share chart: printed share x market premium
+2017,2017,4,life,focus_life_zm,focus,Market share,total,market_share_pct,1.0,data/raw/annual_report_2017.pdf,50,Market share chart
+2019,2019,4,life,sanlam_life_zm,sanlam,share x market,total,gross_premium,454064270.43,data/raw/annual_report_2019.md,fig 12,Market share chart: printed share x market premium
+2019,2019,4,life,sanlam_life_zm,sanlam,Market share,total,market_share_pct,31.0,data/raw/annual_report_2019.md,fig 12,Market share chart
+2019,2019,4,life,prudential_life_zm,prudential,share x market,total,gross_premium,249002987.01,data/raw/annual_report_2019.md,fig 12,Market share chart: printed share x market premium
+2019,2019,4,life,prudential_life_zm,prudential,Market share,total,market_share_pct,17.0,data/raw/annual_report_2019.md,fig 12,Market share chart
+2019,2019,4,life,madison_life_zm,madison,share x market,total,gross_premium,190414048.89,data/raw/annual_report_2019.md,fig 12,Market share chart: printed share x market premium
+2019,2019,4,life,madison_life_zm,madison,Market share,total,market_share_pct,13.0,data/raw/annual_report_2019.md,fig 12,Market share chart
+2019,2019,4,life,zsic_life_zm,zsic,share x market,total,gross_premium,161119579.83,data/raw/annual_report_2019.md,fig 12,Market share chart: printed share x market premium
+2019,2019,4,life,zsic_life_zm,zsic,Market share,total,market_share_pct,11.0,data/raw/annual_report_2019.md,fig 12,Market share chart
+2019,2019,4,life,ses_life_zm,ses,share x market,total,gross_premium,146472345.3,data/raw/annual_report_2019.md,fig 12,Market share chart: printed share x market premium
+2019,2019,4,life,ses_life_zm,ses,Market share,total,market_share_pct,10.0,data/raw/annual_report_2019.md,fig 12,Market share chart
+2019,2019,4,life,liberty_life_zm,liberty,share x market,total,gross_premium,117177876.24,data/raw/annual_report_2019.md,fig 12,Market share chart: printed share x market premium
+2019,2019,4,life,liberty_life_zm,liberty,Market share,total,market_share_pct,8.0,data/raw/annual_report_2019.md,fig 12,Market share chart
+2019,2019,4,life,absa_life_zm,absa,share x market,total,gross_premium,73236172.65,data/raw/annual_report_2019.md,fig 12,Market share chart: printed share x market premium
+2019,2019,4,life,absa_life_zm,absa,Market share,total,market_share_pct,5.0,data/raw/annual_report_2019.md,fig 12,Market share chart
+2019,2019,4,life,onelife_life_zm,onelife,share x market,total,gross_premium,58588938.12,data/raw/annual_report_2019.md,fig 12,Market share chart: printed share x market premium
+2019,2019,4,life,onelife_life_zm,onelife,Market share,total,market_share_pct,4.0,data/raw/annual_report_2019.md,fig 12,Market share chart
+2019,2019,4,life,hollard_life_zm,hollard,share x market,total,gross_premium,29294469.06,data/raw/annual_report_2019.md,fig 12,Market share chart: printed share x market premium
+2019,2019,4,life,hollard_life_zm,hollard,Market share,total,market_share_pct,2.0,data/raw/annual_report_2019.md,fig 12,Market share chart
+2020,2020,4,life,sanlam_life_zm,sanlam,share x market,total,gross_premium,486100958.91,data/raw/annual_report_2020.pdf,58,Market share chart: printed share x market premium
+2020,2020,4,life,sanlam_life_zm,sanlam,Market share,total,market_share_pct,30.48,data/raw/annual_report_2020.pdf,58,Market share chart
+2020,2020,4,life,prudential_life_zm,prudential,share x market,total,gross_premium,282283037.16,data/raw/annual_report_2020.pdf,58,Market share chart: printed share x market premium
+2020,2020,4,life,prudential_life_zm,prudential,Market share,total,market_share_pct,17.7,data/raw/annual_report_2020.pdf,58,Market share chart
+2020,2020,4,life,ses_life_zm,ses,share x market,total,gross_premium,198076571.84,data/raw/annual_report_2020.pdf,58,Market share chart: printed share x market premium
+2020,2020,4,life,ses_life_zm,ses,Market share,total,market_share_pct,12.42,data/raw/annual_report_2020.pdf,58,Market share chart
+2020,2020,4,life,madison_life_zm,madison,share x market,total,gross_premium,195205896.89,data/raw/annual_report_2020.pdf,58,Market share chart: printed share x market premium
+2020,2020,4,life,madison_life_zm,madison,Market share,total,market_share_pct,12.24,data/raw/annual_report_2020.pdf,58,Market share chart
+2020,2020,4,life,zsic_life_zm,zsic,share x market,total,gross_premium,131732084.01,data/raw/annual_report_2020.pdf,58,Market share chart: printed share x market premium
+2020,2020,4,life,zsic_life_zm,zsic,Market share,total,market_share_pct,8.26,data/raw/annual_report_2020.pdf,58,Market share chart
+2020,2020,4,life,liberty_life_zm,liberty,share x market,total,gross_premium,122322649.44,data/raw/annual_report_2020.pdf,58,Market share chart: printed share x market premium
+2020,2020,4,life,liberty_life_zm,liberty,Market share,total,market_share_pct,7.67,data/raw/annual_report_2020.pdf,58,Market share chart
+2020,2020,4,life,onelife_life_zm,onelife,share x market,total,gross_premium,71766873.86,data/raw/annual_report_2020.pdf,58,Market share chart: printed share x market premium
+2020,2020,4,life,onelife_life_zm,onelife,Market share,total,market_share_pct,4.5,data/raw/annual_report_2020.pdf,58,Market share chart
+2020,2020,4,life,absa_life_zm,absa,share x market,total,gross_premium,64749668.41,data/raw/annual_report_2020.pdf,58,Market share chart: printed share x market premium
+2020,2020,4,life,absa_life_zm,absa,Market share,total,market_share_pct,4.06,data/raw/annual_report_2020.pdf,58,Market share chart
+2020,2020,4,life,hollard_life_zm,hollard,share x market,total,gross_premium,42741160.43,data/raw/annual_report_2020.pdf,58,Market share chart: printed share x market premium
+2020,2020,4,life,hollard_life_zm,hollard,Market share,total,market_share_pct,2.68,data/raw/annual_report_2020.pdf,58,Market share chart
+2021,2021,4,life,sanlam_life_zm,sanlam,share x market,total,gross_premium,457696498.75,data/raw/annual_report_2021.pdf,79,Market share chart: printed share x market premium
+2021,2021,4,life,sanlam_life_zm,sanlam,Market share,total,market_share_pct,25.0,data/raw/annual_report_2021.pdf,79,Market share chart
+2021,2021,4,life,prudential_life_zm,prudential,share x market,total,gross_premium,384465058.95,data/raw/annual_report_2021.pdf,79,Market share chart: printed share x market premium
+2021,2021,4,life,prudential_life_zm,prudential,Market share,total,market_share_pct,21.0,data/raw/annual_report_2021.pdf,79,Market share chart
+2021,2021,4,life,madison_life_zm,madison,share x market,total,gross_premium,219694319.4,data/raw/annual_report_2021.pdf,79,Market share chart: printed share x market premium
+2021,2021,4,life,madison_life_zm,madison,Market share,total,market_share_pct,12.0,data/raw/annual_report_2021.pdf,79,Market share chart
+2021,2021,4,life,ses_life_zm,ses,share x market,total,gross_premium,201386459.45,data/raw/annual_report_2021.pdf,79,Market share chart: printed share x market premium
+2021,2021,4,life,ses_life_zm,ses,Market share,total,market_share_pct,11.0,data/raw/annual_report_2021.pdf,79,Market share chart
+2021,2021,4,life,zsic_life_zm,zsic,share x market,total,gross_premium,164770739.55,data/raw/annual_report_2021.pdf,79,Market share chart: printed share x market premium
+2021,2021,4,life,zsic_life_zm,zsic,Market share,total,market_share_pct,9.0,data/raw/annual_report_2021.pdf,79,Market share chart
+2021,2021,4,life,liberty_life_zm,liberty,share x market,total,gross_premium,146462879.6,data/raw/annual_report_2021.pdf,79,Market share chart: printed share x market premium
+2021,2021,4,life,liberty_life_zm,liberty,Market share,total,market_share_pct,8.0,data/raw/annual_report_2021.pdf,79,Market share chart
+2021,2021,4,life,onelife_life_zm,onelife,share x market,total,gross_premium,109847159.7,data/raw/annual_report_2021.pdf,79,Market share chart: printed share x market premium
+2021,2021,4,life,onelife_life_zm,onelife,Market share,total,market_share_pct,6.0,data/raw/annual_report_2021.pdf,79,Market share chart
+2021,2021,4,life,absa_life_zm,absa,share x market,total,gross_premium,91539299.75,data/raw/annual_report_2021.pdf,79,Market share chart: printed share x market premium
+2021,2021,4,life,absa_life_zm,absa,Market share,total,market_share_pct,5.0,data/raw/annual_report_2021.pdf,79,Market share chart
+2021,2021,4,life,hollard_life_zm,hollard,share x market,total,gross_premium,54923579.85,data/raw/annual_report_2021.pdf,79,Market share chart: printed share x market premium
+2021,2021,4,life,hollard_life_zm,hollard,Market share,total,market_share_pct,3.0,data/raw/annual_report_2021.pdf,79,Market share chart
+2022,2022,4,life,prudential_life_zm,prudential,share x market,total,gross_premium,606509252.72,data/raw/annual_report_2022.pdf,85,Market share chart: printed share x market premium
+2022,2022,4,life,prudential_life_zm,prudential,Market share,total,market_share_pct,28.0,data/raw/annual_report_2022.pdf,85,Market share chart
+2022,2022,4,life,sanlam_life_zm,sanlam,share x market,total,gross_premium,389898805.32,data/raw/annual_report_2022.pdf,85,Market share chart: printed share x market premium
+2022,2022,4,life,sanlam_life_zm,sanlam,Market share,total,market_share_pct,18.0,data/raw/annual_report_2022.pdf,85,Market share chart
+2022,2022,4,life,madison_life_zm,madison,share x market,total,gross_premium,238271492.14,data/raw/annual_report_2022.pdf,85,Market share chart: printed share x market premium
+2022,2022,4,life,madison_life_zm,madison,Market share,total,market_share_pct,11.0,data/raw/annual_report_2022.pdf,85,Market share chart
+2022,2022,4,life,zsic_life_zm,zsic,share x market,total,gross_premium,216610447.4,data/raw/annual_report_2022.pdf,85,Market share chart: printed share x market premium
+2022,2022,4,life,zsic_life_zm,zsic,Market share,total,market_share_pct,10.0,data/raw/annual_report_2022.pdf,85,Market share chart
+2022,2022,4,life,onelife_life_zm,onelife,share x market,total,gross_premium,216610447.4,data/raw/annual_report_2022.pdf,85,Market share chart: printed share x market premium
+2022,2022,4,life,onelife_life_zm,onelife,Market share,total,market_share_pct,10.0,data/raw/annual_report_2022.pdf,85,Market share chart
+2022,2022,4,life,ses_life_zm,ses,share x market,total,gross_premium,194949402.66,data/raw/annual_report_2022.pdf,85,Market share chart: printed share x market premium
+2022,2022,4,life,ses_life_zm,ses,Market share,total,market_share_pct,9.0,data/raw/annual_report_2022.pdf,85,Market share chart
+2022,2022,4,life,liberty_life_zm,liberty,share x market,total,gross_premium,151627313.18,data/raw/annual_report_2022.pdf,85,Market share chart: printed share x market premium
+2022,2022,4,life,liberty_life_zm,liberty,Market share,total,market_share_pct,7.0,data/raw/annual_report_2022.pdf,85,Market share chart
+2022,2022,4,life,absa_life_zm,absa,share x market,total,gross_premium,86644178.96,data/raw/annual_report_2022.pdf,85,Market share chart: printed share x market premium
+2022,2022,4,life,absa_life_zm,absa,Market share,total,market_share_pct,4.0,data/raw/annual_report_2022.pdf,85,Market share chart
+2022,2022,4,life,hollard_life_zm,hollard,share x market,total,gross_premium,64983134.22,data/raw/annual_report_2022.pdf,85,Market share chart: printed share x market premium
+2022,2022,4,life,hollard_life_zm,hollard,Market share,total,market_share_pct,3.0,data/raw/annual_report_2022.pdf,85,Market share chart
+2023,2023,4,life,prudential_life_zm,prudential,share x market,total,gross_premium,728224529.48,data/raw/annual_report_2023.pdf,77,Market share chart: printed share x market premium
+2023,2023,4,life,prudential_life_zm,prudential,Market share,total,market_share_pct,28.0,data/raw/annual_report_2023.pdf,77,Market share chart
+2023,2023,4,life,sanlam_life_zm,sanlam,share x market,total,gross_premium,395321887.43,data/raw/annual_report_2023.pdf,77,Market share chart: printed share x market premium
+2023,2023,4,life,sanlam_life_zm,sanlam,Market share,total,market_share_pct,15.2,data/raw/annual_report_2023.pdf,77,Market share chart
+2023,2023,4,life,madison_life_zm,madison,share x market,total,gross_premium,296491415.57,data/raw/annual_report_2023.pdf,77,Market share chart: printed share x market premium
+2023,2023,4,life,madison_life_zm,madison,Market share,total,market_share_pct,11.4,data/raw/annual_report_2023.pdf,77,Market share chart
+2023,2023,4,life,onelife_life_zm,onelife,share x market,total,gross_premium,275685000.45,data/raw/annual_report_2023.pdf,77,Market share chart: printed share x market premium
+2023,2023,4,life,onelife_life_zm,onelife,Market share,total,market_share_pct,10.6,data/raw/annual_report_2023.pdf,77,Market share chart
+2023,2023,4,life,ses_life_zm,ses,share x market,total,gross_premium,262680990.99,data/raw/annual_report_2023.pdf,77,Market share chart: printed share x market premium
+2023,2023,4,life,ses_life_zm,ses,Market share,total,market_share_pct,10.1,data/raw/annual_report_2023.pdf,77,Market share chart
+2023,2023,4,life,zsic_life_zm,zsic,share x market,total,gross_premium,254878585.32,data/raw/annual_report_2023.pdf,77,Market share chart: printed share x market premium
+2023,2023,4,life,zsic_life_zm,zsic,Market share,total,market_share_pct,9.8,data/raw/annual_report_2023.pdf,77,Market share chart
+2023,2023,4,life,liberty_life_zm,liberty,share x market,total,gross_premium,200261745.61,data/raw/annual_report_2023.pdf,77,Market share chart: printed share x market premium
+2023,2023,4,life,liberty_life_zm,liberty,Market share,total,market_share_pct,7.7,data/raw/annual_report_2023.pdf,77,Market share chart
+2023,2023,4,life,absa_life_zm,absa,share x market,total,gross_premium,96229669.97,data/raw/annual_report_2023.pdf,77,Market share chart: printed share x market premium
+2023,2023,4,life,absa_life_zm,absa,Market share,total,market_share_pct,3.7,data/raw/annual_report_2023.pdf,77,Market share chart
+2023,2023,4,life,hollard_life_zm,hollard,share x market,total,gross_premium,91028066.19,data/raw/annual_report_2023.pdf,77,Market share chart: printed share x market premium
+2023,2023,4,life,hollard_life_zm,hollard,Market share,total,market_share_pct,3.5,data/raw/annual_report_2023.pdf,77,Market share chart
+2023,2023,4,life,best_life_zm,best,share x market,total,gross_premium,5201603.78,data/raw/annual_report_2023.pdf,77,Market share chart: printed share x market premium
+2023,2023,4,life,best_life_zm,best,Market share,total,market_share_pct,0.2,data/raw/annual_report_2023.pdf,77,Market share chart
+2024,2024,4,life,prudential_life_zm,prudential,share x market,total,gross_premium,863942345.64,data/raw/insurance_report_2024_Q4.pdf,17,Market share chart: printed share x market premium
+2024,2024,4,life,prudential_life_zm,prudential,Market share,total,market_share_pct,27.6,data/raw/insurance_report_2024_Q4.pdf,17,Market share chart
+2024,2024,4,life,sanlam_life_zm,sanlam,share x market,total,gross_premium,532138401.3,data/raw/insurance_report_2024_Q4.pdf,17,Market share chart: printed share x market premium
+2024,2024,4,life,sanlam_life_zm,sanlam,Market share,total,market_share_pct,17.0,data/raw/insurance_report_2024_Q4.pdf,17,Market share chart
+2024,2024,4,life,ses_life_zm,ses,share x market,total,gross_premium,353715525.57,data/raw/insurance_report_2024_Q4.pdf,17,Market share chart: printed share x market premium
+2024,2024,4,life,ses_life_zm,ses,Market share,total,market_share_pct,11.3,data/raw/insurance_report_2024_Q4.pdf,17,Market share chart
+2024,2024,4,life,madison_life_zm,madison,share x market,total,gross_premium,350585299.68,data/raw/insurance_report_2024_Q4.pdf,17,Market share chart: printed share x market premium
+2024,2024,4,life,madison_life_zm,madison,Market share,total,market_share_pct,11.2,data/raw/insurance_report_2024_Q4.pdf,17,Market share chart
+2024,2024,4,life,onelife_life_zm,onelife,share x market,total,gross_premium,281720330.1,data/raw/insurance_report_2024_Q4.pdf,17,Market share chart: printed share x market premium
+2024,2024,4,life,onelife_life_zm,onelife,Market share,total,market_share_pct,9.0,data/raw/insurance_report_2024_Q4.pdf,17,Market share chart
+2024,2024,4,life,zsic_life_zm,zsic,share x market,total,gross_premium,269199426.54,data/raw/insurance_report_2024_Q4.pdf,17,Market share chart: printed share x market premium
+2024,2024,4,life,zsic_life_zm,zsic,Market share,total,market_share_pct,8.6,data/raw/insurance_report_2024_Q4.pdf,17,Market share chart
+2024,2024,4,life,liberty_life_zm,liberty,share x market,total,gross_premium,247287845.31,data/raw/insurance_report_2024_Q4.pdf,17,Market share chart: printed share x market premium
+2024,2024,4,life,liberty_life_zm,liberty,Market share,total,market_share_pct,7.9,data/raw/insurance_report_2024_Q4.pdf,17,Market share chart
+2025,2025,4,life,prudential_life_zm,prudential,share x market,total,gross_premium,1012936265.04,data/raw/insurance_report_2025_Q4.pdf,19,Market share chart: printed share x market premium
+2025,2025,4,life,prudential_life_zm,prudential,Market share,total,market_share_pct,28.0,data/raw/insurance_report_2025_Q4.pdf,19,Market share chart
+2025,2025,4,life,sanlam_life_zm,sanlam,share x market,total,gross_premium,542644427.7,data/raw/insurance_report_2025_Q4.pdf,19,Market share chart: printed share x market premium
+2025,2025,4,life,sanlam_life_zm,sanlam,Market share,total,market_share_pct,15.0,data/raw/insurance_report_2025_Q4.pdf,19,Market share chart
+2025,2025,4,life,madison_life_zm,madison,share x market,total,gross_premium,434115542.16,data/raw/insurance_report_2025_Q4.pdf,19,Market share chart: printed share x market premium
+2025,2025,4,life,madison_life_zm,madison,Market share,total,market_share_pct,12.0,data/raw/insurance_report_2025_Q4.pdf,19,Market share chart
+2025,2025,4,life,ses_life_zm,ses,share x market,total,gross_premium,397939246.98,data/raw/insurance_report_2025_Q4.pdf,19,Market share chart: printed share x market premium
+2025,2025,4,life,ses_life_zm,ses,Market share,total,market_share_pct,11.0,data/raw/insurance_report_2025_Q4.pdf,19,Market share chart
+2025,2025,4,life,onelife_life_zm,onelife,share x market,total,gross_premium,397939246.98,data/raw/insurance_report_2025_Q4.pdf,19,Market share chart: printed share x market premium
+2025,2025,4,life,onelife_life_zm,onelife,Market share,total,market_share_pct,11.0,data/raw/insurance_report_2025_Q4.pdf,19,Market share chart
+2025,2025,4,life,zsic_life_zm,zsic,share x market,total,gross_premium,289410361.44,data/raw/insurance_report_2025_Q4.pdf,19,Market share chart: printed share x market premium
+2025,2025,4,life,zsic_life_zm,zsic,Market share,total,market_share_pct,8.0,data/raw/insurance_report_2025_Q4.pdf,19,Market share chart
+2025,2025,4,life,liberty_life_zm,liberty,share x market,total,gross_premium,289410361.44,data/raw/insurance_report_2025_Q4.pdf,19,Market share chart: printed share x market premium
+2025,2025,4,life,liberty_life_zm,liberty,Market share,total,market_share_pct,8.0,data/raw/insurance_report_2025_Q4.pdf,19,Market share chart
+2025,2025,4,life,hollard_life_zm,hollard,share x market,total,gross_premium,217057771.08,data/raw/insurance_report_2025_Q4.pdf,19,Market share chart: printed share x market premium
+2025,2025,4,life,hollard_life_zm,hollard,Market share,total,market_share_pct,6.0,data/raw/insurance_report_2025_Q4.pdf,19,Market share chart
+2025,2025,4,life,best_life_zm,best,share x market,total,gross_premium,36176295.18,data/raw/insurance_report_2025_Q4.pdf,19,Market share chart: printed share x market premium
+2025,2025,4,life,best_life_zm,best,Market share,total,market_share_pct,1.0,data/raw/insurance_report_2025_Q4.pdf,19,Market share chart
+2026,2026,3,life,prudential_life_zm,prudential,share x market,total,gross_premium,955927518.56,data/raw/insurance_report_2026_Q3.pdf,17,Market share chart: printed share x market premium
+2026,2026,3,life,prudential_life_zm,prudential,Market share,total,market_share_pct,28.0,data/raw/insurance_report_2026_Q3.pdf,17,Market share chart
+2026,2026,3,life,sanlam_life_zm,sanlam,share x market,total,gross_premium,614524833.36,data/raw/insurance_report_2026_Q3.pdf,17,Market share chart: printed share x market premium
+2026,2026,3,life,sanlam_life_zm,sanlam,Market share,total,market_share_pct,18.0,data/raw/insurance_report_2026_Q3.pdf,17,Market share chart
+2026,2026,3,life,madison_life_zm,madison,share x market,total,gross_premium,443823490.76,data/raw/insurance_report_2026_Q3.pdf,17,Market share chart: printed share x market premium
+2026,2026,3,life,madison_life_zm,madison,Market share,total,market_share_pct,13.0,data/raw/insurance_report_2026_Q3.pdf,17,Market share chart
+2026,2026,3,life,ses_life_zm,ses,share x market,total,gross_premium,375542953.72,data/raw/insurance_report_2026_Q3.pdf,17,Market share chart: printed share x market premium
+2026,2026,3,life,ses_life_zm,ses,Market share,total,market_share_pct,11.0,data/raw/insurance_report_2026_Q3.pdf,17,Market share chart
+2026,2026,3,life,onelife_life_zm,onelife,share x market,total,gross_premium,375542953.72,data/raw/insurance_report_2026_Q3.pdf,17,Market share chart: printed share x market premium
+2026,2026,3,life,onelife_life_zm,onelife,Market share,total,market_share_pct,11.0,data/raw/insurance_report_2026_Q3.pdf,17,Market share chart
+2026,2026,3,life,zsic_life_zm,zsic,share x market,total,gross_premium,238981879.64,data/raw/insurance_report_2026_Q3.pdf,17,Market share chart: printed share x market premium
+2026,2026,3,life,zsic_life_zm,zsic,Market share,total,market_share_pct,7.0,data/raw/insurance_report_2026_Q3.pdf,17,Market share chart
+2026,2026,3,life,hollard_life_zm,hollard,share x market,total,gross_premium,204841611.12,data/raw/insurance_report_2026_Q3.pdf,17,Market share chart: printed share x market premium
+2026,2026,3,life,hollard_life_zm,hollard,Market share,total,market_share_pct,6.0,data/raw/insurance_report_2026_Q3.pdf,17,Market share chart
+2013,2013,4,non_life,picz_general_zm,picz,share x market,nl_total,gross_premium,266078074.74,data/raw/annual_report_2013.pdf,32,Market share chart: printed share x market premium
+2013,2013,4,non_life,picz_general_zm,picz,Market share,nl_total,market_share_pct,24.7,data/raw/annual_report_2013.pdf,32,Market share chart
+2013,2013,4,non_life,madison_general_zm,madison,share x market,nl_total,gross_premium,234838138.84,data/raw/annual_report_2013.pdf,32,Market share chart: printed share x market premium
+2013,2013,4,non_life,madison_general_zm,madison,Market share,nl_total,market_share_pct,21.8,data/raw/annual_report_2013.pdf,32,Market share chart
+2013,2013,4,non_life,zsic_general_zm,zsic,share x market,nl_total,gross_premium,177744462.89,data/raw/annual_report_2013.pdf,32,Market share chart: printed share x market premium
+2013,2013,4,non_life,zsic_general_zm,zsic,Market share,nl_total,market_share_pct,16.5,data/raw/annual_report_2013.pdf,32,Market share chart
+2013,2013,4,non_life,nico_general_zm,nico,share x market,nl_total,gross_premium,109878395.24,data/raw/annual_report_2013.pdf,32,Market share chart: printed share x market premium
+2013,2013,4,non_life,nico_general_zm,nico,Market share,nl_total,market_share_pct,10.2,data/raw/annual_report_2013.pdf,32,Market share chart
+2013,2013,4,non_life,goldman_general_zm,goldman,share x market,nl_total,gross_premium,72175024.32,data/raw/annual_report_2013.pdf,32,Market share chart: printed share x market premium
+2013,2013,4,non_life,goldman_general_zm,goldman,Market share,nl_total,market_share_pct,6.7,data/raw/annual_report_2013.pdf,32,Market share chart
+2013,2013,4,non_life,hollard_general_zm,hollard,share x market,nl_total,gross_premium,56016436.79,data/raw/annual_report_2013.pdf,32,Market share chart: printed share x market premium
+2013,2013,4,non_life,hollard_general_zm,hollard,Market share,nl_total,market_share_pct,5.2,data/raw/annual_report_2013.pdf,32,Market share chart
+2013,2013,4,non_life,diamond_general_zm,diamond,share x market,nl_total,gross_premium,54939197.62,data/raw/annual_report_2013.pdf,32,Market share chart: printed share x market premium
+2013,2013,4,non_life,diamond_general_zm,diamond,Market share,nl_total,market_share_pct,5.1,data/raw/annual_report_2013.pdf,32,Market share chart
+2013,2013,4,non_life,phoenix_general_zm,phoenix,share x market,nl_total,gross_premium,26930979.23,data/raw/annual_report_2013.pdf,32,Market share chart: printed share x market premium
+2013,2013,4,non_life,phoenix_general_zm,phoenix,Market share,nl_total,market_share_pct,2.5,data/raw/annual_report_2013.pdf,32,Market share chart
+2013,2013,4,non_life,mayfair_general_zm,mayfair,share x market,nl_total,gross_premium,23699261.72,data/raw/annual_report_2013.pdf,32,Market share chart: printed share x market premium
+2013,2013,4,non_life,mayfair_general_zm,mayfair,Market share,nl_total,market_share_pct,2.2,data/raw/annual_report_2013.pdf,32,Market share chart
+2013,2013,4,non_life,meanwood_general_zm,meanwood,share x market,nl_total,gross_premium,15081348.37,data/raw/annual_report_2013.pdf,32,Market share chart: printed share x market premium
+2013,2013,4,non_life,meanwood_general_zm,meanwood,Market share,nl_total,market_share_pct,1.4,data/raw/annual_report_2013.pdf,32,Market share chart
+2013,2013,4,non_life,african_grey_general_zm,african_grey,share x market,nl_total,gross_premium,14004109.2,data/raw/annual_report_2013.pdf,32,Market share chart: printed share x market premium
+2013,2013,4,non_life,african_grey_general_zm,african_grey,Market share,nl_total,market_share_pct,1.3,data/raw/annual_report_2013.pdf,32,Market share chart
+2013,2013,4,non_life,advantage_general_zm,advantage,share x market,nl_total,gross_premium,12926870.03,data/raw/annual_report_2013.pdf,32,Market share chart: printed share x market premium
+2013,2013,4,non_life,advantage_general_zm,advantage,Market share,nl_total,market_share_pct,1.2,data/raw/annual_report_2013.pdf,32,Market share chart
+2013,2013,4,non_life,a_plus_general_zm,a_plus,share x market,nl_total,gross_premium,4308956.68,data/raw/annual_report_2013.pdf,32,Market share chart: printed share x market premium
+2013,2013,4,non_life,a_plus_general_zm,a_plus,Market share,nl_total,market_share_pct,0.4,data/raw/annual_report_2013.pdf,32,Market share chart
+2013,2013,4,non_life,focus_general_zm,focus,share x market,nl_total,gross_premium,4308956.68,data/raw/annual_report_2013.pdf,32,Market share chart: printed share x market premium
+2013,2013,4,non_life,focus_general_zm,focus,Market share,nl_total,market_share_pct,0.4,data/raw/annual_report_2013.pdf,32,Market share chart
+2013,2013,4,non_life,general_alliance_general_zm,general_alliance,share x market,nl_total,gross_premium,3231717.51,data/raw/annual_report_2013.pdf,32,Market share chart: printed share x market premium
+2013,2013,4,non_life,general_alliance_general_zm,general_alliance,Market share,nl_total,market_share_pct,0.3,data/raw/annual_report_2013.pdf,32,Market share chart
+2014,2014,4,non_life,picz_general_zm,picz,share x market,nl_total,gross_premium,279637421.48,data/raw/annual_report_2014.pdf,27,Market share chart: printed share x market premium
+2014,2014,4,non_life,picz_general_zm,picz,Market share,nl_total,market_share_pct,23.0,data/raw/annual_report_2014.pdf,27,Market share chart
+2014,2014,4,non_life,zsic_general_zm,zsic,share x market,nl_total,gross_premium,206688528.92,data/raw/annual_report_2014.pdf,27,Market share chart: printed share x market premium
+2014,2014,4,non_life,zsic_general_zm,zsic,Market share,nl_total,market_share_pct,17.0,data/raw/annual_report_2014.pdf,27,Market share chart
+2014,2014,4,non_life,madison_general_zm,madison,share x market,nl_total,gross_premium,194530380.16,data/raw/annual_report_2014.pdf,27,Market share chart: printed share x market premium
+2014,2014,4,non_life,madison_general_zm,madison,Market share,nl_total,market_share_pct,16.0,data/raw/annual_report_2014.pdf,27,Market share chart
+2014,2014,4,non_life,nico_general_zm,nico,share x market,nl_total,gross_premium,170214082.64,data/raw/annual_report_2014.pdf,27,Market share chart: printed share x market premium
+2014,2014,4,non_life,nico_general_zm,nico,Market share,nl_total,market_share_pct,14.0,data/raw/annual_report_2014.pdf,27,Market share chart
+2014,2014,4,non_life,hollard_general_zm,hollard,share x market,nl_total,gross_premium,85107041.32,data/raw/annual_report_2014.pdf,27,Market share chart: printed share x market premium
+2014,2014,4,non_life,hollard_general_zm,hollard,Market share,nl_total,market_share_pct,7.0,data/raw/annual_report_2014.pdf,27,Market share chart
+2014,2014,4,non_life,goldman_general_zm,goldman,share x market,nl_total,gross_premium,72948892.56,data/raw/annual_report_2014.pdf,27,Market share chart: printed share x market premium
+2014,2014,4,non_life,goldman_general_zm,goldman,Market share,nl_total,market_share_pct,6.0,data/raw/annual_report_2014.pdf,27,Market share chart
+2014,2014,4,non_life,diamond_general_zm,diamond,share x market,nl_total,gross_premium,48632595.04,data/raw/annual_report_2014.pdf,27,Market share chart: printed share x market premium
+2014,2014,4,non_life,diamond_general_zm,diamond,Market share,nl_total,market_share_pct,4.0,data/raw/annual_report_2014.pdf,27,Market share chart
+2014,2014,4,non_life,mayfair_general_zm,mayfair,share x market,nl_total,gross_premium,36474446.28,data/raw/annual_report_2014.pdf,27,Market share chart: printed share x market premium
+2014,2014,4,non_life,mayfair_general_zm,mayfair,Market share,nl_total,market_share_pct,3.0,data/raw/annual_report_2014.pdf,27,Market share chart
+2014,2014,4,non_life,phoenix_general_zm,phoenix,share x market,nl_total,gross_premium,24316297.52,data/raw/annual_report_2014.pdf,27,Market share chart: printed share x market premium
+2014,2014,4,non_life,phoenix_general_zm,phoenix,Market share,nl_total,market_share_pct,2.0,data/raw/annual_report_2014.pdf,27,Market share chart
+2014,2014,4,non_life,meanwood_general_zm,meanwood,share x market,nl_total,gross_premium,24316297.52,data/raw/annual_report_2014.pdf,27,Market share chart: printed share x market premium
+2014,2014,4,non_life,meanwood_general_zm,meanwood,Market share,nl_total,market_share_pct,2.0,data/raw/annual_report_2014.pdf,27,Market share chart
+2014,2014,4,non_life,african_grey_general_zm,african_grey,share x market,nl_total,gross_premium,24316297.52,data/raw/annual_report_2014.pdf,27,Market share chart: printed share x market premium
+2014,2014,4,non_life,african_grey_general_zm,african_grey,Market share,nl_total,market_share_pct,2.0,data/raw/annual_report_2014.pdf,27,Market share chart
+2014,2014,4,non_life,advantage_general_zm,advantage,share x market,nl_total,gross_premium,12158148.76,data/raw/annual_report_2014.pdf,27,Market share chart: printed share x market premium
+2014,2014,4,non_life,advantage_general_zm,advantage,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2014.pdf,27,Market share chart
+2014,2014,4,non_life,focus_general_zm,focus,share x market,nl_total,gross_premium,12158148.76,data/raw/annual_report_2014.pdf,27,Market share chart: printed share x market premium
+2014,2014,4,non_life,focus_general_zm,focus,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2014.pdf,27,Market share chart
+2014,2014,4,non_life,a_plus_general_zm,a_plus,share x market,nl_total,gross_premium,12158148.76,data/raw/annual_report_2014.pdf,27,Market share chart: printed share x market premium
+2014,2014,4,non_life,a_plus_general_zm,a_plus,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2014.pdf,27,Market share chart
+2014,2014,4,non_life,general_alliance_general_zm,general_alliance,share x market,nl_total,gross_premium,12158148.76,data/raw/annual_report_2014.pdf,27,Market share chart: printed share x market premium
+2014,2014,4,non_life,general_alliance_general_zm,general_alliance,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2014.pdf,27,Market share chart
+2015,2015,4,non_life,picz_general_zm,picz,share x market,nl_total,gross_premium,319443473.41,data/raw/annual_report_2015.pdf,24,Market share chart: printed share x market premium
+2015,2015,4,non_life,picz_general_zm,picz,Market share,nl_total,market_share_pct,23.0,data/raw/annual_report_2015.pdf,24,Market share chart
+2015,2015,4,non_life,nico_general_zm,nico,share x market,nl_total,gross_premium,209721584.72,data/raw/annual_report_2015.pdf,24,Market share chart: printed share x market premium
+2015,2015,4,non_life,nico_general_zm,nico,Market share,nl_total,market_share_pct,15.1,data/raw/annual_report_2015.pdf,24,Market share chart
+2015,2015,4,non_life,madison_general_zm,madison,share x market,nl_total,gross_premium,208332700.05,data/raw/annual_report_2015.pdf,24,Market share chart: printed share x market premium
+2015,2015,4,non_life,madison_general_zm,madison,Market share,nl_total,market_share_pct,15.0,data/raw/annual_report_2015.pdf,24,Market share chart
+2015,2015,4,non_life,zsic_general_zm,zsic,share x market,nl_total,gross_premium,180555006.71,data/raw/annual_report_2015.pdf,24,Market share chart: printed share x market premium
+2015,2015,4,non_life,zsic_general_zm,zsic,Market share,nl_total,market_share_pct,13.0,data/raw/annual_report_2015.pdf,24,Market share chart
+2015,2015,4,non_life,hollard_general_zm,hollard,share x market,nl_total,gross_premium,101388580.69,data/raw/annual_report_2015.pdf,24,Market share chart: printed share x market premium
+2015,2015,4,non_life,hollard_general_zm,hollard,Market share,nl_total,market_share_pct,7.3,data/raw/annual_report_2015.pdf,24,Market share chart
+2015,2015,4,non_life,goldman_general_zm,goldman,share x market,nl_total,gross_premium,81944195.35,data/raw/annual_report_2015.pdf,24,Market share chart: printed share x market premium
+2015,2015,4,non_life,goldman_general_zm,goldman,Market share,nl_total,market_share_pct,5.9,data/raw/annual_report_2015.pdf,24,Market share chart
+2015,2015,4,non_life,diamond_general_zm,diamond,share x market,nl_total,gross_premium,56944271.35,data/raw/annual_report_2015.pdf,24,Market share chart: printed share x market premium
+2015,2015,4,non_life,diamond_general_zm,diamond,Market share,nl_total,market_share_pct,4.1,data/raw/annual_report_2015.pdf,24,Market share chart
+2015,2015,4,non_life,phoenix_general_zm,phoenix,share x market,nl_total,gross_premium,44444309.34,data/raw/annual_report_2015.pdf,24,Market share chart: printed share x market premium
+2015,2015,4,non_life,phoenix_general_zm,phoenix,Market share,nl_total,market_share_pct,3.2,data/raw/annual_report_2015.pdf,24,Market share chart
+2015,2015,4,non_life,mayfair_general_zm,mayfair,share x market,nl_total,gross_premium,43055424.68,data/raw/annual_report_2015.pdf,24,Market share chart: printed share x market premium
+2015,2015,4,non_life,mayfair_general_zm,mayfair,Market share,nl_total,market_share_pct,3.1,data/raw/annual_report_2015.pdf,24,Market share chart
+2015,2015,4,non_life,meanwood_general_zm,meanwood,share x market,nl_total,gross_premium,41666540.01,data/raw/annual_report_2015.pdf,24,Market share chart: printed share x market premium
+2015,2015,4,non_life,meanwood_general_zm,meanwood,Market share,nl_total,market_share_pct,3.0,data/raw/annual_report_2015.pdf,24,Market share chart
+2015,2015,4,non_life,african_grey_general_zm,african_grey,share x market,nl_total,gross_premium,31944347.34,data/raw/annual_report_2015.pdf,24,Market share chart: printed share x market premium
+2015,2015,4,non_life,african_grey_general_zm,african_grey,Market share,nl_total,market_share_pct,2.3,data/raw/annual_report_2015.pdf,24,Market share chart
+2015,2015,4,non_life,focus_general_zm,focus,share x market,nl_total,gross_premium,30555462.67,data/raw/annual_report_2015.pdf,24,Market share chart: printed share x market premium
+2015,2015,4,non_life,focus_general_zm,focus,Market share,nl_total,market_share_pct,2.2,data/raw/annual_report_2015.pdf,24,Market share chart
+2015,2015,4,non_life,advantage_general_zm,advantage,share x market,nl_total,gross_premium,13888846.67,data/raw/annual_report_2015.pdf,24,Market share chart: printed share x market premium
+2015,2015,4,non_life,advantage_general_zm,advantage,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2015.pdf,24,Market share chart
+2015,2015,4,non_life,a_plus_general_zm,a_plus,share x market,nl_total,gross_premium,13888846.67,data/raw/annual_report_2015.pdf,24,Market share chart: printed share x market premium
+2015,2015,4,non_life,a_plus_general_zm,a_plus,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2015.pdf,24,Market share chart
+2015,2015,4,non_life,african_pride_general_zm,african_pride,share x market,nl_total,gross_premium,6944423.33,data/raw/annual_report_2015.pdf,24,Market share chart: printed share x market premium
+2015,2015,4,non_life,african_pride_general_zm,african_pride,Market share,nl_total,market_share_pct,0.5,data/raw/annual_report_2015.pdf,24,Market share chart
+2015,2015,4,non_life,general_alliance_general_zm,general_alliance,share x market,nl_total,gross_premium,5555538.67,data/raw/annual_report_2015.pdf,24,Market share chart: printed share x market premium
+2015,2015,4,non_life,general_alliance_general_zm,general_alliance,Market share,nl_total,market_share_pct,0.4,data/raw/annual_report_2015.pdf,24,Market share chart
+2016,2016,4,non_life,picz_general_zm,picz,share x market,nl_total,gross_premium,349258480.06,data/raw/annual_report_2016.pdf,51,Market share chart: printed share x market premium
+2016,2016,4,non_life,picz_general_zm,picz,Market share,nl_total,market_share_pct,21.3,data/raw/annual_report_2016.pdf,51,Market share chart
+2016,2016,4,non_life,zsic_general_zm,zsic,share x market,nl_total,gross_premium,250875809.62,data/raw/annual_report_2016.pdf,51,Market share chart: printed share x market premium
+2016,2016,4,non_life,zsic_general_zm,zsic,Market share,nl_total,market_share_pct,15.3,data/raw/annual_report_2016.pdf,51,Market share chart
+2016,2016,4,non_life,nico_general_zm,nico,share x market,nl_total,gross_premium,234478697.88,data/raw/annual_report_2016.pdf,51,Market share chart: printed share x market premium
+2016,2016,4,non_life,nico_general_zm,nico,Market share,nl_total,market_share_pct,14.3,data/raw/annual_report_2016.pdf,51,Market share chart
+2016,2016,4,non_life,madison_general_zm,madison,share x market,nl_total,gross_premium,213162452.62,data/raw/annual_report_2016.pdf,51,Market share chart: printed share x market premium
+2016,2016,4,non_life,madison_general_zm,madison,Market share,nl_total,market_share_pct,13.0,data/raw/annual_report_2016.pdf,51,Market share chart
+2016,2016,4,non_life,hollard_general_zm,hollard,share x market,nl_total,gross_premium,127897471.57,data/raw/annual_report_2016.pdf,51,Market share chart: printed share x market premium
+2016,2016,4,non_life,hollard_general_zm,hollard,Market share,nl_total,market_share_pct,7.8,data/raw/annual_report_2016.pdf,51,Market share chart
+2016,2016,4,non_life,goldman_general_zm,goldman,share x market,nl_total,gross_premium,98382670.44,data/raw/annual_report_2016.pdf,51,Market share chart: printed share x market premium
+2016,2016,4,non_life,goldman_general_zm,goldman,Market share,nl_total,market_share_pct,6.0,data/raw/annual_report_2016.pdf,51,Market share chart
+2016,2016,4,non_life,diamond_general_zm,diamond,share x market,nl_total,gross_premium,57389891.09,data/raw/annual_report_2016.pdf,51,Market share chart: printed share x market premium
+2016,2016,4,non_life,diamond_general_zm,diamond,Market share,nl_total,market_share_pct,3.5,data/raw/annual_report_2016.pdf,51,Market share chart
+2016,2016,4,non_life,mayfair_general_zm,mayfair,share x market,nl_total,gross_premium,52470757.57,data/raw/annual_report_2016.pdf,51,Market share chart: printed share x market premium
+2016,2016,4,non_life,mayfair_general_zm,mayfair,Market share,nl_total,market_share_pct,3.2,data/raw/annual_report_2016.pdf,51,Market share chart
+2016,2016,4,non_life,phoenix_general_zm,phoenix,share x market,nl_total,gross_premium,49191335.22,data/raw/annual_report_2016.pdf,51,Market share chart: printed share x market premium
+2016,2016,4,non_life,phoenix_general_zm,phoenix,Market share,nl_total,market_share_pct,3.0,data/raw/annual_report_2016.pdf,51,Market share chart
+2016,2016,4,non_life,meanwood_general_zm,meanwood,share x market,nl_total,gross_premium,37713357.0,data/raw/annual_report_2016.pdf,51,Market share chart: printed share x market premium
+2016,2016,4,non_life,meanwood_general_zm,meanwood,Market share,nl_total,market_share_pct,2.3,data/raw/annual_report_2016.pdf,51,Market share chart
+2016,2016,4,non_life,african_grey_general_zm,african_grey,share x market,nl_total,gross_premium,34433934.65,data/raw/annual_report_2016.pdf,51,Market share chart: printed share x market premium
+2016,2016,4,non_life,african_grey_general_zm,african_grey,Market share,nl_total,market_share_pct,2.1,data/raw/annual_report_2016.pdf,51,Market share chart
+2016,2016,4,non_life,focus_general_zm,focus,share x market,nl_total,gross_premium,24595667.61,data/raw/annual_report_2016.pdf,51,Market share chart: printed share x market premium
+2016,2016,4,non_life,focus_general_zm,focus,Market share,nl_total,market_share_pct,1.5,data/raw/annual_report_2016.pdf,51,Market share chart
+2016,2016,4,non_life,african_pride_general_zm,african_pride,share x market,nl_total,gross_premium,22955956.44,data/raw/annual_report_2016.pdf,51,Market share chart: printed share x market premium
+2016,2016,4,non_life,african_pride_general_zm,african_pride,Market share,nl_total,market_share_pct,1.4,data/raw/annual_report_2016.pdf,51,Market share chart
+2016,2016,4,non_life,advantage_general_zm,advantage,share x market,nl_total,gross_premium,18036822.91,data/raw/annual_report_2016.pdf,51,Market share chart: printed share x market premium
+2016,2016,4,non_life,advantage_general_zm,advantage,Market share,nl_total,market_share_pct,1.1,data/raw/annual_report_2016.pdf,51,Market share chart
+2016,2016,4,non_life,general_alliance_general_zm,general_alliance,share x market,nl_total,gross_premium,14757400.57,data/raw/annual_report_2016.pdf,51,Market share chart: printed share x market premium
+2016,2016,4,non_life,general_alliance_general_zm,general_alliance,Market share,nl_total,market_share_pct,0.9,data/raw/annual_report_2016.pdf,51,Market share chart
+2016,2016,4,non_life,golden_lotus_general_zm,golden_lotus,share x market,nl_total,gross_premium,14757400.57,data/raw/annual_report_2016.pdf,51,Market share chart: printed share x market premium
+2016,2016,4,non_life,golden_lotus_general_zm,golden_lotus,Market share,nl_total,market_share_pct,0.9,data/raw/annual_report_2016.pdf,51,Market share chart
+2016,2016,4,non_life,a_plus_general_zm,a_plus,share x market,nl_total,gross_premium,14757400.57,data/raw/annual_report_2016.pdf,51,Market share chart: printed share x market premium
+2016,2016,4,non_life,a_plus_general_zm,a_plus,Market share,nl_total,market_share_pct,0.9,data/raw/annual_report_2016.pdf,51,Market share chart
+2016,2016,4,non_life,innovate_general_zm,innovate,share x market,nl_total,gross_premium,8198555.87,data/raw/annual_report_2016.pdf,51,Market share chart: printed share x market premium
+2016,2016,4,non_life,innovate_general_zm,innovate,Market share,nl_total,market_share_pct,0.5,data/raw/annual_report_2016.pdf,51,Market share chart
+2016,2016,4,non_life,savenda_general_zm,savenda,share x market,nl_total,gross_premium,4919133.52,data/raw/annual_report_2016.pdf,51,Market share chart: printed share x market premium
+2016,2016,4,non_life,savenda_general_zm,savenda,Market share,nl_total,market_share_pct,0.3,data/raw/annual_report_2016.pdf,51,Market share chart
+2016,2016,4,non_life,acacia_general_zm,acacia,share x market,nl_total,gross_premium,4919133.52,data/raw/annual_report_2016.pdf,51,Market share chart: printed share x market premium
+2016,2016,4,non_life,acacia_general_zm,acacia,Market share,nl_total,market_share_pct,0.3,data/raw/annual_report_2016.pdf,51,Market share chart
+2016,2016,4,non_life,veritas_general_zm,veritas,share x market,nl_total,gross_premium,3279422.35,data/raw/annual_report_2016.pdf,51,Market share chart: printed share x market premium
+2016,2016,4,non_life,veritas_general_zm,veritas,Market share,nl_total,market_share_pct,0.2,data/raw/annual_report_2016.pdf,51,Market share chart
+2016,2016,4,non_life,ultimate_general_zm,ultimate,share x market,nl_total,gross_premium,3279422.35,data/raw/annual_report_2016.pdf,51,Market share chart: printed share x market premium
+2016,2016,4,non_life,ultimate_general_zm,ultimate,Market share,nl_total,market_share_pct,0.2,data/raw/annual_report_2016.pdf,51,Market share chart
+2017,2017,4,non_life,picz_general_zm,picz,share x market,nl_total,gross_premium,418775001.97,data/raw/annual_report_2017.pdf,51,Market share chart: printed share x market premium
+2017,2017,4,non_life,picz_general_zm,picz,Market share,nl_total,market_share_pct,23.3,data/raw/annual_report_2017.pdf,51,Market share chart
+2017,2017,4,non_life,madison_general_zm,madison,share x market,nl_total,gross_premium,255219099.91,data/raw/annual_report_2017.pdf,51,Market share chart: printed share x market premium
+2017,2017,4,non_life,madison_general_zm,madison,Market share,nl_total,market_share_pct,14.2,data/raw/annual_report_2017.pdf,51,Market share chart
+2017,2017,4,non_life,zsic_general_zm,zsic,share x market,nl_total,gross_premium,249827147.1,data/raw/annual_report_2017.pdf,51,Market share chart: printed share x market premium
+2017,2017,4,non_life,zsic_general_zm,zsic,Market share,nl_total,market_share_pct,13.9,data/raw/annual_report_2017.pdf,51,Market share chart
+2017,2017,4,non_life,nico_general_zm,nico,share x market,nl_total,gross_premium,235448606.25,data/raw/annual_report_2017.pdf,51,Market share chart: printed share x market premium
+2017,2017,4,non_life,nico_general_zm,nico,Market share,nl_total,market_share_pct,13.1,data/raw/annual_report_2017.pdf,51,Market share chart
+2017,2017,4,non_life,hollard_general_zm,hollard,share x market,nl_total,gross_premium,133001502.77,data/raw/annual_report_2017.pdf,51,Market share chart: printed share x market premium
+2017,2017,4,non_life,hollard_general_zm,hollard,Market share,nl_total,market_share_pct,7.4,data/raw/annual_report_2017.pdf,51,Market share chart
+2017,2017,4,non_life,mayfair_general_zm,mayfair,share x market,nl_total,gross_premium,100649785.88,data/raw/annual_report_2017.pdf,51,Market share chart: printed share x market premium
+2017,2017,4,non_life,mayfair_general_zm,mayfair,Market share,nl_total,market_share_pct,5.6,data/raw/annual_report_2017.pdf,51,Market share chart
+2017,2017,4,non_life,goldman_general_zm,goldman,share x market,nl_total,gross_premium,80879292.22,data/raw/annual_report_2017.pdf,51,Market share chart: printed share x market premium
+2017,2017,4,non_life,goldman_general_zm,goldman,Market share,nl_total,market_share_pct,4.5,data/raw/annual_report_2017.pdf,51,Market share chart
+2017,2017,4,non_life,phoenix_general_zm,phoenix,share x market,nl_total,gross_premium,48527575.34,data/raw/annual_report_2017.pdf,51,Market share chart: printed share x market premium
+2017,2017,4,non_life,phoenix_general_zm,phoenix,Market share,nl_total,market_share_pct,2.7,data/raw/annual_report_2017.pdf,51,Market share chart
+2017,2017,4,non_life,diamond_general_zm,diamond,share x market,nl_total,gross_premium,44932940.12,data/raw/annual_report_2017.pdf,51,Market share chart: printed share x market premium
+2017,2017,4,non_life,diamond_general_zm,diamond,Market share,nl_total,market_share_pct,2.5,data/raw/annual_report_2017.pdf,51,Market share chart
+2017,2017,4,non_life,meanwood_general_zm,meanwood,share x market,nl_total,gross_premium,43135622.52,data/raw/annual_report_2017.pdf,51,Market share chart: printed share x market premium
+2017,2017,4,non_life,meanwood_general_zm,meanwood,Market share,nl_total,market_share_pct,2.4,data/raw/annual_report_2017.pdf,51,Market share chart
+2017,2017,4,non_life,african_grey_general_zm,african_grey,share x market,nl_total,gross_premium,34149034.49,data/raw/annual_report_2017.pdf,51,Market share chart: printed share x market premium
+2017,2017,4,non_life,african_grey_general_zm,african_grey,Market share,nl_total,market_share_pct,1.9,data/raw/annual_report_2017.pdf,51,Market share chart
+2017,2017,4,non_life,african_pride_general_zm,african_pride,share x market,nl_total,gross_premium,30554399.29,data/raw/annual_report_2017.pdf,51,Market share chart: printed share x market premium
+2017,2017,4,non_life,african_pride_general_zm,african_pride,Market share,nl_total,market_share_pct,1.7,data/raw/annual_report_2017.pdf,51,Market share chart
+2017,2017,4,non_life,advantage_general_zm,advantage,share x market,nl_total,gross_premium,21567811.26,data/raw/annual_report_2017.pdf,51,Market share chart: printed share x market premium
+2017,2017,4,non_life,advantage_general_zm,advantage,Market share,nl_total,market_share_pct,1.2,data/raw/annual_report_2017.pdf,51,Market share chart
+2017,2017,4,non_life,focus_general_zm,focus,share x market,nl_total,gross_premium,21567811.26,data/raw/annual_report_2017.pdf,51,Market share chart: printed share x market premium
+2017,2017,4,non_life,focus_general_zm,focus,Market share,nl_total,market_share_pct,1.2,data/raw/annual_report_2017.pdf,51,Market share chart
+2017,2017,4,non_life,a_plus_general_zm,a_plus,share x market,nl_total,gross_premium,16175858.45,data/raw/annual_report_2017.pdf,51,Market share chart: printed share x market premium
+2017,2017,4,non_life,a_plus_general_zm,a_plus,Market share,nl_total,market_share_pct,0.9,data/raw/annual_report_2017.pdf,51,Market share chart
+2017,2017,4,non_life,general_alliance_general_zm,general_alliance,share x market,nl_total,gross_premium,16175858.45,data/raw/annual_report_2017.pdf,51,Market share chart: printed share x market premium
+2017,2017,4,non_life,general_alliance_general_zm,general_alliance,Market share,nl_total,market_share_pct,0.9,data/raw/annual_report_2017.pdf,51,Market share chart
+2017,2017,4,non_life,innovate_general_zm,innovate,share x market,nl_total,gross_premium,14378540.84,data/raw/annual_report_2017.pdf,51,Market share chart: printed share x market premium
+2017,2017,4,non_life,innovate_general_zm,innovate,Market share,nl_total,market_share_pct,0.8,data/raw/annual_report_2017.pdf,51,Market share chart
+2017,2017,4,non_life,golden_lotus_general_zm,golden_lotus,share x market,nl_total,gross_premium,12581223.23,data/raw/annual_report_2017.pdf,51,Market share chart: printed share x market premium
+2017,2017,4,non_life,golden_lotus_general_zm,golden_lotus,Market share,nl_total,market_share_pct,0.7,data/raw/annual_report_2017.pdf,51,Market share chart
+2017,2017,4,non_life,savenda_general_zm,savenda,share x market,nl_total,gross_premium,10783905.63,data/raw/annual_report_2017.pdf,51,Market share chart: printed share x market premium
+2017,2017,4,non_life,savenda_general_zm,savenda,Market share,nl_total,market_share_pct,0.6,data/raw/annual_report_2017.pdf,51,Market share chart
+2017,2017,4,non_life,acacia_general_zm,acacia,share x market,nl_total,gross_premium,5391952.82,data/raw/annual_report_2017.pdf,51,Market share chart: printed share x market premium
+2017,2017,4,non_life,acacia_general_zm,acacia,Market share,nl_total,market_share_pct,0.3,data/raw/annual_report_2017.pdf,51,Market share chart
+2017,2017,4,non_life,veritas_general_zm,veritas,share x market,nl_total,gross_premium,3594635.21,data/raw/annual_report_2017.pdf,51,Market share chart: printed share x market premium
+2017,2017,4,non_life,veritas_general_zm,veritas,Market share,nl_total,market_share_pct,0.2,data/raw/annual_report_2017.pdf,51,Market share chart
+2017,2017,4,non_life,ultimate_general_zm,ultimate,share x market,nl_total,gross_premium,3594635.21,data/raw/annual_report_2017.pdf,51,Market share chart: printed share x market premium
+2017,2017,4,non_life,ultimate_general_zm,ultimate,Market share,nl_total,market_share_pct,0.2,data/raw/annual_report_2017.pdf,51,Market share chart
+2019,2019,4,non_life,picz_general_zm,picz,share x market,nl_total,gross_premium,573018202.0,data/raw/annual_report_2019.md,fig 11,Market share chart: printed share x market premium
+2019,2019,4,non_life,picz_general_zm,picz,Market share,nl_total,market_share_pct,25.0,data/raw/annual_report_2019.md,fig 11,Market share chart
+2019,2019,4,non_life,madison_general_zm,madison,share x market,nl_total,gross_premium,343810921.2,data/raw/annual_report_2019.md,fig 11,Market share chart: printed share x market premium
+2019,2019,4,non_life,madison_general_zm,madison,Market share,nl_total,market_share_pct,15.0,data/raw/annual_report_2019.md,fig 11,Market share chart
+2019,2019,4,non_life,mayfair_general_zm,mayfair,share x market,nl_total,gross_premium,275048736.96,data/raw/annual_report_2019.md,fig 11,Market share chart: printed share x market premium
+2019,2019,4,non_life,mayfair_general_zm,mayfair,Market share,nl_total,market_share_pct,12.0,data/raw/annual_report_2019.md,fig 11,Market share chart
+2019,2019,4,non_life,nico_general_zm,nico,share x market,nl_total,gross_premium,252128008.88,data/raw/annual_report_2019.md,fig 11,Market share chart: printed share x market premium
+2019,2019,4,non_life,nico_general_zm,nico,Market share,nl_total,market_share_pct,11.0,data/raw/annual_report_2019.md,fig 11,Market share chart
+2019,2019,4,non_life,zsic_general_zm,zsic,share x market,nl_total,gross_premium,252128008.88,data/raw/annual_report_2019.md,fig 11,Market share chart: printed share x market premium
+2019,2019,4,non_life,zsic_general_zm,zsic,Market share,nl_total,market_share_pct,11.0,data/raw/annual_report_2019.md,fig 11,Market share chart
+2019,2019,4,non_life,hollard_general_zm,hollard,share x market,nl_total,gross_premium,183365824.64,data/raw/annual_report_2019.md,fig 11,Market share chart: printed share x market premium
+2019,2019,4,non_life,hollard_general_zm,hollard,Market share,nl_total,market_share_pct,8.0,data/raw/annual_report_2019.md,fig 11,Market share chart
+2019,2019,4,non_life,goldman_general_zm,goldman,share x market,nl_total,gross_premium,91682912.32,data/raw/annual_report_2019.md,fig 11,Market share chart: printed share x market premium
+2019,2019,4,non_life,goldman_general_zm,goldman,Market share,nl_total,market_share_pct,4.0,data/raw/annual_report_2019.md,fig 11,Market share chart
+2019,2019,4,non_life,african_pride_general_zm,african_pride,share x market,nl_total,gross_premium,45841456.16,data/raw/annual_report_2019.md,fig 11,Market share chart: printed share x market premium
+2019,2019,4,non_life,african_pride_general_zm,african_pride,Market share,nl_total,market_share_pct,2.0,data/raw/annual_report_2019.md,fig 11,Market share chart
+2019,2019,4,non_life,golden_lotus_general_zm,golden_lotus,share x market,nl_total,gross_premium,45841456.16,data/raw/annual_report_2019.md,fig 11,Market share chart: printed share x market premium
+2019,2019,4,non_life,golden_lotus_general_zm,golden_lotus,Market share,nl_total,market_share_pct,2.0,data/raw/annual_report_2019.md,fig 11,Market share chart
+2019,2019,4,non_life,phoenix_general_zm,phoenix,share x market,nl_total,gross_premium,45841456.16,data/raw/annual_report_2019.md,fig 11,Market share chart: printed share x market premium
+2019,2019,4,non_life,phoenix_general_zm,phoenix,Market share,nl_total,market_share_pct,2.0,data/raw/annual_report_2019.md,fig 11,Market share chart
+2019,2019,4,non_life,a_plus_general_zm,a_plus,share x market,nl_total,gross_premium,22920728.08,data/raw/annual_report_2019.md,fig 11,Market share chart: printed share x market premium
+2019,2019,4,non_life,a_plus_general_zm,a_plus,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2019.md,fig 11,Market share chart
+2019,2019,4,non_life,advantage_general_zm,advantage,share x market,nl_total,gross_premium,22920728.08,data/raw/annual_report_2019.md,fig 11,Market share chart: printed share x market premium
+2019,2019,4,non_life,advantage_general_zm,advantage,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2019.md,fig 11,Market share chart
+2019,2019,4,non_life,african_grey_general_zm,african_grey,share x market,nl_total,gross_premium,22920728.08,data/raw/annual_report_2019.md,fig 11,Market share chart: printed share x market premium
+2019,2019,4,non_life,african_grey_general_zm,african_grey,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2019.md,fig 11,Market share chart
+2019,2019,4,non_life,general_alliance_general_zm,general_alliance,share x market,nl_total,gross_premium,22920728.08,data/raw/annual_report_2019.md,fig 11,Market share chart: printed share x market premium
+2019,2019,4,non_life,general_alliance_general_zm,general_alliance,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2019.md,fig 11,Market share chart
+2019,2019,4,non_life,innovate_general_zm,innovate,share x market,nl_total,gross_premium,22920728.08,data/raw/annual_report_2019.md,fig 11,Market share chart: printed share x market premium
+2019,2019,4,non_life,innovate_general_zm,innovate,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2019.md,fig 11,Market share chart
+2019,2019,4,non_life,savenda_general_zm,savenda,share x market,nl_total,gross_premium,22920728.08,data/raw/annual_report_2019.md,fig 11,Market share chart: printed share x market premium
+2019,2019,4,non_life,savenda_general_zm,savenda,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2019.md,fig 11,Market share chart
+2019,2019,4,non_life,ultimate_general_zm,ultimate,share x market,nl_total,gross_premium,22920728.08,data/raw/annual_report_2019.md,fig 11,Market share chart: printed share x market premium
+2019,2019,4,non_life,ultimate_general_zm,ultimate,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2019.md,fig 11,Market share chart
+2020,2020,4,non_life,picz_general_zm,picz,share x market,nl_total,gross_premium,814789088.3,data/raw/annual_report_2020.pdf,57,Market share chart: printed share x market premium
+2020,2020,4,non_life,picz_general_zm,picz,Market share,nl_total,market_share_pct,27.4,data/raw/annual_report_2020.pdf,57,Market share chart
+2020,2020,4,non_life,zsic_general_zm,zsic,share x market,nl_total,gross_premium,372899823.62,data/raw/annual_report_2020.pdf,57,Market share chart: printed share x market premium
+2020,2020,4,non_life,zsic_general_zm,zsic,Market share,nl_total,market_share_pct,12.54,data/raw/annual_report_2020.pdf,57,Market share chart
+2020,2020,4,non_life,madison_general_zm,madison,share x market,nl_total,gross_premium,350894570.87,data/raw/annual_report_2020.pdf,57,Market share chart: printed share x market premium
+2020,2020,4,non_life,madison_general_zm,madison,Market share,nl_total,market_share_pct,11.8,data/raw/annual_report_2020.pdf,57,Market share chart
+2020,2020,4,non_life,nico_general_zm,nico,share x market,nl_total,gross_premium,342270890.74,data/raw/annual_report_2020.pdf,57,Market share chart: printed share x market premium
+2020,2020,4,non_life,nico_general_zm,nico,Market share,nl_total,market_share_pct,11.51,data/raw/annual_report_2020.pdf,57,Market share chart
+2020,2020,4,non_life,mayfair_general_zm,mayfair,share x market,nl_total,gross_premium,309263011.62,data/raw/annual_report_2020.pdf,57,Market share chart: printed share x market premium
+2020,2020,4,non_life,mayfair_general_zm,mayfair,Market share,nl_total,market_share_pct,10.4,data/raw/annual_report_2020.pdf,57,Market share chart
+2020,2020,4,non_life,hollard_general_zm,hollard,share x market,nl_total,gross_premium,216484108.13,data/raw/annual_report_2020.pdf,57,Market share chart: printed share x market premium
+2020,2020,4,non_life,hollard_general_zm,hollard,Market share,nl_total,market_share_pct,7.28,data/raw/annual_report_2020.pdf,57,Market share chart
+2020,2020,4,non_life,goldman_general_zm,goldman,share x market,nl_total,gross_premium,108539422.35,data/raw/annual_report_2020.pdf,57,Market share chart: printed share x market premium
+2020,2020,4,non_life,goldman_general_zm,goldman,Market share,nl_total,market_share_pct,3.65,data/raw/annual_report_2020.pdf,57,Market share chart
+2020,2020,4,non_life,african_pride_general_zm,african_pride,share x market,nl_total,gross_premium,70178914.17,data/raw/annual_report_2020.pdf,57,Market share chart: printed share x market premium
+2020,2020,4,non_life,african_pride_general_zm,african_pride,Market share,nl_total,market_share_pct,2.36,data/raw/annual_report_2020.pdf,57,Market share chart
+2020,2020,4,non_life,swan_general_zm,swan,share x market,nl_total,gross_premium,66610494.81,data/raw/annual_report_2020.pdf,57,Market share chart: printed share x market premium
+2020,2020,4,non_life,swan_general_zm,swan,Market share,nl_total,market_share_pct,2.24,data/raw/annual_report_2020.pdf,57,Market share chart
+2020,2020,4,non_life,phoenix_general_zm,phoenix,share x market,nl_total,gross_premium,49957871.11,data/raw/annual_report_2020.pdf,57,Market share chart: printed share x market premium
+2020,2020,4,non_life,phoenix_general_zm,phoenix,Market share,nl_total,market_share_pct,1.68,data/raw/annual_report_2020.pdf,57,Market share chart
+2020,2020,4,non_life,advantage_general_zm,advantage,share x market,nl_total,gross_premium,45199978.62,data/raw/annual_report_2020.pdf,57,Market share chart: printed share x market premium
+2020,2020,4,non_life,advantage_general_zm,advantage,Market share,nl_total,market_share_pct,1.52,data/raw/annual_report_2020.pdf,57,Market share chart
+2020,2020,4,non_life,general_alliance_general_zm,general_alliance,share x market,nl_total,gross_premium,42821032.38,data/raw/annual_report_2020.pdf,57,Market share chart: printed share x market premium
+2020,2020,4,non_life,general_alliance_general_zm,general_alliance,Market share,nl_total,market_share_pct,1.44,data/raw/annual_report_2020.pdf,57,Market share chart
+2020,2020,4,non_life,golden_lotus_general_zm,golden_lotus,share x market,nl_total,gross_premium,41928927.54,data/raw/annual_report_2020.pdf,57,Market share chart: printed share x market premium
+2020,2020,4,non_life,golden_lotus_general_zm,golden_lotus,Market share,nl_total,market_share_pct,1.41,data/raw/annual_report_2020.pdf,57,Market share chart
+2020,2020,4,non_life,a_plus_general_zm,a_plus,share x market,nl_total,gross_premium,35981561.93,data/raw/annual_report_2020.pdf,57,Market share chart: printed share x market premium
+2020,2020,4,non_life,a_plus_general_zm,a_plus,Market share,nl_total,market_share_pct,1.21,data/raw/annual_report_2020.pdf,57,Market share chart
+2020,2020,4,non_life,savenda_general_zm,savenda,share x market,nl_total,gross_premium,34494720.53,data/raw/annual_report_2020.pdf,57,Market share chart: printed share x market premium
+2020,2020,4,non_life,savenda_general_zm,savenda,Market share,nl_total,market_share_pct,1.16,data/raw/annual_report_2020.pdf,57,Market share chart
+2020,2020,4,non_life,african_grey_general_zm,african_grey,share x market,nl_total,gross_premium,33007879.12,data/raw/annual_report_2020.pdf,57,Market share chart: printed share x market premium
+2020,2020,4,non_life,african_grey_general_zm,african_grey,Market share,nl_total,market_share_pct,1.11,data/raw/annual_report_2020.pdf,57,Market share chart
+2020,2020,4,non_life,innovate_general_zm,innovate,share x market,nl_total,gross_premium,24978935.55,data/raw/annual_report_2020.pdf,57,Market share chart: printed share x market premium
+2020,2020,4,non_life,innovate_general_zm,innovate,Market share,nl_total,market_share_pct,0.84,data/raw/annual_report_2020.pdf,57,Market share chart
+2020,2020,4,non_life,adelvis_general_zm,adelvis,share x market,nl_total,gross_premium,7731575.29,data/raw/annual_report_2020.pdf,57,Market share chart: printed share x market premium
+2020,2020,4,non_life,adelvis_general_zm,adelvis,Market share,nl_total,market_share_pct,0.26,data/raw/annual_report_2020.pdf,57,Market share chart
+2020,2020,4,non_life,veritas_general_zm,veritas,share x market,nl_total,gross_premium,5352629.05,data/raw/annual_report_2020.pdf,57,Market share chart: printed share x market premium
+2020,2020,4,non_life,veritas_general_zm,veritas,Market share,nl_total,market_share_pct,0.18,data/raw/annual_report_2020.pdf,57,Market share chart
+2021,2021,4,non_life,picz_general_zm,picz,share x market,nl_total,gross_premium,1053933056.4,data/raw/annual_report_2021.pdf,78,Market share chart: printed share x market premium
+2021,2021,4,non_life,picz_general_zm,picz,Market share,nl_total,market_share_pct,30.0,data/raw/annual_report_2021.pdf,78,Market share chart
+2021,2021,4,non_life,nico_general_zm,nico,share x market,nl_total,gross_premium,456704324.44,data/raw/annual_report_2021.pdf,78,Market share chart: printed share x market premium
+2021,2021,4,non_life,nico_general_zm,nico,Market share,nl_total,market_share_pct,13.0,data/raw/annual_report_2021.pdf,78,Market share chart
+2021,2021,4,non_life,zsic_general_zm,zsic,share x market,nl_total,gross_premium,421573222.56,data/raw/annual_report_2021.pdf,78,Market share chart: printed share x market premium
+2021,2021,4,non_life,zsic_general_zm,zsic,Market share,nl_total,market_share_pct,12.0,data/raw/annual_report_2021.pdf,78,Market share chart
+2021,2021,4,non_life,hollard_general_zm,hollard,share x market,nl_total,gross_premium,281048815.04,data/raw/annual_report_2021.pdf,78,Market share chart: printed share x market premium
+2021,2021,4,non_life,hollard_general_zm,hollard,Market share,nl_total,market_share_pct,8.0,data/raw/annual_report_2021.pdf,78,Market share chart
+2021,2021,4,non_life,madison_general_zm,madison,share x market,nl_total,gross_premium,281048815.04,data/raw/annual_report_2021.pdf,78,Market share chart: printed share x market premium
+2021,2021,4,non_life,madison_general_zm,madison,Market share,nl_total,market_share_pct,8.0,data/raw/annual_report_2021.pdf,78,Market share chart
+2021,2021,4,non_life,mayfair_general_zm,mayfair,share x market,nl_total,gross_premium,281048815.04,data/raw/annual_report_2021.pdf,78,Market share chart: printed share x market premium
+2021,2021,4,non_life,mayfair_general_zm,mayfair,Market share,nl_total,market_share_pct,8.0,data/raw/annual_report_2021.pdf,78,Market share chart
+2021,2021,4,non_life,african_pride_general_zm,african_pride,share x market,nl_total,gross_premium,105393305.64,data/raw/annual_report_2021.pdf,78,Market share chart: printed share x market premium
+2021,2021,4,non_life,african_pride_general_zm,african_pride,Market share,nl_total,market_share_pct,3.0,data/raw/annual_report_2021.pdf,78,Market share chart
+2021,2021,4,non_life,goldman_general_zm,goldman,share x market,nl_total,gross_premium,105393305.64,data/raw/annual_report_2021.pdf,78,Market share chart: printed share x market premium
+2021,2021,4,non_life,goldman_general_zm,goldman,Market share,nl_total,market_share_pct,3.0,data/raw/annual_report_2021.pdf,78,Market share chart
+2021,2021,4,non_life,swan_general_zm,swan,share x market,nl_total,gross_premium,105393305.64,data/raw/annual_report_2021.pdf,78,Market share chart: printed share x market premium
+2021,2021,4,non_life,swan_general_zm,swan,Market share,nl_total,market_share_pct,3.0,data/raw/annual_report_2021.pdf,78,Market share chart
+2021,2021,4,non_life,phoenix_general_zm,phoenix,share x market,nl_total,gross_premium,70262203.76,data/raw/annual_report_2021.pdf,78,Market share chart: printed share x market premium
+2021,2021,4,non_life,phoenix_general_zm,phoenix,Market share,nl_total,market_share_pct,2.0,data/raw/annual_report_2021.pdf,78,Market share chart
+2021,2021,4,non_life,golden_lotus_general_zm,golden_lotus,share x market,nl_total,gross_premium,70262203.76,data/raw/annual_report_2021.pdf,78,Market share chart: printed share x market premium
+2021,2021,4,non_life,golden_lotus_general_zm,golden_lotus,Market share,nl_total,market_share_pct,2.0,data/raw/annual_report_2021.pdf,78,Market share chart
+2021,2021,4,non_life,general_alliance_general_zm,general_alliance,share x market,nl_total,gross_premium,35131101.88,data/raw/annual_report_2021.pdf,78,Market share chart: printed share x market premium
+2021,2021,4,non_life,general_alliance_general_zm,general_alliance,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2021.pdf,78,Market share chart
+2021,2021,4,non_life,advantage_general_zm,advantage,share x market,nl_total,gross_premium,35131101.88,data/raw/annual_report_2021.pdf,78,Market share chart: printed share x market premium
+2021,2021,4,non_life,advantage_general_zm,advantage,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2021.pdf,78,Market share chart
+2021,2021,4,non_life,a_plus_general_zm,a_plus,share x market,nl_total,gross_premium,35131101.88,data/raw/annual_report_2021.pdf,78,Market share chart: printed share x market premium
+2021,2021,4,non_life,a_plus_general_zm,a_plus,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2021.pdf,78,Market share chart
+2021,2021,4,non_life,savenda_general_zm,savenda,share x market,nl_total,gross_premium,35131101.88,data/raw/annual_report_2021.pdf,78,Market share chart: printed share x market premium
+2021,2021,4,non_life,savenda_general_zm,savenda,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2021.pdf,78,Market share chart
+2021,2021,4,non_life,african_grey_general_zm,african_grey,share x market,nl_total,gross_premium,35131101.88,data/raw/annual_report_2021.pdf,78,Market share chart: printed share x market premium
+2021,2021,4,non_life,african_grey_general_zm,african_grey,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2021.pdf,78,Market share chart
+2021,2021,4,non_life,innovate_general_zm,innovate,share x market,nl_total,gross_premium,35131101.88,data/raw/annual_report_2021.pdf,78,Market share chart: printed share x market premium
+2021,2021,4,non_life,innovate_general_zm,innovate,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2021.pdf,78,Market share chart
+2022,2022,4,non_life,picz_general_zm,picz,share x market,nl_total,gross_premium,1198702803.78,data/raw/annual_report_2022.pdf,84,Market share chart: printed share x market premium
+2022,2022,4,non_life,picz_general_zm,picz,Market share,nl_total,market_share_pct,31.0,data/raw/annual_report_2022.pdf,84,Market share chart
+2022,2022,4,non_life,zsic_general_zm,zsic,share x market,nl_total,gross_premium,580017485.7,data/raw/annual_report_2022.pdf,84,Market share chart: printed share x market premium
+2022,2022,4,non_life,zsic_general_zm,zsic,Market share,nl_total,market_share_pct,15.0,data/raw/annual_report_2022.pdf,84,Market share chart
+2022,2022,4,non_life,nico_general_zm,nico,share x market,nl_total,gross_premium,502681820.94,data/raw/annual_report_2022.pdf,84,Market share chart: printed share x market premium
+2022,2022,4,non_life,nico_general_zm,nico,Market share,nl_total,market_share_pct,13.0,data/raw/annual_report_2022.pdf,84,Market share chart
+2022,2022,4,non_life,hollard_general_zm,hollard,share x market,nl_total,gross_premium,348010491.42,data/raw/annual_report_2022.pdf,84,Market share chart: printed share x market premium
+2022,2022,4,non_life,hollard_general_zm,hollard,Market share,nl_total,market_share_pct,9.0,data/raw/annual_report_2022.pdf,84,Market share chart
+2022,2022,4,non_life,madison_general_zm,madison,share x market,nl_total,gross_premium,270674826.66,data/raw/annual_report_2022.pdf,84,Market share chart: printed share x market premium
+2022,2022,4,non_life,madison_general_zm,madison,Market share,nl_total,market_share_pct,7.0,data/raw/annual_report_2022.pdf,84,Market share chart
+2022,2022,4,non_life,mayfair_general_zm,mayfair,share x market,nl_total,gross_premium,154671329.52,data/raw/annual_report_2022.pdf,84,Market share chart: printed share x market premium
+2022,2022,4,non_life,mayfair_general_zm,mayfair,Market share,nl_total,market_share_pct,4.0,data/raw/annual_report_2022.pdf,84,Market share chart
+2022,2022,4,non_life,swan_general_zm,swan,share x market,nl_total,gross_premium,154671329.52,data/raw/annual_report_2022.pdf,84,Market share chart: printed share x market premium
+2022,2022,4,non_life,swan_general_zm,swan,Market share,nl_total,market_share_pct,4.0,data/raw/annual_report_2022.pdf,84,Market share chart
+2022,2022,4,non_life,goldman_general_zm,goldman,share x market,nl_total,gross_premium,116003497.14,data/raw/annual_report_2022.pdf,84,Market share chart: printed share x market premium
+2022,2022,4,non_life,goldman_general_zm,goldman,Market share,nl_total,market_share_pct,3.0,data/raw/annual_report_2022.pdf,84,Market share chart
+2022,2022,4,non_life,african_pride_general_zm,african_pride,share x market,nl_total,gross_premium,116003497.14,data/raw/annual_report_2022.pdf,84,Market share chart: printed share x market premium
+2022,2022,4,non_life,african_pride_general_zm,african_pride,Market share,nl_total,market_share_pct,3.0,data/raw/annual_report_2022.pdf,84,Market share chart
+2022,2022,4,non_life,golden_lotus_general_zm,golden_lotus,share x market,nl_total,gross_premium,77335664.76,data/raw/annual_report_2022.pdf,84,Market share chart: printed share x market premium
+2022,2022,4,non_life,golden_lotus_general_zm,golden_lotus,Market share,nl_total,market_share_pct,2.0,data/raw/annual_report_2022.pdf,84,Market share chart
+2022,2022,4,non_life,phoenix_general_zm,phoenix,share x market,nl_total,gross_premium,38667832.38,data/raw/annual_report_2022.pdf,84,Market share chart: printed share x market premium
+2022,2022,4,non_life,phoenix_general_zm,phoenix,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2022.pdf,84,Market share chart
+2022,2022,4,non_life,advantage_general_zm,advantage,share x market,nl_total,gross_premium,38667832.38,data/raw/annual_report_2022.pdf,84,Market share chart: printed share x market premium
+2022,2022,4,non_life,advantage_general_zm,advantage,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2022.pdf,84,Market share chart
+2022,2022,4,non_life,general_alliance_general_zm,general_alliance,share x market,nl_total,gross_premium,38667832.38,data/raw/annual_report_2022.pdf,84,Market share chart: printed share x market premium
+2022,2022,4,non_life,general_alliance_general_zm,general_alliance,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2022.pdf,84,Market share chart
+2022,2022,4,non_life,a_plus_general_zm,a_plus,share x market,nl_total,gross_premium,38667832.38,data/raw/annual_report_2022.pdf,84,Market share chart: printed share x market premium
+2022,2022,4,non_life,a_plus_general_zm,a_plus,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2022.pdf,84,Market share chart
+2022,2022,4,non_life,african_grey_general_zm,african_grey,share x market,nl_total,gross_premium,38667832.38,data/raw/annual_report_2022.pdf,84,Market share chart: printed share x market premium
+2022,2022,4,non_life,african_grey_general_zm,african_grey,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2022.pdf,84,Market share chart
+2022,2022,4,non_life,savenda_general_zm,savenda,share x market,nl_total,gross_premium,38667832.38,data/raw/annual_report_2022.pdf,84,Market share chart: printed share x market premium
+2022,2022,4,non_life,savenda_general_zm,savenda,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2022.pdf,84,Market share chart
+2022,2022,4,non_life,innovate_general_zm,innovate,share x market,nl_total,gross_premium,38667832.38,data/raw/annual_report_2022.pdf,84,Market share chart: printed share x market premium
+2022,2022,4,non_life,innovate_general_zm,innovate,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2022.pdf,84,Market share chart
+2022,2022,4,non_life,adelvis_general_zm,adelvis,share x market,nl_total,gross_premium,38667832.38,data/raw/annual_report_2022.pdf,84,Market share chart: printed share x market premium
+2022,2022,4,non_life,adelvis_general_zm,adelvis,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2022.pdf,84,Market share chart
+2023,2023,4,non_life,picz_general_zm,picz,share x market,nl_total,gross_premium,1552150454.93,data/raw/annual_report_2023.pdf,76,Market share chart: printed share x market premium
+2023,2023,4,non_life,picz_general_zm,picz,Market share,nl_total,market_share_pct,30.8,data/raw/annual_report_2023.pdf,76,Market share chart
+2023,2023,4,non_life,zsic_general_zm,zsic,share x market,nl_total,gross_premium,826469722.76,data/raw/annual_report_2023.pdf,76,Market share chart: printed share x market premium
+2023,2023,4,non_life,zsic_general_zm,zsic,Market share,nl_total,market_share_pct,16.4,data/raw/annual_report_2023.pdf,76,Market share chart
+2023,2023,4,non_life,nico_general_zm,nico,share x market,nl_total,gross_premium,503944952.9,data/raw/annual_report_2023.pdf,76,Market share chart: printed share x market premium
+2023,2023,4,non_life,nico_general_zm,nico,Market share,nl_total,market_share_pct,10.0,data/raw/annual_report_2023.pdf,76,Market share chart
+2023,2023,4,non_life,hollard_general_zm,hollard,share x market,nl_total,gross_premium,418274310.91,data/raw/annual_report_2023.pdf,76,Market share chart: printed share x market premium
+2023,2023,4,non_life,hollard_general_zm,hollard,Market share,nl_total,market_share_pct,8.3,data/raw/annual_report_2023.pdf,76,Market share chart
+2023,2023,4,non_life,swan_general_zm,swan,share x market,nl_total,gross_premium,362840366.09,data/raw/annual_report_2023.pdf,76,Market share chart: printed share x market premium
+2023,2023,4,non_life,swan_general_zm,swan,Market share,nl_total,market_share_pct,7.2,data/raw/annual_report_2023.pdf,76,Market share chart
+2023,2023,4,non_life,madison_general_zm,madison,share x market,nl_total,gross_premium,297327522.21,data/raw/annual_report_2023.pdf,76,Market share chart: printed share x market premium
+2023,2023,4,non_life,madison_general_zm,madison,Market share,nl_total,market_share_pct,5.9,data/raw/annual_report_2023.pdf,76,Market share chart
+2023,2023,4,non_life,mayfair_general_zm,mayfair,share x market,nl_total,gross_premium,226775228.8,data/raw/annual_report_2023.pdf,76,Market share chart: printed share x market premium
+2023,2023,4,non_life,mayfair_general_zm,mayfair,Market share,nl_total,market_share_pct,4.5,data/raw/annual_report_2023.pdf,76,Market share chart
+2023,2023,4,non_life,african_pride_general_zm,african_pride,share x market,nl_total,gross_premium,176380733.52,data/raw/annual_report_2023.pdf,76,Market share chart: printed share x market premium
+2023,2023,4,non_life,african_pride_general_zm,african_pride,Market share,nl_total,market_share_pct,3.5,data/raw/annual_report_2023.pdf,76,Market share chart
+2023,2023,4,non_life,goldman_general_zm,goldman,share x market,nl_total,gross_premium,141104586.81,data/raw/annual_report_2023.pdf,76,Market share chart: printed share x market premium
+2023,2023,4,non_life,goldman_general_zm,goldman,Market share,nl_total,market_share_pct,2.8,data/raw/annual_report_2023.pdf,76,Market share chart
+2023,2023,4,non_life,savenda_general_zm,savenda,share x market,nl_total,gross_premium,95749541.05,data/raw/annual_report_2023.pdf,76,Market share chart: printed share x market premium
+2023,2023,4,non_life,savenda_general_zm,savenda,Market share,nl_total,market_share_pct,1.9,data/raw/annual_report_2023.pdf,76,Market share chart
+2023,2023,4,non_life,golden_lotus_general_zm,golden_lotus,share x market,nl_total,gross_premium,80631192.46,data/raw/annual_report_2023.pdf,76,Market share chart: printed share x market premium
+2023,2023,4,non_life,golden_lotus_general_zm,golden_lotus,Market share,nl_total,market_share_pct,1.6,data/raw/annual_report_2023.pdf,76,Market share chart
+2023,2023,4,non_life,phoenix_general_zm,phoenix,share x market,nl_total,gross_premium,65512843.88,data/raw/annual_report_2023.pdf,76,Market share chart: printed share x market premium
+2023,2023,4,non_life,phoenix_general_zm,phoenix,Market share,nl_total,market_share_pct,1.3,data/raw/annual_report_2023.pdf,76,Market share chart
+2023,2023,4,non_life,a_plus_general_zm,a_plus,share x market,nl_total,gross_premium,50394495.29,data/raw/annual_report_2023.pdf,76,Market share chart: printed share x market premium
+2023,2023,4,non_life,a_plus_general_zm,a_plus,Market share,nl_total,market_share_pct,1.0,data/raw/annual_report_2023.pdf,76,Market share chart
+2023,2023,4,non_life,advantage_general_zm,advantage,share x market,nl_total,gross_premium,45355045.76,data/raw/annual_report_2023.pdf,76,Market share chart: printed share x market premium
+2023,2023,4,non_life,advantage_general_zm,advantage,Market share,nl_total,market_share_pct,0.9,data/raw/annual_report_2023.pdf,76,Market share chart
+2023,2023,4,non_life,general_alliance_general_zm,general_alliance,share x market,nl_total,gross_premium,40315596.23,data/raw/annual_report_2023.pdf,76,Market share chart: printed share x market premium
+2023,2023,4,non_life,general_alliance_general_zm,general_alliance,Market share,nl_total,market_share_pct,0.8,data/raw/annual_report_2023.pdf,76,Market share chart
+2023,2023,4,non_life,discover_general_zm,discover,share x market,nl_total,gross_premium,40315596.23,data/raw/annual_report_2023.pdf,76,Market share chart: printed share x market premium
+2023,2023,4,non_life,discover_general_zm,discover,Market share,nl_total,market_share_pct,0.8,data/raw/annual_report_2023.pdf,76,Market share chart
+2023,2023,4,non_life,african_grey_general_zm,african_grey,share x market,nl_total,gross_premium,35276146.7,data/raw/annual_report_2023.pdf,76,Market share chart: printed share x market premium
+2023,2023,4,non_life,african_grey_general_zm,african_grey,Market share,nl_total,market_share_pct,0.7,data/raw/annual_report_2023.pdf,76,Market share chart
+2023,2023,4,non_life,innovate_general_zm,innovate,share x market,nl_total,gross_premium,20157798.12,data/raw/annual_report_2023.pdf,76,Market share chart: printed share x market premium
+2023,2023,4,non_life,innovate_general_zm,innovate,Market share,nl_total,market_share_pct,0.4,data/raw/annual_report_2023.pdf,76,Market share chart
+2023,2023,4,non_life,adelvis_general_zm,adelvis,share x market,nl_total,gross_premium,20157798.12,data/raw/annual_report_2023.pdf,76,Market share chart: printed share x market premium
+2023,2023,4,non_life,adelvis_general_zm,adelvis,Market share,nl_total,market_share_pct,0.4,data/raw/annual_report_2023.pdf,76,Market share chart
+2023,2023,4,non_life,klapton_general_zm,klapton,share x market,nl_total,gross_premium,15118348.59,data/raw/annual_report_2023.pdf,76,Market share chart: printed share x market premium
+2023,2023,4,non_life,klapton_general_zm,klapton,Market share,nl_total,market_share_pct,0.3,data/raw/annual_report_2023.pdf,76,Market share chart
+2023,2023,4,non_life,veritas_general_zm,veritas,share x market,nl_total,gross_premium,15118348.59,data/raw/annual_report_2023.pdf,76,Market share chart: printed share x market premium
+2023,2023,4,non_life,veritas_general_zm,veritas,Market share,nl_total,market_share_pct,0.3,data/raw/annual_report_2023.pdf,76,Market share chart
+2023,2023,4,non_life,indigo_general_zm,indigo,share x market,nl_total,gross_premium,10078899.06,data/raw/annual_report_2023.pdf,76,Market share chart: printed share x market premium
+2023,2023,4,non_life,indigo_general_zm,indigo,Market share,nl_total,market_share_pct,0.2,data/raw/annual_report_2023.pdf,76,Market share chart
+2024,2024,4,non_life,picz_general_zm,picz,share x market,nl_total,gross_premium,1803183119.77,data/raw/insurance_report_2024_Q4.pdf,21,Market share chart: printed share x market premium
+2024,2024,4,non_life,picz_general_zm,picz,Market share,nl_total,market_share_pct,27.8,data/raw/insurance_report_2024_Q4.pdf,21,Market share chart
+2024,2024,4,non_life,zsic_general_zm,zsic,share x market,nl_total,gross_premium,927536640.75,data/raw/insurance_report_2024_Q4.pdf,21,Market share chart: printed share x market premium
+2024,2024,4,non_life,zsic_general_zm,zsic,Market share,nl_total,market_share_pct,14.3,data/raw/insurance_report_2024_Q4.pdf,21,Market share chart
+2024,2024,4,non_life,nico_general_zm,nico,share x market,nl_total,gross_premium,791324966.23,data/raw/insurance_report_2024_Q4.pdf,21,Market share chart: printed share x market premium
+2024,2024,4,non_life,nico_general_zm,nico,Market share,nl_total,market_share_pct,12.2,data/raw/insurance_report_2024_Q4.pdf,21,Market share chart
+2024,2024,4,non_life,hollard_general_zm,hollard,share x market,nl_total,gross_premium,518901617.2,data/raw/insurance_report_2024_Q4.pdf,21,Market share chart: printed share x market premium
+2024,2024,4,non_life,hollard_general_zm,hollard,Market share,nl_total,market_share_pct,8.0,data/raw/insurance_report_2024_Q4.pdf,21,Market share chart
+2024,2024,4,non_life,swan_general_zm,swan,share x market,nl_total,gross_premium,460525185.26,data/raw/insurance_report_2024_Q4.pdf,21,Market share chart: printed share x market premium
+2024,2024,4,non_life,swan_general_zm,swan,Market share,nl_total,market_share_pct,7.1,data/raw/insurance_report_2024_Q4.pdf,21,Market share chart
+2024,2024,4,non_life,madison_general_zm,madison,share x market,nl_total,gross_premium,428093834.19,data/raw/insurance_report_2024_Q4.pdf,21,Market share chart: printed share x market premium
+2024,2024,4,non_life,madison_general_zm,madison,Market share,nl_total,market_share_pct,6.6,data/raw/insurance_report_2024_Q4.pdf,21,Market share chart
+2024,2024,4,non_life,goldman_general_zm,goldman,share x market,nl_total,gross_premium,356744861.82,data/raw/insurance_report_2024_Q4.pdf,21,Market share chart: printed share x market premium
+2024,2024,4,non_life,goldman_general_zm,goldman,Market share,nl_total,market_share_pct,5.5,data/raw/insurance_report_2024_Q4.pdf,21,Market share chart
+2024,2024,4,non_life,mayfair_general_zm,mayfair,share x market,nl_total,gross_premium,324313510.75,data/raw/insurance_report_2024_Q4.pdf,21,Market share chart: printed share x market premium
+2024,2024,4,non_life,mayfair_general_zm,mayfair,Market share,nl_total,market_share_pct,5.0,data/raw/insurance_report_2024_Q4.pdf,21,Market share chart
+2024,2024,4,non_life,african_pride_general_zm,african_pride,share x market,nl_total,gross_premium,207560646.88,data/raw/insurance_report_2024_Q4.pdf,21,Market share chart: printed share x market premium
+2024,2024,4,non_life,african_pride_general_zm,african_pride,Market share,nl_total,market_share_pct,3.2,data/raw/insurance_report_2024_Q4.pdf,21,Market share chart
+2025,2025,4,non_life,picz_general_zm,picz,share x market,nl_total,gross_premium,1846422587.79,data/raw/insurance_report_2025_Q4.pdf,23,Market share chart: printed share x market premium
+2025,2025,4,non_life,picz_general_zm,picz,Market share,nl_total,market_share_pct,27.0,data/raw/insurance_report_2025_Q4.pdf,23,Market share chart
+2025,2025,4,non_life,zsic_general_zm,zsic,share x market,nl_total,gross_premium,889018283.01,data/raw/insurance_report_2025_Q4.pdf,23,Market share chart: printed share x market premium
+2025,2025,4,non_life,zsic_general_zm,zsic,Market share,nl_total,market_share_pct,13.0,data/raw/insurance_report_2025_Q4.pdf,23,Market share chart
+2025,2025,4,non_life,nico_general_zm,nico,share x market,nl_total,gross_premium,752246239.47,data/raw/insurance_report_2025_Q4.pdf,23,Market share chart: printed share x market premium
+2025,2025,4,non_life,nico_general_zm,nico,Market share,nl_total,market_share_pct,11.0,data/raw/insurance_report_2025_Q4.pdf,23,Market share chart
+2025,2025,4,non_life,hollard_general_zm,hollard,share x market,nl_total,gross_premium,615474195.93,data/raw/insurance_report_2025_Q4.pdf,23,Market share chart: printed share x market premium
+2025,2025,4,non_life,hollard_general_zm,hollard,Market share,nl_total,market_share_pct,9.0,data/raw/insurance_report_2025_Q4.pdf,23,Market share chart
+2025,2025,4,non_life,goldman_general_zm,goldman,share x market,nl_total,gross_premium,547088174.16,data/raw/insurance_report_2025_Q4.pdf,23,Market share chart: printed share x market premium
+2025,2025,4,non_life,goldman_general_zm,goldman,Market share,nl_total,market_share_pct,8.0,data/raw/insurance_report_2025_Q4.pdf,23,Market share chart
+2025,2025,4,non_life,madison_general_zm,madison,share x market,nl_total,gross_premium,410316130.62,data/raw/insurance_report_2025_Q4.pdf,23,Market share chart: printed share x market premium
+2025,2025,4,non_life,madison_general_zm,madison,Market share,nl_total,market_share_pct,6.0,data/raw/insurance_report_2025_Q4.pdf,23,Market share chart
+2025,2025,4,non_life,mayfair_general_zm,mayfair,share x market,nl_total,gross_premium,341930108.85,data/raw/insurance_report_2025_Q4.pdf,23,Market share chart: printed share x market premium
+2025,2025,4,non_life,mayfair_general_zm,mayfair,Market share,nl_total,market_share_pct,5.0,data/raw/insurance_report_2025_Q4.pdf,23,Market share chart
+2025,2025,4,non_life,swan_general_zm,swan,share x market,nl_total,gross_premium,341930108.85,data/raw/insurance_report_2025_Q4.pdf,23,Market share chart: printed share x market premium
+2025,2025,4,non_life,swan_general_zm,swan,Market share,nl_total,market_share_pct,5.0,data/raw/insurance_report_2025_Q4.pdf,23,Market share chart
+2025,2025,4,non_life,african_pride_general_zm,african_pride,share x market,nl_total,gross_premium,205158065.31,data/raw/insurance_report_2025_Q4.pdf,23,Market share chart: printed share x market premium
+2025,2025,4,non_life,african_pride_general_zm,african_pride,Market share,nl_total,market_share_pct,3.0,data/raw/insurance_report_2025_Q4.pdf,23,Market share chart
+2026,2026,3,non_life,picz_general_zm,picz,share x market,nl_total,gross_premium,1340280060.25,data/raw/insurance_report_2026_Q3.pdf,21,Market share chart: printed share x market premium
+2026,2026,3,non_life,picz_general_zm,picz,Market share,nl_total,market_share_pct,25.0,data/raw/insurance_report_2026_Q3.pdf,21,Market share chart
+2026,2026,3,non_life,zsic_general_zm,zsic,share x market,nl_total,gross_premium,643334428.92,data/raw/insurance_report_2026_Q3.pdf,21,Market share chart: printed share x market premium
+2026,2026,3,non_life,zsic_general_zm,zsic,Market share,nl_total,market_share_pct,12.0,data/raw/insurance_report_2026_Q3.pdf,21,Market share chart
+2026,2026,3,non_life,hollard_general_zm,hollard,share x market,nl_total,gross_premium,589723226.51,data/raw/insurance_report_2026_Q3.pdf,21,Market share chart: printed share x market premium
+2026,2026,3,non_life,hollard_general_zm,hollard,Market share,nl_total,market_share_pct,11.0,data/raw/insurance_report_2026_Q3.pdf,21,Market share chart
+2026,2026,3,non_life,nico_general_zm,nico,share x market,nl_total,gross_premium,482500821.69,data/raw/insurance_report_2026_Q3.pdf,21,Market share chart: printed share x market premium
+2026,2026,3,non_life,nico_general_zm,nico,Market share,nl_total,market_share_pct,9.0,data/raw/insurance_report_2026_Q3.pdf,21,Market share chart
+2026,2026,3,non_life,goldman_general_zm,goldman,share x market,nl_total,gross_premium,428889619.28,data/raw/insurance_report_2026_Q3.pdf,21,Market share chart: printed share x market premium
+2026,2026,3,non_life,goldman_general_zm,goldman,Market share,nl_total,market_share_pct,8.0,data/raw/insurance_report_2026_Q3.pdf,21,Market share chart
+2026,2026,3,non_life,swan_general_zm,swan,share x market,nl_total,gross_premium,375278416.87,data/raw/insurance_report_2026_Q3.pdf,21,Market share chart: printed share x market premium
+2026,2026,3,non_life,swan_general_zm,swan,Market share,nl_total,market_share_pct,7.0,data/raw/insurance_report_2026_Q3.pdf,21,Market share chart
+2026,2026,3,non_life,madison_general_zm,madison,share x market,nl_total,gross_premium,321667214.46,data/raw/insurance_report_2026_Q3.pdf,21,Market share chart: printed share x market premium
+2026,2026,3,non_life,madison_general_zm,madison,Market share,nl_total,market_share_pct,6.0,data/raw/insurance_report_2026_Q3.pdf,21,Market share chart
+2026,2026,3,non_life,mayfair_general_zm,mayfair,share x market,nl_total,gross_premium,268056012.05,data/raw/insurance_report_2026_Q3.pdf,21,Market share chart: printed share x market premium
+2026,2026,3,non_life,mayfair_general_zm,mayfair,Market share,nl_total,market_share_pct,5.0,data/raw/insurance_report_2026_Q3.pdf,21,Market share chart
+2026,2026,3,non_life,golden_lotus_general_zm,golden_lotus,share x market,nl_total,gross_premium,160833607.23,data/raw/insurance_report_2026_Q3.pdf,21,Market share chart: printed share x market premium
+2026,2026,3,non_life,golden_lotus_general_zm,golden_lotus,Market share,nl_total,market_share_pct,3.0,data/raw/insurance_report_2026_Q3.pdf,21,Market share chart

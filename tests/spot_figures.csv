@@ -1,0 +1,7 @@
+company_id,year,quarter,line,measure,value
+_market,2016,4,nl_motor,claims,280100962.13
+_market,2016,4,total,gross_premium,815167927
+_market,2025,4,nl_total,gross_premium,6838602177
+_market,2026,3,total,claims,1616158912
+sanlam_life_zm,2020,4,total,gross_premium,486100958.89
+picz_general_zm,2016,4,nl_total,gross_premium,349258480.06

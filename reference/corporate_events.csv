@@ -1,0 +1,6 @@
+effective_date,event_type,from_company_id,to_company_id,stream_id,description,source_url
+2016,rename,sanlam_life_zm,sanlam_life_zm,sanlam_life_zm,African Life is replaced in the charts by Sanlam Life,"PIA annual report, market share chart"
+2016,rename,prudential_life_zm,prudential_life_zm,prudential_life_zm,Professional Life (PLAL) is replaced in the charts by Prudential Life,"PIA annual report, market share chart"
+2019,rename,absa_life_zm,absa_life_zm,absa_life_zm,Barclays Life becomes Absa Life,"PIA annual report, market share chart"
+2021,rename,onelife_life_zm,onelife_life_zm,onelife_life_zm,Metropolitan Life leaves the charts as One Life appears (to confirm),"PIA annual report, market share chart"
+2025,merger,absa_life_zm,hollard_life_zm,hollard_life_zm,Absa Life's business transferred to Hollard Life after their merger,PIA Q4 2025 insurance report
