@@ -1,0 +1,808 @@
+iso3,year,as_at,type,name,basis,source,url
+ZMB,2013,2013-12-31,broker,Alexander Forbes Zambia Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,AON Zambia Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Ark Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Beam Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Benchmark Insurance Services Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Black Gold Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Budget Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Business Solutions Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Caritas Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Chupa Associates,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Cornerstone Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Crown Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Cubit Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Dilt Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Dynamic Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Elite Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Grand Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Guardian Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Hedge Financial Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,I-Flexi Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Icon Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,J.M. Moore Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Kafue Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Kane Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Kwacha Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Leadway Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Liberty Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Magnet Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Major Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Natural Risk Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,New Mutual Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Norwich Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Pace Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Pool Insurance Brokers,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Robert and Syls Financial Services,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Rock Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Safari and Tourism Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Savanna Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Southern Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Stepps Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Summit Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Sunspot Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Swan Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,broker,Tana Insurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,claims_agent,Botlorm Insurance Claims Agency,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,claims_agent,Bristol Insurance Claims Agency,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,claims_agent,Chilewest Insurance Claims Agency,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,claims_agent,Delta Insurance Claims Agency,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,claims_agent,Dimensions Insurance Claims Agency,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,claims_agent,Empress Services Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,claims_agent,Keron Insurance Claims Agency,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,claims_agent,Mwamo Insurance Claims Agency,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,claims_agent,Profile Insurance Services Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,claims_agent,Triple Emu Claims and Consultancy,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,general,A Plus General Insurance Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,general,Advantage Insurance Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,general,African Grey Insurance Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,general,Diamond General Insurance Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,general,Focus Insurance Company Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,general,General Alliance Insurance (Z) Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,general,Goldman Insurance Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,general,Hollard Insurance Zambia Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,general,Madison General Insurance Company Zambia Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,general,Mayfair Insurance Company Zambia Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,general,Meanwood General Insurance Company Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,general,NICO Insurance Zambia Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,general,Phoenix of Zambia Assurance Company (2009) Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,general,Professional Insurance Corporation Zambia Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,general,ZSIC General Insurance Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,life,African Life Assurance Company Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,life,Barclays Life Zambia Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,life,Blue Assurance Services (Z) Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,life,Hollard Life Assurance (Z) Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,life,Madison Life Insurance Company Zambia Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,life,Metropolitan Life Zambia Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,life,Professional Life Assurance Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,life,ZSIC Life Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,reinsurance_broker,Guardian Reinsurance Brokers Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,reinsurer,Prima Reinsurance PLC,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,reinsurer,Zambian Reinsurance Company Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,risk_surveyor,Lusemaron Investments Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,risk_surveyor,NFC Insurance Services,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,risk_surveyor,Risk Assessors Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,risk_surveyor,VZ Investments Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2013,2013-12-31,risk_surveyor,Worldwide Environmental Risk Surveyors Ltd,register,"PIA, annual report 2013, list of licensed entities (life and general not separated in the list; split here by name)",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Abecca Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Afrivision Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,AON Zambia Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Ark Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Beam Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Bench Mark Insurance Services Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Black Gold Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Budget Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Caritas Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Chupa Consultants Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Cornerstone Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Crown Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Cubit Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Dilt Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Dynamic Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Falcon Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Grand Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Guardian Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Hedge Financial Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,I-Flexi Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Icon Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,J.M. Moore Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Kafue Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Kane Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Kwacha Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Leadway Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Magnet Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Major Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Marsh Zambia Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Mercantile Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Microensure Zambia Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Natural Risk Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,New Mutual Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Norwich Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Pace Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Pool Insurance Brokers,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Reliance Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Robert and Syls Financial Services Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Rock Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Rontomas Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Safari and Tourism Insurance Brokers (Z) Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Savanna Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Southern Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Stepps Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Summit Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Sunspot Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Swan Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,broker,Tana Insurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,claims_agent,Affluent Compensation Claims Agency Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,claims_agent,Afroshield Services Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,claims_agent,Bristol Insurance Claims Agency,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,claims_agent,Chilewest Insurance Claims Agency,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,claims_agent,Delta Insurance Claims Agency,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,claims_agent,Dimensions Insurance Claims Agency,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,claims_agent,Fweka Claims Agency,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,claims_agent,Keron Insurance Claims Agency,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,claims_agent,Mwamo Insurance Claims Agency,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,claims_agent,Oakridge Claims Agency,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,claims_agent,Triple EMU Claims and Consultancy,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,general,A-Plus General Insurance Company Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,general,Acacia Insurance Company Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,general,Advantage Insurance Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,general,Africa Pride Insurance Company Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,general,African Grey Insurance Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,general,Diamond General Insurance Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,general,Focus General Insurance Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,general,General Alliance Insurance (Z) Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,general,Goldman Insurance Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,general,Hollard Insurance Zambia Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,general,Madison General Insurance Company (Z) Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,general,Mayfair Insurance Company (Z) Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,general,Meanwood General Insurance Company Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,general,NICO Insurance Zambia Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,general,Phoenix of Zambia Assurance Company (2009) Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,general,Praimus General Insurance Company Zambia Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,general,Professional Insurance Corporation Zambia Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,general,ZSIC General Insurance Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,life,African Life Assurance Company Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,life,Barclays Life (Z) Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,life,Blue Assurance Services (Z) Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,life,Hollard Life Zambia Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,life,Lifeway Insurance Zambia Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,life,Madison Life Insurance Company Zambia Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,life,Metropolitan Life Zambia Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,life,Professional Life Assurance Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,life,ZSIC Life Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,loss_adjuster,Auto Engineering Consultants,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,loss_adjuster,Blue Light Risk Services Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,loss_adjuster,CMM Loss Adjustors,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,loss_adjuster,Garsides International Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,loss_adjuster,George Mwanza Independent Assessors,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,loss_adjuster,Independent Loss Adjusters,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,loss_adjuster,Jano Enterprises,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,loss_adjuster,Loss Management Consultancy International,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,loss_adjuster,M & S Independent Motor Assessors,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,loss_adjuster,Malong Motor Assessors and Consultant,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,loss_adjuster,Maron Automobile Engineering Assessors,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,loss_adjuster,Northern Loss Assessors,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,loss_adjuster,Prime Adjustors Services,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,loss_adjuster,Shambeni Engineering Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,reinsurance_broker,Guardian Reinsurance Brokers Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,reinsurer,Prima Reinsurance Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,reinsurer,Zambian Reinsurance Company Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,risk_surveyor,Risk Assessors Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,risk_surveyor,V.Z. Investments Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2014,2014-12-31,risk_surveyor,Worldwide Environmental Risk Surveyors Ltd,register,"PIA, annual report 2014, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Abecca Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Afrivision Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Aon Zambia Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Ark Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Beam Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,BenchMark Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,BlackGold Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Caritas Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Champ Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Chupa Consultants Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Cornerstone Insurance Services Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Crown Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Cubit Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Dilt Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Dynamic Insurance Brokers Zambia Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Falcon Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Grand Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Guardian Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Icon Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Indemnity Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Insizwe Private Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Kafue Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Kane Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Leadway Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Magnet Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Marsh Zambia Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Mercantile Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Microensure Zambia Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,National Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Natural Risk Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,New Mutual Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Norwich Insuerance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Pace Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Performance Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Pool Insurance Brokers,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Reliance Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Robert & Syls Insurance Services Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Rock Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Rontomas Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Safari and Tourism Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Savanna Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Southern Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Stepps Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Summit Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Swan Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,broker,Tana Insurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,claims_agent,Afroshield Services Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,claims_agent,Bristol Insurance Claims Agency,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,claims_agent,Chilewest Insurance Claims Agents,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,claims_agent,Chipon Insurance Claims Agency,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,claims_agent,Dimensions Insurance Claims Agency,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,claims_agent,Keron Insurance Claims Agency,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,general,A Plus General Insurance Company Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,general,Acacia Insurance Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,general,Advantage Insurance Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,general,Africa Pride Insurance Company Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,general,African Grey Insurance Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,general,Diamond General Insurance Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,general,Focus General Insurance Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,general,General Alliance Insurance Zambia Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,general,Golden Lotus Insurance Company Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,general,Goldman Insurance Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,general,Hollard Insurance Zambia Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,general,Innovate General Insurance Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,general,Madison General Insurance Company Zambia Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,general,Mayfair Insurance Company Zambia Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,general,Meanwood General Insurance Company Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,general,NICO Insurance Zambia Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,general,Phoenix of Zambia Assurance Company (2009) Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,general,Professional Insurance Corporation Zambia Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,general,Savenda General Insurance Zambia Limited,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,general,Ultimate Insurance Company Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,general,Veritas General Insurance Plc,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,general,ZSIC General Insurance Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,life,A Plus Life Assurance Company Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,life,African Life Assurance Company Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,life,Barclaays Life Zambia Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,life,Focus Life Assurance Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,life,GBG Insurance Zambia Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,life,Hollard Life Zambia Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,life,Lifeway Insurance Zambia Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,life,Madison Life Insurance Company Zambia Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,life,Metropolitan Life Zambia Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,life,Professional Life Assurance Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,life,Regent Life Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,life,ZSIC Life Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,loss_adjuster,Auto Engineering Consultants,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,loss_adjuster,Blue Light Risk Services Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,loss_adjuster,CMM Risk Management Consultants Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,loss_adjuster,Garsides International Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,loss_adjuster,George Mwanza Independent Assessors,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,loss_adjuster,Independent Adjustors Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,loss_adjuster,Jano Enterprises,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,loss_adjuster,Loss Management Consultancy International,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,loss_adjuster,M & S Independent Assessors,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,loss_adjuster,Macky Automotive Assessors,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,loss_adjuster,Malong Motor Assessor and Consultant,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,loss_adjuster,Maron Automobile Engineering Assessors,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,loss_adjuster,Northern Loss Assessors,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,loss_adjuster,Prime Adjustors Services,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,loss_adjuster,Shambeni Engineering Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,loss_adjuster,Upfront Risk Consultants,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,loss_adjuster,VZ Investment Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,reinsurance_broker,Ebony Reinsurance Brokers Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,reinsurance_broker,Guardian Reinsurance Brokers (Z) Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,reinsurer,Prima Reinsurance Plc,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,reinsurer,Zambezi Reinsurance Limited,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2015,2015-12-31,reinsurer,Zambian Reinsurance Company Ltd,register,"PIA, annual report 2015, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,African Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Altus Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Arco Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Axa Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Ayo Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Blackgold Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Buttress Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Charity Risk Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Clarkson Insurance and Risk Services Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Contractsure Insurance Brokers,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Cornerstone Insurance Services Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Creative Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Crown Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Cubit Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Dexious Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Dynamic Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Eagle Africa Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Ebenezer Commercial Services and Risk Consultants Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,EHS Zambia Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Fendeza Insurance Brokers,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Five Star Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Freedom 83 Risk Advisory Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Guardian Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Hokma Risk Management Solutions,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,I-flex Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Insizwe Private Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Kafue Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Leadway Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Longhorn Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Magnet Insurance Brokers,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Marsh Zambia Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Minet Zambia Insurance Brokers,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,MIRCS Insurance Brokers,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Misolutions Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Multi Risk Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Natural Risk Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Nexo Risk Solutions Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Norwich Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Olea Benchmark Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Pace Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Performance Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Pool Insurance Brokers,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Right Choice Insurance Brokers,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Robert and Syls Financial Services Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Rock Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Safari & Tourism Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Safe-Sure Insurance Services Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Savanna Insurance Brokers,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Smart Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Southern Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Spot On Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Stanbic Insurance Brokers,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Stepps Insurance Brokers,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Summit Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Tana Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Triumph Insurance Services,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Turtle Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Valtex Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Venture Holding Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Westfield Risk Services Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,broker,Zamchi Insurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,general,A Plus General Insurance,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,general,Adelvis General Insurance Company Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,general,Advantage Insurance Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,general,Africa Pride Insurance Company,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,general,African Grey Insurance Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,general,General Alliance Insurance Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,general,Golden Lotus Insurance Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,general,Goldman Insurance Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,general,Hollard Insurance Zambia Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,general,Innovate General Insurance Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,general,Madison General Insurance Company Zambia Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,general,Mayfair Insurance Company (z) Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,general,Meanwood General Insurance Ltd,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,general,Nico General Insurance,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,general,Phoenix of Zambia Assurance Company (2009) Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,general,Professional Insurance Corporation Zambia PLC,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,general,Savenda General Insurance Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,general,Swan General Insurance Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,general,Veritas General Insurance PLC,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,general,ZSIC General Insurance Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,life,ABSA Life Zambia Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,life,Hollard Life Assurance Company Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,life,Innovate Life Insurance Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,life,Liberty Life Zambia Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,life,Madison Life Insurance Company Zambia Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,life,Metropolitan Life Zambia Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,life,Prudential Life Assurance Zambia Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,life,Sanlam Life Insurance Zambia Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,life,Specialty Emergency Services Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,life,ZSIC Life Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,reinsurance_broker,Ebony Reinsurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,reinsurance_broker,Guardian Reinsurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,reinsurance_broker,Origo Reinsurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,reinsurance_broker,Sky Reinsurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,reinsurance_broker,Turtle Reinsurance Brokers Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,reinsurer,Emeritus Reinsurance Zambia Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,reinsurer,Kenya Reinsurance Corporation Zambia Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,reinsurer,Klapton Reinsurance Limited,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2021,2021-12-31,reinsurer,Zambia Reinsurance Plc,register,"PIA, annual report 2021, list of licensed entities",https://www.pia.org.zm/annual-reports/
+ZMB,2024,2024-01-31,broker,Abecca Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Africa Risk Transfer Zambia Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,African Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Almond Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Altitude Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Altus Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Arco Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Axa Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Ayo Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Benchmark Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Bequote Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Blackgold Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Blue Ribbon Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Blue Sky Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Bristol Risk Solutions Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Buttress Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Clarkson Insurance and Risk Services Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Contractsure Services Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Coverlink Risk Solutions Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Cubit Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Dexious Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Ebenezer Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Five Star Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Guardian Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Hokma Risk Management Solutions Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,I Sure Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,I-flex Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Insizwe Private Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Kafue Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Leadway Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Longhorn Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Magnet Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Major Wright Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Marsh Zambia Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Minet Zambia Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,MIRCS Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Multi Risk Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Norwich Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Octagon Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Orange Risk Solutions Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Pace Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Pazuli Private Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Performance Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Providence Risk Solutions Zambia Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Revolution Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Right Choice Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,broker,Robert & Syls Financial Services limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,claims_agent,Triple EMU Claims and Consultancy,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,general,A Plus General Insurance Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,general,Adelvis General Insurance Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,general,Advantage Insurance Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,general,Africa Pride Insurance Company,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,general,African Grey Insurance Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,general,Discover Insurance Company Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,general,General Alliance Insurance Zambia Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,general,Golden Lotus Insurance Company Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,general,Goldman Insurance Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,general,Hollard Insurance Zambia Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,general,Indigo General Insurance Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,general,Innovate General Insurance Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,general,Klapton Insurance Zambia Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,general,Madison General Insurance Company Zambia Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,general,Mayfair Insurance Company (Z) Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,general,Meanwood General Insurance Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,general,Nico Insurance Zambia Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,general,Phoenix of Zambia Assurance Company (2009) Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,general,Professional Insurance Corporation Zambia PLC,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,general,Savenda General Insurance Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,general,Swan General Insurance Company Zambia Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,general,Veritas General Insurance PLC,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,general,ZSIC General Insurance Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,life,ABSA Life Zambia Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,life,Best Life Insurance Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,life,Hollard Life Assurance Zambia Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,life,Liberty Life Zambia Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,life,Madison Life Insurance Company Zambia Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,life,One Life Assurance Zambia Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,life,Prudential Life Assurance Zambia Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,life,Sanlam Life Insurance Zambia Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,life,Specialty Emergency Services Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,life,ZSIC Life Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,loss_adjuster,CMM Loss Adjusters,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,loss_adjuster,Garsides International Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,loss_adjuster,Independent Adjusters Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,loss_adjuster,Malong Motor Assessors and Consultants,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,loss_adjuster,Maron Automobile Engineering Assessors,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,reinsurance_broker,Afro Asian Reinsurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,reinsurance_broker,AIB Reinsurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,reinsurance_broker,Greenfield Reinsurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,reinsurance_broker,Guardian Reinsurance Brokers Zambia Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,reinsurance_broker,Kingsbridge Reinsurance Solutions Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,reinsurance_broker,Maiden Reinsurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,reinsurance_broker,Origo Reinsurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,reinsurance_broker,RS Reinsurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,reinsurance_broker,Sky Reinsurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,reinsurance_broker,Solid Risk Advisors Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,reinsurance_broker,Sovereign Insurance Brokers Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,reinsurer,Emeritus Reinsurance Zambia Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,reinsurer,Kenya Reinsurance Corporation Zambia Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,reinsurer,Klapton Reinsurance Limited,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2024,2024-01-31,reinsurer,Zambia Reinsurance Plc,register,"PIA, licensed insurance entities, January 2024",https://www.pia.org.zm/wp-content/uploads/2024/02/Licensed-Insurance-Entities-January-2024.pdf
+ZMB,2025,,broker,Abecca Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Aerosky Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Africa Risk Transfer Zambia Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,African Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Almond Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Altitude Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Altus Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Arco Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Axa Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Ayo Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Benchmark Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Bequote Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Blackgold Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Blue Ribbon Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Blue Sky Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Bristol Risk Solutions Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Buttress Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Clarkson Insurance and Risk Services Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Clover Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Contractsure Services Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Coverlink Risk Solutions Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Cubit Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Delish Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Dexious Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Dynamic Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Ebenezer Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,ETG Insurance and Risk Solutions Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Five Star Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Flexisure Risk Advisory Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Forbes Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Guardian Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Hokma Risk Management Solutions Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,I Sure Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,I-flex Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Insizwe Private Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Kafue Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Leadway Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Longhorn Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Magnet Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Major Wright Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Marsh Zambia Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Master Business Associates Risk Advisory,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Minet Zambia Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,MIRCS Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Multi Risk Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Mundawanga Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Norwich Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Octagon Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Orange Risk Solutions Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Pace Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Pazuli Private Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Performance Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Providence Risk Solutions Zambia Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Revolution Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Right Choice Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Robert & Syls Financial Services limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Rock Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Safesure Insurance Services Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Savanna Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Slate Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Smart Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Spot On Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Stanbic Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Stepps Insurance Brokers,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Sterlings Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Strathmore Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Summit Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Symmetric Insurance Solutions Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Tana Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Threemen Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Times of Fortune Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Triumph Insurance Services Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Trust Cover Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Turtle Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,broker,Valtex Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,general,A Plus General Insurance Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,general,Adelvis General Insurance Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,general,Advantage Insurance Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,general,Africa Pride Insurance Company,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,general,African Grey Insurance Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,general,Discover Insurance Company Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,general,General Alliance Insurance Zambia Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,general,Golden Lotus Insurance Company Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,general,Goldman Insurance Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,general,Hollard Insurance Zambia Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,general,Indigo General Insurance Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,general,Innovate General Insurance Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,general,Klapton Insurance Zambia Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,general,Lion General Insurance Zambia Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,general,Madison General Insurance Company Zambia Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,general,Mayfair Insurance Company (Z) Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,general,Meanwood General Insurance Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,general,Nico Insurance Zambia Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,general,Phoenix of Zambia Assurance Company (2009) Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,general,Professional Insurance Corporation Zambia PLC,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,general,Savenda General Insurance Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,general,Swan General Insurance Company Zambia Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,general,Veritas General Insurance PLC,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,general,ZSIC General Insurance Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,life,Best Life Insurance Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,life,Hollard Life Assurance Zambia Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,life,Liberty Life Zambia Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,life,Madison Life Insurance Company Zambia Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,life,One Life Assurance Zambia Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,life,Prudential Life Assurance Zambia Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,life,Sanlam Life Insurance Zambia Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,life,Specialty Emergency Services Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,life,ZSIC Life Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,reinsurance_broker,Afro Asian Reinsurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,reinsurance_broker,AIB Reinsurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,reinsurance_broker,Ebony Reinsurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,reinsurance_broker,Flagstone Reinsurance Brokers International Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,reinsurance_broker,Greenfield Reinsurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,reinsurance_broker,Guardian Reinsurance Brokers Zambia Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,reinsurance_broker,JB Boda Insurance and Reinsurance Brokers Pvt Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,reinsurance_broker,Kingsbridge Reinsurance Solutions Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,reinsurance_broker,Maiden Reinsurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,reinsurance_broker,Mukfin Reinsurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,reinsurance_broker,Origo Reinsurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,reinsurance_broker,Pinc Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,reinsurance_broker,RS Reinsurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,reinsurance_broker,Sky Reinsurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,reinsurance_broker,Solid Risk Advisors Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,reinsurance_broker,Sovereign Insurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,reinsurance_broker,Specialty Reinsurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,reinsurance_broker,World Class Reinsurance Brokers Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,reinsurer,Emeritus Reinsurance Zambia Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,reinsurer,Finsbury Reinsurance Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,reinsurer,Kenya Reinsurance Corporation Zambia Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,reinsurer,Klapton Reinsurance Limited,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2025,,reinsurer,Zambia Reinsurance Plc,register,"PIA, annual report 2025, appendix V",https://www.pia.org.zm/annual-reports/
+ZMB,2026,,broker,Abecca Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Aerosky Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Africa Risk Transfer Zambia Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,African Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Almond Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Altitude Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Altus Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Arco Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Axa Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Ayo Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Benchmark Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Bequote Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Blackgold Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Blue Ribbon Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Blue Sky Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Bristol Risk Solutions Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Buttress Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Butu Insurance Brokers Zambia Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Clarkson Insurance and Risk Services Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Clover Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Contractsure Services Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Coverlink Risk Solutions Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Cubit Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Delish Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Delta Blu Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Dexious Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Dynamic Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Ebenezer Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,ETG Insurance and Risk Solutions Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Five Star Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Flexisure Risk Advisory Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Forbes Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Guardian Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Hokma Risk Management Solutions Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,I Sure Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,I-flex Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Insight Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Insizwe Private Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Kafue Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Leadway Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Letta Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Longhorn Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Lutha Trade and Services Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Magnet Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Major Wright Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Marsh Zambia Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Master Business Associates Risk Advisory,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Minet Zambia Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,MIRCS Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Multi Risk Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Mundawanga Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Norwich Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Octagon Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Orange Risk Solutions Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Pace Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Pazuli Private Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Performance Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Pricollides Finance And Risk Solutions Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Primestone Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Providence Risk Solutions Zambia Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Proxima Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Revolution Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Richmond Capital Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Right Choice Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Robert & Syls Financial Services limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Rock Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Safesure Insurance Services Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Savanna Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Serene Insurance And Risk Services Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Siza Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Skylight Consultancy Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Slate Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Smart Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Spot On Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Stanbic Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Stepps Insurance Brokers,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Sterlings Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Strathmore Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Strides Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Summit Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Symmetric Insurance Solutions Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Tana Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Threemen Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Times of Fortune Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Triumph Insurance Services Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Trust Cover Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Turtle Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Valtex Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Venture Holding Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Vuuka Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Westfield Risk Services Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Wila Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,World Class Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Zamchi Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,broker,Zebi Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,claims_agent,Chipon Insurance Claims Agency,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,claims_agent,Claims Sofa Enterprises Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,claims_agent,Emperor Road Accident Claims Agency,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,claims_agent,Lumons Consultancy Services Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,claims_agent,Triple EMU Claims and Consultancy,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,general,A Plus General Insurance Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,general,Adelvis General Insurance Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,general,Advantage Insurance Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,general,Africa Pride Insurance Company,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,general,African Grey Insurance Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,general,Discover Insurance Company Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,general,General Alliance Insurance Zambia Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,general,Golden Lotus Insurance Company Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,general,Goldman Insurance Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,general,Hollard Insurance Zambia Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,general,Indigo General Insurance Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,general,Innovate General Insurance Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,general,Klapton Insurance Zambia Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,general,Lion General Insurance Zambia Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,general,Madison General Insurance Company Zambia Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,general,Mayfair Insurance Company (Z) Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,general,Meanwood General Insurance Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,general,Nico Insurance Zambia Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,general,Phoenix of Zambia Assurance Company (2009) Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,general,Professional Insurance Corporation Zambia PLC,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,general,Savenda General Insurance Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,general,Swan General Insurance Company Zambia Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,general,Veritas General Insurance PLC,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,general,ZSIC General Insurance Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,life,Best Life Insurance Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,life,Hollard Life Assurance Zambia Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,life,Liberty Life Zambia Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,life,Madison Life Insurance Company Zambia Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,life,One Life Assurance Zambia Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,life,Prudential Life Assurance Zambia Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,life,Sanlam Life Insurance Zambia Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,life,Specialty Emergency Services Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,life,ZSIC Life Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,loss_adjuster,Auto Engineering Consultants,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,loss_adjuster,Blue Light Risk Services Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,loss_adjuster,CMM Loss Adjusters,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,loss_adjuster,Complex Risk Solutions Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,loss_adjuster,Garsides International Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,loss_adjuster,George Mwanza Auto Assessors,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,loss_adjuster,Independent Adjusters Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,loss_adjuster,Jano Enterprise,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,loss_adjuster,Konfluence Risk Advisory Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,loss_adjuster,Loss Management Consultancy International (Z) Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,loss_adjuster,Malong Motor Assessors and Consultants,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,loss_adjuster,Maron Automobile Engineering Assessors,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,loss_adjuster,Moses Milambo Associates,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,loss_adjuster,Prime Adjusters Services Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,loss_adjuster,Taurus Adjusters Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,loss_adjuster,Wanangwa Assessors,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,reinsurance_broker,Afro Asian Reinsurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,reinsurance_broker,AIB Reinsurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,reinsurance_broker,Ebony Reinsurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,reinsurance_broker,Flagstone Reinsurance Brokers International Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,reinsurance_broker,Greenfield Reinsurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,reinsurance_broker,Guardian Reinsurance Brokers Zambia Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,reinsurance_broker,JB Boda Insurance and Reinsurance Brokers Pvt Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,reinsurance_broker,Kingsbridge Reinsurance Solutions Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,reinsurance_broker,Maiden Reinsurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,reinsurance_broker,Minet Zambia Reinsurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,reinsurance_broker,Mukfin Reinsurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,reinsurance_broker,Origo Reinsurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,reinsurance_broker,Pinc Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,reinsurance_broker,RS Reinsurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,reinsurance_broker,Sapphire Reinsurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,reinsurance_broker,Sky Reinsurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,reinsurance_broker,Solid Risk Advisors Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,reinsurance_broker,Sovereign Insurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,reinsurance_broker,Specialty Reinsurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,reinsurance_broker,World Class Reinsurance Brokers Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,reinsurer,Emeritus Reinsurance Zambia Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,reinsurer,Finsbury Reinsurance Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,reinsurer,Kenya Reinsurance Corporation Zambia Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,reinsurer,Klapton Reinsurance Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,reinsurer,Zambia Reinsurance Plc,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,risk_surveyor,Global Risk and Insurance Surveys Zambia Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869
+ZMB,2026,,risk_surveyor,Noohra Engineering Investments Limited,register,"PIA, licensed insurance entities 2026",https://www.scribd.com/document/1093704869

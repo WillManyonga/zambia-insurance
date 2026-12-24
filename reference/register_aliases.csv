@@ -1,0 +1,12 @@
+iso3,segment,pattern,entity
+ZMB,life,^(african life|sanlam),Sanlam Life (formerly African Life)
+ZMB,life,^(barc+la+ys|absa),Absa Life (formerly Barclays Life; to 2023)
+ZMB,life,^(metropolitan|one ?life),One Life (Metropolitan Life to 2020)
+ZMB,life,^(professional|prudential) life,"Prudential Life (formerly Professional Life, PLAL)"
+ZMB,,^blue assurance,Blue Insurance (to 2013)
+ZMB,life,^specialty,SES (Specialty Emergency Services)
+ZMB,,^africa pride,African Pride
+ZMB,,^professional insurance,Professional Insurance (PICZ)
+ZMB,reinsurers,^zambian? re,Zambia Reinsurance (formerly Zambian Re)
+ZMB,brokers,^i-?flex,I-Flexi
+ZMB,brokers,safe-?sure,Safesure
