@@ -1,0 +1,417 @@
+country,year,segment,row_type,name,basis,currency,local_m,usd_m,lcu_per_usd,market_share
+Zambia,2013,Non-life,class,Motor,gross_premium,ZMW,430.8957,79.8475,5.396483,
+Zambia,2013,Non-life,class,Fire and property,gross_premium,ZMW,290.8546,53.8971,5.396483,
+Zambia,2013,Non-life,class,Personal accident,gross_premium,ZMW,161.5859,29.9428,5.396483,
+Zambia,2013,Non-life,class,Engineering,gross_premium,ZMW,75.4067,13.9733,5.396483,
+Zambia,2013,Non-life,class,"Marine, transport and aviation",gross_premium,ZMW,43.0896,7.9848,5.396483,
+Zambia,2013,Non-life,class,Not split by class,gross_premium,ZMW,75.4067,13.9733,5.396483,
+Zambia,2013,Non-life,total,Total,gross_premium,ZMW,1077.2392,199.6188,5.396483,
+Zambia,2013,Non-life,insurer,Professional Insurance (PICZ),gross_premium,ZMW,266.0781,49.3058,5.396483,0.247
+Zambia,2013,Non-life,insurer,Madison General,gross_premium,ZMW,234.8381,43.5169,5.396483,0.218
+Zambia,2013,Non-life,insurer,ZSIC General,gross_premium,ZMW,177.7445,32.9371,5.396483,0.165
+Zambia,2013,Non-life,insurer,NICO,gross_premium,ZMW,109.8784,20.3611,5.396483,0.102
+Zambia,2013,Non-life,insurer,Goldman,gross_premium,ZMW,72.175,13.3745,5.396483,0.067
+Zambia,2013,Non-life,insurer,Hollard,gross_premium,ZMW,56.0164,10.3802,5.396483,0.052
+Zambia,2013,Non-life,insurer,Diamond (to 2017),gross_premium,ZMW,54.9392,10.1806,5.396483,0.051
+Zambia,2013,Non-life,insurer,Phoenix,gross_premium,ZMW,26.931,4.9905,5.396483,0.025
+Zambia,2013,Non-life,insurer,Mayfair,gross_premium,ZMW,23.6993,4.3916,5.396483,0.022
+Zambia,2013,Non-life,insurer,Meanwood (to 2017),gross_premium,ZMW,15.0813,2.7947,5.396483,0.014
+Zambia,2013,Non-life,insurer,African Grey,gross_premium,ZMW,14.0041,2.595,5.396483,0.013
+Zambia,2013,Non-life,insurer,Advantage,gross_premium,ZMW,12.9269,2.3954,5.396483,0.012
+Zambia,2013,Non-life,insurer,A-Plus,gross_premium,ZMW,4.309,0.7985,5.396483,0.004
+Zambia,2013,Non-life,insurer,Focus General (to 2017),gross_premium,ZMW,4.309,0.7985,5.396483,0.004
+Zambia,2013,Non-life,insurer,General Alliance,gross_premium,ZMW,3.2317,0.5989,5.396483,0.003
+Zambia,2013,Life,class,"Life, individual and group together",gross_premium,ZMW,332.185,61.5558,5.396483,
+Zambia,2013,Life,class,"Funds, disability, microinsurance and other",gross_premium,ZMW,104.1177,19.2936,5.396483,
+Zambia,2013,Life,class,Health (written by life insurers),gross_premium,ZMW,59.4958,11.0249,5.396483,
+Zambia,2013,Life,total,Total,gross_premium,ZMW,495.7986,91.8744,5.396483,
+Zambia,2013,Life,insurer,Sanlam Life (formerly African Life),gross_premium,ZMW,165.0513,30.585,5.396483,0.3329
+Zambia,2013,Life,insurer,Madison Life,gross_premium,ZMW,125.9824,23.3453,5.396483,0.2541
+Zambia,2013,Life,insurer,ZSIC Life,gross_premium,ZMW,102.7295,19.0364,5.396483,0.2072
+Zambia,2013,Life,insurer,"Prudential Life (formerly Professional Life, PLAL)",gross_premium,ZMW,56.6202,10.4921,5.396483,0.1142
+Zambia,2013,Life,insurer,Absa Life (formerly Barclays Life; to 2023),gross_premium,ZMW,33.6151,6.2291,5.396483,0.0678
+Zambia,2013,Life,insurer,Hollard Life,gross_premium,ZMW,5.1563,0.9555,5.396483,0.0104
+Zambia,2013,Life,insurer,Blue Insurance (to 2013),gross_premium,ZMW,4.958,0.9187,5.396483,0.01
+Zambia,2013,Life,insurer,One Life (Metropolitan Life to 2020),gross_premium,ZMW,1.6857,0.3124,5.396483,0.0034
+Zambia,2014,Non-life,class,Motor,gross_premium,ZMW,522.8004,84.9506,6.154167,
+Zambia,2014,Non-life,class,Fire and property,gross_premium,ZMW,316.1119,51.3655,6.154167,
+Zambia,2014,Non-life,class,Engineering,gross_premium,ZMW,121.5815,19.756,6.154167,
+Zambia,2014,Non-life,class,Personal accident,gross_premium,ZMW,109.4233,17.7804,6.154167,
+Zambia,2014,Non-life,class,"Marine, transport and aviation",gross_premium,ZMW,48.6326,7.9024,6.154167,
+Zambia,2014,Non-life,class,Other non-life,gross_premium,ZMW,48.6326,7.9024,6.154167,
+Zambia,2014,Non-life,class,Bonds and guarantees,gross_premium,ZMW,24.3163,3.9512,6.154167,
+Zambia,2014,Non-life,class,Liability,gross_premium,ZMW,24.3163,3.9512,6.154167,
+Zambia,2014,Non-life,total,Total,gross_premium,ZMW,1215.8149,197.5596,6.154167,
+Zambia,2014,Non-life,insurer,Professional Insurance (PICZ),gross_premium,ZMW,279.6374,45.4387,6.154167,0.23
+Zambia,2014,Non-life,insurer,ZSIC General,gross_premium,ZMW,206.6885,33.5851,6.154167,0.17
+Zambia,2014,Non-life,insurer,Madison General,gross_premium,ZMW,194.5304,31.6095,6.154167,0.16
+Zambia,2014,Non-life,insurer,NICO,gross_premium,ZMW,170.2141,27.6583,6.154167,0.14
+Zambia,2014,Non-life,insurer,Hollard,gross_premium,ZMW,85.107,13.8292,6.154167,0.07
+Zambia,2014,Non-life,insurer,Goldman,gross_premium,ZMW,72.9489,11.8536,6.154167,0.06
+Zambia,2014,Non-life,insurer,Diamond (to 2017),gross_premium,ZMW,48.6326,7.9024,6.154167,0.04
+Zambia,2014,Non-life,insurer,Mayfair,gross_premium,ZMW,36.4744,5.9268,6.154167,0.03
+Zambia,2014,Non-life,insurer,Phoenix,gross_premium,ZMW,24.3163,3.9512,6.154167,0.02
+Zambia,2014,Non-life,insurer,Meanwood (to 2017),gross_premium,ZMW,24.3163,3.9512,6.154167,0.02
+Zambia,2014,Non-life,insurer,African Grey,gross_premium,ZMW,24.3163,3.9512,6.154167,0.02
+Zambia,2014,Non-life,insurer,Advantage,gross_premium,ZMW,12.1581,1.9756,6.154167,0.01
+Zambia,2014,Non-life,insurer,A-Plus,gross_premium,ZMW,12.1581,1.9756,6.154167,0.01
+Zambia,2014,Non-life,insurer,Focus General (to 2017),gross_premium,ZMW,12.1581,1.9756,6.154167,0.01
+Zambia,2014,Non-life,insurer,General Alliance,gross_premium,ZMW,12.1581,1.9756,6.154167,0.01
+Zambia,2014,Life,class,"Life, individual and group together",gross_premium,ZMW,433.8765,70.5013,6.154167,
+Zambia,2014,Life,class,"Funds, disability, microinsurance and other",gross_premium,ZMW,99.1718,16.1146,6.154167,
+Zambia,2014,Life,class,Health (written by life insurers),gross_premium,ZMW,86.7753,14.1003,6.154167,
+Zambia,2014,Life,total,Total,gross_premium,ZMW,619.8236,100.7161,6.154167,
+Zambia,2014,Life,insurer,Sanlam Life (formerly African Life),gross_premium,ZMW,223.1365,36.2578,6.154167,0.36
+Zambia,2014,Life,insurer,Madison Life,gross_premium,ZMW,130.163,21.1504,6.154167,0.21
+Zambia,2014,Life,insurer,ZSIC Life,gross_premium,ZMW,130.163,21.1504,6.154167,0.21
+Zambia,2014,Life,insurer,"Prudential Life (formerly Professional Life, PLAL)",gross_premium,ZMW,92.9735,15.1074,6.154167,0.15
+Zambia,2014,Life,insurer,Absa Life (formerly Barclays Life; to 2023),gross_premium,ZMW,37.1894,6.043,6.154167,0.06
+Zambia,2014,Life,insurer,Hollard Life,gross_premium,ZMW,6.1982,1.0072,6.154167,0.01
+Zambia,2015,Non-life,total,Total,gross_premium,ZMW,1388.8847,160.9057,8.631667,
+Zambia,2015,Non-life,insurer,Professional Insurance (PICZ),gross_premium,ZMW,319.4435,37.0083,8.631667,0.23
+Zambia,2015,Non-life,insurer,NICO,gross_premium,ZMW,209.7216,24.2968,8.631667,0.151
+Zambia,2015,Non-life,insurer,Madison General,gross_premium,ZMW,208.3327,24.1359,8.631667,0.15
+Zambia,2015,Non-life,insurer,ZSIC General,gross_premium,ZMW,180.555,20.9177,8.631667,0.13
+Zambia,2015,Non-life,insurer,Hollard,gross_premium,ZMW,101.3886,11.7461,8.631667,0.073
+Zambia,2015,Non-life,insurer,Goldman,gross_premium,ZMW,81.9442,9.4934,8.631667,0.059
+Zambia,2015,Non-life,insurer,Diamond (to 2017),gross_premium,ZMW,56.9443,6.5971,8.631667,0.041
+Zambia,2015,Non-life,insurer,Phoenix,gross_premium,ZMW,44.4443,5.149,8.631667,0.032
+Zambia,2015,Non-life,insurer,Mayfair,gross_premium,ZMW,43.0554,4.9881,8.631667,0.031
+Zambia,2015,Non-life,insurer,Meanwood (to 2017),gross_premium,ZMW,41.6665,4.8272,8.631667,0.03
+Zambia,2015,Non-life,insurer,African Grey,gross_premium,ZMW,31.9443,3.7008,8.631667,0.023
+Zambia,2015,Non-life,insurer,Focus General (to 2017),gross_premium,ZMW,30.5555,3.5399,8.631667,0.022
+Zambia,2015,Non-life,insurer,A-Plus,gross_premium,ZMW,13.8888,1.6091,8.631667,0.01
+Zambia,2015,Non-life,insurer,Advantage,gross_premium,ZMW,13.8888,1.6091,8.631667,0.01
+Zambia,2015,Non-life,insurer,African Pride,gross_premium,ZMW,6.9444,0.8045,8.631667,0.005
+Zambia,2015,Non-life,insurer,General Alliance,gross_premium,ZMW,5.5555,0.6436,8.631667,0.004
+Zambia,2015,Life,class,"Life, individual and group together",gross_premium,ZMW,444.9635,51.5501,8.631667,
+Zambia,2015,Life,class,"Funds, disability, microinsurance and other",gross_premium,ZMW,143.5366,16.6291,8.631667,
+Zambia,2015,Life,class,Health (written by life insurers),gross_premium,ZMW,129.1829,14.9662,8.631667,
+Zambia,2015,Life,total,Total,gross_premium,ZMW,717.683,83.1454,8.631667,
+Zambia,2015,Life,insurer,Sanlam Life (formerly African Life),gross_premium,ZMW,236.8354,27.438,8.631667,0.33
+Zambia,2015,Life,insurer,ZSIC Life,gross_premium,ZMW,150.7134,17.4605,8.631667,0.21
+Zambia,2015,Life,insurer,Madison Life,gross_premium,ZMW,136.3598,15.7976,8.631667,0.19
+Zambia,2015,Life,insurer,"Prudential Life (formerly Professional Life, PLAL)",gross_premium,ZMW,86.122,9.9774,8.631667,0.12
+Zambia,2015,Life,insurer,Absa Life (formerly Barclays Life; to 2023),gross_premium,ZMW,43.061,4.9887,8.631667,0.06
+Zambia,2015,Life,insurer,One Life (Metropolitan Life to 2020),gross_premium,ZMW,28.7073,3.3258,8.631667,0.04
+Zambia,2015,Life,insurer,Liberty Life,gross_premium,ZMW,21.5305,2.4944,8.631667,0.03
+Zambia,2015,Life,insurer,Hollard Life,gross_premium,ZMW,7.1768,0.8315,8.631667,0.01
+Zambia,2015,Life,insurer,Focus Life (to 2017),gross_premium,ZMW,7.1768,0.8315,8.631667,0.01
+Zambia,2016,Non-life,class,Motor,gross_premium,ZMW,716.8252,69.544,10.3075,
+Zambia,2016,Non-life,class,Fire and property,gross_premium,ZMW,449.1277,43.5729,10.3075,
+Zambia,2016,Non-life,class,Personal accident,gross_premium,ZMW,172.9295,16.7771,10.3075,
+Zambia,2016,Non-life,class,Engineering,gross_premium,ZMW,143.8807,13.9588,10.3075,
+Zambia,2016,Non-life,class,Agriculture,gross_premium,ZMW,50.608,4.9098,10.3075,
+Zambia,2016,Non-life,class,Bonds and guarantees,gross_premium,ZMW,42.0849,4.0829,10.3075,
+Zambia,2016,Non-life,class,Other non-life,gross_premium,ZMW,34.1126,3.3095,10.3075,
+Zambia,2016,Non-life,class,"Marine, transport and aviation",gross_premium,ZMW,30.1424,2.9243,10.3075,
+Zambia,2016,Non-life,total,Total,gross_premium,ZMW,1639.7112,159.0794,10.3075,
+Zambia,2016,Non-life,insurer,Professional Insurance (PICZ),gross_premium,ZMW,349.2585,33.8839,10.3075,0.213
+Zambia,2016,Non-life,insurer,ZSIC General,gross_premium,ZMW,250.8758,24.3392,10.3075,0.153
+Zambia,2016,Non-life,insurer,NICO,gross_premium,ZMW,234.4787,22.7484,10.3075,0.143
+Zambia,2016,Non-life,insurer,Madison General,gross_premium,ZMW,213.1625,20.6803,10.3075,0.13
+Zambia,2016,Non-life,insurer,Hollard,gross_premium,ZMW,127.8975,12.4082,10.3075,0.078
+Zambia,2016,Non-life,insurer,Goldman,gross_premium,ZMW,98.3827,9.5448,10.3075,0.06
+Zambia,2016,Non-life,insurer,Diamond (to 2017),gross_premium,ZMW,57.3899,5.5678,10.3075,0.035
+Zambia,2016,Non-life,insurer,Mayfair,gross_premium,ZMW,52.4708,5.0905,10.3075,0.032
+Zambia,2016,Non-life,insurer,Phoenix,gross_premium,ZMW,49.1913,4.7724,10.3075,0.03
+Zambia,2016,Non-life,insurer,Meanwood (to 2017),gross_premium,ZMW,37.7134,3.6588,10.3075,0.023
+Zambia,2016,Non-life,insurer,African Grey,gross_premium,ZMW,34.4339,3.3407,10.3075,0.021
+Zambia,2016,Non-life,insurer,Focus General (to 2017),gross_premium,ZMW,24.5957,2.3862,10.3075,0.015
+Zambia,2016,Non-life,insurer,African Pride,gross_premium,ZMW,22.956,2.2271,10.3075,0.014
+Zambia,2016,Non-life,insurer,Advantage,gross_premium,ZMW,18.0368,1.7499,10.3075,0.011
+Zambia,2016,Non-life,insurer,A-Plus,gross_premium,ZMW,14.7574,1.4317,10.3075,0.009
+Zambia,2016,Non-life,insurer,General Alliance,gross_premium,ZMW,14.7574,1.4317,10.3075,0.009
+Zambia,2016,Non-life,insurer,Golden Lotus,gross_premium,ZMW,14.7574,1.4317,10.3075,0.009
+Zambia,2016,Non-life,insurer,Innovate,gross_premium,ZMW,8.1986,0.7954,10.3075,0.005
+Zambia,2016,Non-life,insurer,Acacia (to 2017),gross_premium,ZMW,4.9191,0.4772,10.3075,0.003
+Zambia,2016,Non-life,insurer,Savenda,gross_premium,ZMW,4.9191,0.4772,10.3075,0.003
+Zambia,2016,Non-life,insurer,Ultimate (to 2019),gross_premium,ZMW,3.2794,0.3182,10.3075,0.002
+Zambia,2016,Non-life,insurer,Veritas,gross_premium,ZMW,3.2794,0.3182,10.3075,0.002
+Zambia,2016,Life,class,"Life, individual and group together",gross_premium,ZMW,595.4187,57.7656,10.3075,
+Zambia,2016,Life,class,Health (written by life insurers),gross_premium,ZMW,211.9206,20.5598,10.3075,
+Zambia,2016,Life,class,"Funds, disability, microinsurance and other",gross_premium,ZMW,7.8286,0.7595,10.3075,
+Zambia,2016,Life,total,Total,gross_premium,ZMW,815.1679,79.0849,10.3075,
+Zambia,2016,Life,insurer,Sanlam Life (formerly African Life),gross_premium,ZMW,236.3987,22.9346,10.3075,0.29
+Zambia,2016,Life,insurer,Madison Life,gross_premium,ZMW,171.1853,16.6078,10.3075,0.21
+Zambia,2016,Life,insurer,ZSIC Life,gross_premium,ZMW,122.2752,11.8627,10.3075,0.15
+Zambia,2016,Life,insurer,"Prudential Life (formerly Professional Life, PLAL)",gross_premium,ZMW,105.9718,10.281,10.3075,0.13
+Zambia,2016,Life,insurer,One Life (Metropolitan Life to 2020),gross_premium,ZMW,65.2134,6.3268,10.3075,0.08
+Zambia,2016,Life,insurer,Absa Life (formerly Barclays Life; to 2023),gross_premium,ZMW,40.7584,3.9542,10.3075,0.05
+Zambia,2016,Life,insurer,Liberty Life,gross_premium,ZMW,40.7584,3.9542,10.3075,0.05
+Zambia,2016,Life,insurer,Focus Life (to 2017),gross_premium,ZMW,16.3034,1.5817,10.3075,0.02
+Zambia,2016,Life,insurer,Hollard Life,gross_premium,ZMW,16.3034,1.5817,10.3075,0.02
+Zambia,2017,Non-life,total,Total,gross_premium,ZMW,1797.3176,188.8435,9.5175,
+Zambia,2017,Non-life,insurer,Professional Insurance (PICZ),gross_premium,ZMW,418.775,44.0005,9.5175,0.233
+Zambia,2017,Non-life,insurer,Madison General,gross_premium,ZMW,255.2191,26.8158,9.5175,0.142
+Zambia,2017,Non-life,insurer,ZSIC General,gross_premium,ZMW,249.8271,26.2492,9.5175,0.139
+Zambia,2017,Non-life,insurer,NICO,gross_premium,ZMW,235.4486,24.7385,9.5175,0.131
+Zambia,2017,Non-life,insurer,Hollard,gross_premium,ZMW,133.0015,13.9744,9.5175,0.074
+Zambia,2017,Non-life,insurer,Mayfair,gross_premium,ZMW,100.6498,10.5752,9.5175,0.056
+Zambia,2017,Non-life,insurer,Goldman,gross_premium,ZMW,80.8793,8.498,9.5175,0.045
+Zambia,2017,Non-life,insurer,Phoenix,gross_premium,ZMW,48.5276,5.0988,9.5175,0.027
+Zambia,2017,Non-life,insurer,Diamond (to 2017),gross_premium,ZMW,44.9329,4.7211,9.5175,0.025
+Zambia,2017,Non-life,insurer,Meanwood (to 2017),gross_premium,ZMW,43.1356,4.5322,9.5175,0.024
+Zambia,2017,Non-life,insurer,African Grey,gross_premium,ZMW,34.149,3.588,9.5175,0.019
+Zambia,2017,Non-life,insurer,African Pride,gross_premium,ZMW,30.5544,3.2103,9.5175,0.017
+Zambia,2017,Non-life,insurer,Focus General (to 2017),gross_premium,ZMW,21.5678,2.2661,9.5175,0.012
+Zambia,2017,Non-life,insurer,Advantage,gross_premium,ZMW,21.5678,2.2661,9.5175,0.012
+Zambia,2017,Non-life,insurer,A-Plus,gross_premium,ZMW,16.1759,1.6996,9.5175,0.009
+Zambia,2017,Non-life,insurer,General Alliance,gross_premium,ZMW,16.1759,1.6996,9.5175,0.009
+Zambia,2017,Non-life,insurer,Innovate,gross_premium,ZMW,14.3785,1.5107,9.5175,0.008
+Zambia,2017,Non-life,insurer,Golden Lotus,gross_premium,ZMW,12.5812,1.3219,9.5175,0.007
+Zambia,2017,Non-life,insurer,Savenda,gross_premium,ZMW,10.7839,1.1331,9.5175,0.006
+Zambia,2017,Non-life,insurer,Acacia (to 2017),gross_premium,ZMW,5.392,0.5665,9.5175,0.003
+Zambia,2017,Non-life,insurer,Ultimate (to 2019),gross_premium,ZMW,3.5946,0.3777,9.5175,0.002
+Zambia,2017,Non-life,insurer,Veritas,gross_premium,ZMW,3.5946,0.3777,9.5175,0.002
+Zambia,2017,Life,total,Total,gross_premium,ZMW,941.59,98.9325,9.5175,
+Zambia,2017,Life,insurer,Sanlam Life (formerly African Life),gross_premium,ZMW,320.1406,33.637,9.5175,0.34
+Zambia,2017,Life,insurer,Madison Life,gross_premium,ZMW,150.6544,15.8292,9.5175,0.16
+Zambia,2017,Life,insurer,"Prudential Life (formerly Professional Life, PLAL)",gross_premium,ZMW,141.2385,14.8399,9.5175,0.15
+Zambia,2017,Life,insurer,ZSIC Life,gross_premium,ZMW,122.4067,12.8612,9.5175,0.13
+Zambia,2017,Life,insurer,One Life (Metropolitan Life to 2020),gross_premium,ZMW,65.9113,6.9253,9.5175,0.07
+Zambia,2017,Life,insurer,Absa Life (formerly Barclays Life; to 2023),gross_premium,ZMW,56.4954,5.9359,9.5175,0.06
+Zambia,2017,Life,insurer,Liberty Life,gross_premium,ZMW,56.4954,5.9359,9.5175,0.06
+Zambia,2017,Life,insurer,Hollard Life,gross_premium,ZMW,18.8318,1.9786,9.5175,0.02
+Zambia,2017,Life,insurer,Focus Life (to 2017),gross_premium,ZMW,9.4159,0.9893,9.5175,0.01
+Zambia,2018,Non-life,total,Total,gross_premium,ZMW,1907.6262,182.4025,10.458333,
+Zambia,2018,Life,total,Total,gross_premium,ZMW,1275.2289,121.9342,10.458333,
+Zambia,2019,Non-life,total,Total,gross_premium,ZMW,2292.0728,177.8179,12.89,
+Zambia,2019,Non-life,insurer,Professional Insurance (PICZ),gross_premium,ZMW,573.0182,44.4545,12.89,0.25
+Zambia,2019,Non-life,insurer,Madison General,gross_premium,ZMW,343.8109,26.6727,12.89,0.15
+Zambia,2019,Non-life,insurer,Mayfair,gross_premium,ZMW,275.0487,21.3381,12.89,0.12
+Zambia,2019,Non-life,insurer,NICO,gross_premium,ZMW,252.128,19.56,12.89,0.11
+Zambia,2019,Non-life,insurer,ZSIC General,gross_premium,ZMW,252.128,19.56,12.89,0.11
+Zambia,2019,Non-life,insurer,Hollard,gross_premium,ZMW,183.3658,14.2254,12.89,0.08
+Zambia,2019,Non-life,insurer,Goldman,gross_premium,ZMW,91.6829,7.1127,12.89,0.04
+Zambia,2019,Non-life,insurer,African Pride,gross_premium,ZMW,45.8415,3.5564,12.89,0.02
+Zambia,2019,Non-life,insurer,Golden Lotus,gross_premium,ZMW,45.8415,3.5564,12.89,0.02
+Zambia,2019,Non-life,insurer,Phoenix,gross_premium,ZMW,45.8415,3.5564,12.89,0.02
+Zambia,2019,Non-life,insurer,A-Plus,gross_premium,ZMW,22.9207,1.7782,12.89,0.01
+Zambia,2019,Non-life,insurer,Advantage,gross_premium,ZMW,22.9207,1.7782,12.89,0.01
+Zambia,2019,Non-life,insurer,African Grey,gross_premium,ZMW,22.9207,1.7782,12.89,0.01
+Zambia,2019,Non-life,insurer,General Alliance,gross_premium,ZMW,22.9207,1.7782,12.89,0.01
+Zambia,2019,Non-life,insurer,Innovate,gross_premium,ZMW,22.9207,1.7782,12.89,0.01
+Zambia,2019,Non-life,insurer,Savenda,gross_premium,ZMW,22.9207,1.7782,12.89,0.01
+Zambia,2019,Non-life,insurer,Ultimate (to 2019),gross_premium,ZMW,22.9207,1.7782,12.89,0.01
+Zambia,2019,Life,total,Total,gross_premium,ZMW,1464.7235,113.6325,12.89,
+Zambia,2019,Life,insurer,Sanlam Life (formerly African Life),gross_premium,ZMW,454.0643,35.2261,12.89,0.31
+Zambia,2019,Life,insurer,"Prudential Life (formerly Professional Life, PLAL)",gross_premium,ZMW,249.003,19.3175,12.89,0.17
+Zambia,2019,Life,insurer,Madison Life,gross_premium,ZMW,190.414,14.7722,12.89,0.13
+Zambia,2019,Life,insurer,ZSIC Life,gross_premium,ZMW,161.1196,12.4996,12.89,0.11
+Zambia,2019,Life,insurer,SES (Specialty Emergency Services),gross_premium,ZMW,146.4723,11.3633,12.89,0.1
+Zambia,2019,Life,insurer,Liberty Life,gross_premium,ZMW,117.1779,9.0906,12.89,0.08
+Zambia,2019,Life,insurer,Absa Life (formerly Barclays Life; to 2023),gross_premium,ZMW,73.2362,5.6816,12.89,0.05
+Zambia,2019,Life,insurer,One Life (Metropolitan Life to 2020),gross_premium,ZMW,58.5889,4.5453,12.89,0.04
+Zambia,2019,Life,insurer,Hollard Life,gross_premium,ZMW,29.2945,2.2727,12.89,0.02
+Zambia,2020,Non-life,total,Total,gross_premium,ZMW,2973.6828,162.1057,18.344093,
+Zambia,2020,Non-life,insurer,Professional Insurance (PICZ),gross_premium,ZMW,814.7891,44.417,18.344093,0.274
+Zambia,2020,Non-life,insurer,ZSIC General,gross_premium,ZMW,372.8998,20.3281,18.344093,0.1254
+Zambia,2020,Non-life,insurer,Madison General,gross_premium,ZMW,350.8946,19.1285,18.344093,0.118
+Zambia,2020,Non-life,insurer,NICO,gross_premium,ZMW,342.2709,18.6584,18.344093,0.1151
+Zambia,2020,Non-life,insurer,Mayfair,gross_premium,ZMW,309.263,16.859,18.344093,0.104
+Zambia,2020,Non-life,insurer,Hollard,gross_premium,ZMW,216.4841,11.8013,18.344093,0.0728
+Zambia,2020,Non-life,insurer,Goldman,gross_premium,ZMW,108.5394,5.9169,18.344093,0.0365
+Zambia,2020,Non-life,insurer,African Pride,gross_premium,ZMW,70.1789,3.8257,18.344093,0.0236
+Zambia,2020,Non-life,insurer,Swan General,gross_premium,ZMW,66.6105,3.6312,18.344093,0.0224
+Zambia,2020,Non-life,insurer,Phoenix,gross_premium,ZMW,49.9579,2.7234,18.344093,0.0168
+Zambia,2020,Non-life,insurer,Advantage,gross_premium,ZMW,45.2,2.464,18.344093,0.0152
+Zambia,2020,Non-life,insurer,General Alliance,gross_premium,ZMW,42.821,2.3343,18.344093,0.0144
+Zambia,2020,Non-life,insurer,Golden Lotus,gross_premium,ZMW,41.9289,2.2857,18.344093,0.0141
+Zambia,2020,Non-life,insurer,A-Plus,gross_premium,ZMW,35.9816,1.9615,18.344093,0.0121
+Zambia,2020,Non-life,insurer,Savenda,gross_premium,ZMW,34.4947,1.8804,18.344093,0.0116
+Zambia,2020,Non-life,insurer,African Grey,gross_premium,ZMW,33.0079,1.7994,18.344093,0.0111
+Zambia,2020,Non-life,insurer,Innovate,gross_premium,ZMW,24.9789,1.3617,18.344093,0.0084
+Zambia,2020,Non-life,insurer,Adelvis,gross_premium,ZMW,7.7316,0.4215,18.344093,0.0026
+Zambia,2020,Non-life,insurer,Veritas,gross_premium,ZMW,5.3526,0.2918,18.344093,0.0018
+Zambia,2020,Life,total,Total,gross_premium,ZMW,1594.8194,86.9391,18.344093,
+Zambia,2020,Life,insurer,Sanlam Life (formerly African Life),gross_premium,ZMW,486.101,26.499,18.344093,0.3048
+Zambia,2020,Life,insurer,"Prudential Life (formerly Professional Life, PLAL)",gross_premium,ZMW,282.283,15.3882,18.344093,0.177
+Zambia,2020,Life,insurer,SES (Specialty Emergency Services),gross_premium,ZMW,198.0766,10.7978,18.344093,0.1242
+Zambia,2020,Life,insurer,Madison Life,gross_premium,ZMW,195.2059,10.6413,18.344093,0.1224
+Zambia,2020,Life,insurer,ZSIC Life,gross_premium,ZMW,131.7321,7.1812,18.344093,0.0826
+Zambia,2020,Life,insurer,Liberty Life,gross_premium,ZMW,122.3226,6.6682,18.344093,0.0767
+Zambia,2020,Life,insurer,One Life (Metropolitan Life to 2020),gross_premium,ZMW,71.7669,3.9123,18.344093,0.045
+Zambia,2020,Life,insurer,Absa Life (formerly Barclays Life; to 2023),gross_premium,ZMW,64.7497,3.5297,18.344093,0.0406
+Zambia,2020,Life,insurer,Hollard Life,gross_premium,ZMW,42.7412,2.33,18.344093,0.0268
+Zambia,2021,Non-life,class,Fire and property,gross_premium,ZMW,1377.1392,68.7934,20.018487,
+Zambia,2021,Non-life,class,Motor,gross_premium,ZMW,1233.1017,61.5981,20.018487,
+Zambia,2021,Non-life,class,Personal accident,gross_premium,ZMW,281.0488,14.0395,20.018487,
+Zambia,2021,Non-life,class,Engineering,gross_premium,ZMW,210.7866,10.5296,20.018487,
+Zambia,2021,Non-life,class,Agriculture,gross_premium,ZMW,105.3933,5.2648,20.018487,
+Zambia,2021,Non-life,class,"Marine, transport and aviation",gross_premium,ZMW,105.3933,5.2648,20.018487,
+Zambia,2021,Non-life,class,Other non-life,gross_premium,ZMW,105.3933,5.2648,20.018487,
+Zambia,2021,Non-life,class,Bonds and guarantees,gross_premium,ZMW,77.2884,3.8609,20.018487,
+Zambia,2021,Non-life,class,Liability,gross_premium,ZMW,35.1311,1.7549,20.018487,
+Zambia,2021,Non-life,total,Total,gross_premium,ZMW,3513.1102,175.4933,20.018487,
+Zambia,2021,Non-life,insurer,Professional Insurance (PICZ),gross_premium,ZMW,1053.9331,52.648,20.018487,0.3
+Zambia,2021,Non-life,insurer,NICO,gross_premium,ZMW,456.7043,22.8141,20.018487,0.13
+Zambia,2021,Non-life,insurer,ZSIC General,gross_premium,ZMW,421.5732,21.0592,20.018487,0.12
+Zambia,2021,Non-life,insurer,Madison General,gross_premium,ZMW,281.0488,14.0395,20.018487,0.08
+Zambia,2021,Non-life,insurer,Mayfair,gross_premium,ZMW,281.0488,14.0395,20.018487,0.08
+Zambia,2021,Non-life,insurer,Hollard,gross_premium,ZMW,281.0488,14.0395,20.018487,0.08
+Zambia,2021,Non-life,insurer,Goldman,gross_premium,ZMW,105.3933,5.2648,20.018487,0.03
+Zambia,2021,Non-life,insurer,African Pride,gross_premium,ZMW,105.3933,5.2648,20.018487,0.03
+Zambia,2021,Non-life,insurer,Swan General,gross_premium,ZMW,105.3933,5.2648,20.018487,0.03
+Zambia,2021,Non-life,insurer,Phoenix,gross_premium,ZMW,70.2622,3.5099,20.018487,0.02
+Zambia,2021,Non-life,insurer,Golden Lotus,gross_premium,ZMW,70.2622,3.5099,20.018487,0.02
+Zambia,2021,Non-life,insurer,Advantage,gross_premium,ZMW,35.1311,1.7549,20.018487,0.01
+Zambia,2021,Non-life,insurer,General Alliance,gross_premium,ZMW,35.1311,1.7549,20.018487,0.01
+Zambia,2021,Non-life,insurer,A-Plus,gross_premium,ZMW,35.1311,1.7549,20.018487,0.01
+Zambia,2021,Non-life,insurer,Savenda,gross_premium,ZMW,35.1311,1.7549,20.018487,0.01
+Zambia,2021,Non-life,insurer,African Grey,gross_premium,ZMW,35.1311,1.7549,20.018487,0.01
+Zambia,2021,Non-life,insurer,Innovate,gross_premium,ZMW,35.1311,1.7549,20.018487,0.01
+Zambia,2021,Life,class,"Life, individual and group together",gross_premium,ZMW,915.393,45.7274,20.018487,
+Zambia,2021,Life,class,Health (written by life insurers),gross_premium,ZMW,787.238,39.3255,20.018487,
+Zambia,2021,Life,class,Funeral assurance,gross_premium,ZMW,54.9236,2.7436,20.018487,
+Zambia,2021,Life,class,"Funds, disability, microinsurance and other",gross_premium,ZMW,54.9236,2.7436,20.018487,
+Zambia,2021,Life,class,Credit life,gross_premium,ZMW,18.3079,0.9145,20.018487,
+Zambia,2021,Life,total,Total,gross_premium,ZMW,1830.786,91.4548,20.018487,
+Zambia,2021,Life,insurer,Sanlam Life (formerly African Life),gross_premium,ZMW,457.6965,22.8637,20.018487,0.25
+Zambia,2021,Life,insurer,"Prudential Life (formerly Professional Life, PLAL)",gross_premium,ZMW,384.4651,19.2055,20.018487,0.21
+Zambia,2021,Life,insurer,Madison Life,gross_premium,ZMW,219.6943,10.9746,20.018487,0.12
+Zambia,2021,Life,insurer,SES (Specialty Emergency Services),gross_premium,ZMW,201.3865,10.06,20.018487,0.11
+Zambia,2021,Life,insurer,ZSIC Life,gross_premium,ZMW,164.7707,8.2309,20.018487,0.09
+Zambia,2021,Life,insurer,Liberty Life,gross_premium,ZMW,146.4629,7.3164,20.018487,0.08
+Zambia,2021,Life,insurer,One Life (Metropolitan Life to 2020),gross_premium,ZMW,109.8472,5.4873,20.018487,0.06
+Zambia,2021,Life,insurer,Absa Life (formerly Barclays Life; to 2023),gross_premium,ZMW,91.5393,4.5727,20.018487,0.05
+Zambia,2021,Life,insurer,Hollard Life,gross_premium,ZMW,54.9236,2.7436,20.018487,0.03
+Zambia,2022,Non-life,class,Fire and property,gross_premium,ZMW,1535.1129,90.6335,16.937594,
+Zambia,2022,Non-life,class,Motor,gross_premium,ZMW,1295.3724,76.4791,16.937594,
+Zambia,2022,Non-life,class,Personal accident,gross_premium,ZMW,261.7812,15.4556,16.937594,
+Zambia,2022,Non-life,class,Engineering,gross_premium,ZMW,236.2605,13.9489,16.937594,
+Zambia,2022,Non-life,class,Agriculture,gross_premium,ZMW,198.7527,11.7344,16.937594,
+Zambia,2022,Non-life,class,Other non-life,gross_premium,ZMW,104.4031,6.164,16.937594,
+Zambia,2022,Non-life,class,"Marine, transport and aviation",gross_premium,ZMW,100.5364,5.9357,16.937594,
+Zambia,2022,Non-life,class,Bonds and guarantees,gross_premium,ZMW,95.5095,5.6389,16.937594,
+Zambia,2022,Non-life,class,Liability,gross_premium,ZMW,36.3478,2.146,16.937594,
+Zambia,2022,Non-life,total,Total,gross_premium,ZMW,3866.7832,228.2959,16.937594,
+Zambia,2022,Non-life,insurer,Professional Insurance (PICZ),gross_premium,ZMW,1198.7028,70.7717,16.937594,0.31
+Zambia,2022,Non-life,insurer,ZSIC General,gross_premium,ZMW,580.0175,34.2444,16.937594,0.15
+Zambia,2022,Non-life,insurer,NICO,gross_premium,ZMW,502.6818,29.6785,16.937594,0.13
+Zambia,2022,Non-life,insurer,Hollard,gross_premium,ZMW,348.0105,20.5466,16.937594,0.09
+Zambia,2022,Non-life,insurer,Madison General,gross_premium,ZMW,270.6748,15.9807,16.937594,0.07
+Zambia,2022,Non-life,insurer,Mayfair,gross_premium,ZMW,154.6713,9.1318,16.937594,0.04
+Zambia,2022,Non-life,insurer,Swan General,gross_premium,ZMW,154.6713,9.1318,16.937594,0.04
+Zambia,2022,Non-life,insurer,African Pride,gross_premium,ZMW,116.0035,6.8489,16.937594,0.03
+Zambia,2022,Non-life,insurer,Goldman,gross_premium,ZMW,116.0035,6.8489,16.937594,0.03
+Zambia,2022,Non-life,insurer,Golden Lotus,gross_premium,ZMW,77.3357,4.5659,16.937594,0.02
+Zambia,2022,Non-life,insurer,Phoenix,gross_premium,ZMW,38.6678,2.283,16.937594,0.01
+Zambia,2022,Non-life,insurer,A-Plus,gross_premium,ZMW,38.6678,2.283,16.937594,0.01
+Zambia,2022,Non-life,insurer,Advantage,gross_premium,ZMW,38.6678,2.283,16.937594,0.01
+Zambia,2022,Non-life,insurer,African Grey,gross_premium,ZMW,38.6678,2.283,16.937594,0.01
+Zambia,2022,Non-life,insurer,General Alliance,gross_premium,ZMW,38.6678,2.283,16.937594,0.01
+Zambia,2022,Non-life,insurer,Innovate,gross_premium,ZMW,38.6678,2.283,16.937594,0.01
+Zambia,2022,Non-life,insurer,Savenda,gross_premium,ZMW,38.6678,2.283,16.937594,0.01
+Zambia,2022,Non-life,insurer,Adelvis,gross_premium,ZMW,38.6678,2.283,16.937594,0.01
+Zambia,2022,Life,class,"Life, individual and group together",gross_premium,ZMW,1039.7301,61.3859,16.937594,
+Zambia,2022,Life,class,Health (written by life insurers),gross_premium,ZMW,931.4249,54.9916,16.937594,
+Zambia,2022,Life,class,Credit life,gross_premium,ZMW,86.6442,5.1155,16.937594,
+Zambia,2022,Life,class,Funeral assurance,gross_premium,ZMW,64.9831,3.8366,16.937594,
+Zambia,2022,Life,class,"Funds, disability, microinsurance and other",gross_premium,ZMW,43.3221,2.5577,16.937594,
+Zambia,2022,Life,total,Total,gross_premium,ZMW,2166.1045,127.8874,16.937594,
+Zambia,2022,Life,insurer,"Prudential Life (formerly Professional Life, PLAL)",gross_premium,ZMW,606.5093,35.8085,16.937594,0.28
+Zambia,2022,Life,insurer,Sanlam Life (formerly African Life),gross_premium,ZMW,389.8988,23.0197,16.937594,0.18
+Zambia,2022,Life,insurer,Madison Life,gross_premium,ZMW,238.2715,14.0676,16.937594,0.11
+Zambia,2022,Life,insurer,ZSIC Life,gross_premium,ZMW,216.6104,12.7887,16.937594,0.1
+Zambia,2022,Life,insurer,One Life (Metropolitan Life to 2020),gross_premium,ZMW,216.6104,12.7887,16.937594,0.1
+Zambia,2022,Life,insurer,SES (Specialty Emergency Services),gross_premium,ZMW,194.9494,11.5099,16.937594,0.09
+Zambia,2022,Life,insurer,Liberty Life,gross_premium,ZMW,151.6273,8.9521,16.937594,0.07
+Zambia,2022,Life,insurer,Absa Life (formerly Barclays Life; to 2023),gross_premium,ZMW,86.6442,5.1155,16.937594,0.04
+Zambia,2022,Life,insurer,Hollard Life,gross_premium,ZMW,64.9831,3.8366,16.937594,0.03
+Zambia,2023,Non-life,class,Fire and property,gross_premium,ZMW,1965.3853,97.2384,20.212018,
+Zambia,2023,Non-life,class,Motor,gross_premium,ZMW,1713.4128,84.772,20.212018,
+Zambia,2023,Non-life,class,Personal accident,gross_premium,ZMW,352.7615,17.4531,20.212018,
+Zambia,2023,Non-life,class,Other non-life,gross_premium,ZMW,352.7615,17.4531,20.212018,
+Zambia,2023,Non-life,class,Engineering,gross_premium,ZMW,302.367,14.9598,20.212018,
+Zambia,2023,Non-life,class,"Marine, transport and aviation",gross_premium,ZMW,151.1835,7.4799,20.212018,
+Zambia,2023,Non-life,class,Bonds and guarantees,gross_premium,ZMW,100.789,4.9866,20.212018,
+Zambia,2023,Non-life,class,Liability,gross_premium,ZMW,50.3945,2.4933,20.212018,
+Zambia,2023,Non-life,class,Not split by class,gross_premium,ZMW,50.3944,2.4933,20.212018,
+Zambia,2023,Non-life,total,Total,gross_premium,ZMW,5039.4495,249.3294,20.212018,
+Zambia,2023,Non-life,insurer,Professional Insurance (PICZ),gross_premium,ZMW,1552.1505,76.7934,20.212018,0.308
+Zambia,2023,Non-life,insurer,ZSIC General,gross_premium,ZMW,826.4697,40.89,20.212018,0.164
+Zambia,2023,Non-life,insurer,NICO,gross_premium,ZMW,503.945,24.9329,20.212018,0.1
+Zambia,2023,Non-life,insurer,Hollard,gross_premium,ZMW,418.2743,20.6943,20.212018,0.083
+Zambia,2023,Non-life,insurer,Swan General,gross_premium,ZMW,362.8404,17.9517,20.212018,0.072
+Zambia,2023,Non-life,insurer,Madison General,gross_premium,ZMW,297.3275,14.7104,20.212018,0.059
+Zambia,2023,Non-life,insurer,Mayfair,gross_premium,ZMW,226.7752,11.2198,20.212018,0.045
+Zambia,2023,Non-life,insurer,African Pride,gross_premium,ZMW,176.3807,8.7265,20.212018,0.035
+Zambia,2023,Non-life,insurer,Goldman,gross_premium,ZMW,141.1046,6.9812,20.212018,0.028
+Zambia,2023,Non-life,insurer,Savenda,gross_premium,ZMW,95.7495,4.7373,20.212018,0.019
+Zambia,2023,Non-life,insurer,Golden Lotus,gross_premium,ZMW,80.6312,3.9893,20.212018,0.016
+Zambia,2023,Non-life,insurer,Phoenix,gross_premium,ZMW,65.5128,3.2413,20.212018,0.013
+Zambia,2023,Non-life,insurer,A-Plus,gross_premium,ZMW,50.3945,2.4933,20.212018,0.01
+Zambia,2023,Non-life,insurer,Advantage,gross_premium,ZMW,45.355,2.244,20.212018,0.009
+Zambia,2023,Non-life,insurer,General Alliance,gross_premium,ZMW,40.3156,1.9946,20.212018,0.008
+Zambia,2023,Non-life,insurer,Discover,gross_premium,ZMW,40.3156,1.9946,20.212018,0.008
+Zambia,2023,Non-life,insurer,African Grey,gross_premium,ZMW,35.2761,1.7453,20.212018,0.007
+Zambia,2023,Non-life,insurer,Adelvis,gross_premium,ZMW,20.1578,0.9973,20.212018,0.004
+Zambia,2023,Non-life,insurer,Innovate,gross_premium,ZMW,20.1578,0.9973,20.212018,0.004
+Zambia,2023,Non-life,insurer,Klapton,gross_premium,ZMW,15.1183,0.748,20.212018,0.003
+Zambia,2023,Non-life,insurer,Veritas,gross_premium,ZMW,15.1183,0.748,20.212018,0.003
+Zambia,2023,Non-life,insurer,Indigo,gross_premium,ZMW,10.0789,0.4987,20.212018,0.002
+Zambia,2023,Life,class,"Life, individual and group together",gross_premium,ZMW,1378.425,68.1983,20.212018,
+Zambia,2023,Life,class,Health (written by life insurers),gross_premium,ZMW,1170.3609,57.9042,20.212018,
+Zambia,2023,Life,class,"Funds, disability, microinsurance and other",gross_premium,ZMW,52.016,2.5735,20.212018,
+Zambia,2023,Life,total,Total,gross_premium,ZMW,2600.8019,128.676,20.212018,
+Zambia,2023,Life,insurer,"Prudential Life (formerly Professional Life, PLAL)",gross_premium,ZMW,728.2245,36.0293,20.212018,0.28
+Zambia,2023,Life,insurer,Sanlam Life (formerly African Life),gross_premium,ZMW,395.3219,19.5588,20.212018,0.152
+Zambia,2023,Life,insurer,Madison Life,gross_premium,ZMW,296.4914,14.6691,20.212018,0.114
+Zambia,2023,Life,insurer,One Life (Metropolitan Life to 2020),gross_premium,ZMW,275.685,13.6397,20.212018,0.106
+Zambia,2023,Life,insurer,SES (Specialty Emergency Services),gross_premium,ZMW,262.681,12.9963,20.212018,0.101
+Zambia,2023,Life,insurer,ZSIC Life,gross_premium,ZMW,254.8786,12.6103,20.212018,0.098
+Zambia,2023,Life,insurer,Liberty Life,gross_premium,ZMW,200.2617,9.9081,20.212018,0.077
+Zambia,2023,Life,insurer,Absa Life (formerly Barclays Life; to 2023),gross_premium,ZMW,96.2297,4.761,20.212018,0.037
+Zambia,2023,Life,insurer,Hollard Life,gross_premium,ZMW,91.0281,4.5037,20.212018,0.035
+Zambia,2023,Life,insurer,Best Life,gross_premium,ZMW,5.2016,0.2574,20.212018,0.002
+Zambia,2024,Non-life,total,Total,gross_premium,ZMW,6486.2702,247.8853,26.166418,
+Zambia,2024,Non-life,insurer,Professional Insurance (PICZ),gross_premium,ZMW,1803.1831,68.9121,26.166418,0.278
+Zambia,2024,Non-life,insurer,ZSIC General,gross_premium,ZMW,927.5366,35.4476,26.166418,0.143
+Zambia,2024,Non-life,insurer,NICO,gross_premium,ZMW,791.325,30.242,26.166418,0.122
+Zambia,2024,Non-life,insurer,Hollard,gross_premium,ZMW,518.9016,19.8308,26.166418,0.08
+Zambia,2024,Non-life,insurer,Swan General,gross_premium,ZMW,460.5252,17.5999,26.166418,0.071
+Zambia,2024,Non-life,insurer,Madison General,gross_premium,ZMW,428.0938,16.3604,26.166418,0.066
+Zambia,2024,Non-life,insurer,Goldman,gross_premium,ZMW,356.7449,13.6337,26.166418,0.055
+Zambia,2024,Non-life,insurer,Mayfair,gross_premium,ZMW,324.3135,12.3943,26.166418,0.05
+Zambia,2024,Non-life,insurer,African Pride,gross_premium,ZMW,207.5606,7.9323,26.166418,0.032
+Zambia,2024,Life,total,Total,gross_premium,ZMW,3130.2259,119.6276,26.166418,
+Zambia,2024,Life,insurer,"Prudential Life (formerly Professional Life, PLAL)",gross_premium,ZMW,863.9423,33.0172,26.166418,0.276
+Zambia,2024,Life,insurer,Sanlam Life (formerly African Life),gross_premium,ZMW,532.1384,20.3367,26.166418,0.17
+Zambia,2024,Life,insurer,SES (Specialty Emergency Services),gross_premium,ZMW,353.7155,13.5179,26.166418,0.113
+Zambia,2024,Life,insurer,Madison Life,gross_premium,ZMW,350.5853,13.3983,26.166418,0.112
+Zambia,2024,Life,insurer,One Life (Metropolitan Life to 2020),gross_premium,ZMW,281.7203,10.7665,26.166418,0.09
+Zambia,2024,Life,insurer,ZSIC Life,gross_premium,ZMW,269.1994,10.288,26.166418,0.086
+Zambia,2024,Life,insurer,Liberty Life,gross_premium,ZMW,247.2878,9.4506,26.166418,0.079
+Zambia,2025,Non-life,class,Fire and property,insurance_revenue,ZMW,2285.6064,90.4271,25.275689,
+Zambia,2025,Non-life,class,Motor,insurance_revenue,ZMW,1765.8475,69.8635,25.275689,
+Zambia,2025,Non-life,class,"Marine, transport and aviation",insurance_revenue,ZMW,1026.1906,40.5999,25.275689,
+Zambia,2025,Non-life,class,Other non-life,insurance_revenue,ZMW,693.0119,27.4181,25.275689,
+Zambia,2025,Non-life,class,Personal accident,insurance_revenue,ZMW,453.1231,17.9272,25.275689,
+Zambia,2025,Non-life,class,Engineering,insurance_revenue,ZMW,313.1881,12.3909,25.275689,
+Zambia,2025,Non-life,class,Bonds and guarantees,insurance_revenue,ZMW,113.2808,4.4818,25.275689,
+Zambia,2025,Non-life,class,Liability,insurance_revenue,ZMW,13.3272,0.5273,25.275689,
+Zambia,2025,Non-life,total,Total,insurance_revenue,ZMW,6663.5756,263.6358,25.275689,
+Zambia,2025,Non-life,insurer,Professional Insurance (PICZ),gross_premium,ZMW,1846.4226,73.0513,25.275689,0.27
+Zambia,2025,Non-life,insurer,ZSIC General,gross_premium,ZMW,889.0183,35.1729,25.275689,0.13
+Zambia,2025,Non-life,insurer,NICO,gross_premium,ZMW,752.2462,29.7616,25.275689,0.11
+Zambia,2025,Non-life,insurer,Hollard,gross_premium,ZMW,615.4742,24.3504,25.275689,0.09
+Zambia,2025,Non-life,insurer,Goldman,gross_premium,ZMW,547.0882,21.6448,25.275689,0.08
+Zambia,2025,Non-life,insurer,Madison General,gross_premium,ZMW,410.3161,16.2336,25.275689,0.06
+Zambia,2025,Non-life,insurer,Swan General,gross_premium,ZMW,341.9301,13.528,25.275689,0.05
+Zambia,2025,Non-life,insurer,Mayfair,gross_premium,ZMW,341.9301,13.528,25.275689,0.05
+Zambia,2025,Non-life,insurer,African Pride,gross_premium,ZMW,205.1581,8.1168,25.275689,0.03
+Zambia,2025,Life,class,"Life, individual and group together",insurance_revenue,ZMW,1586.7467,62.7776,25.275689,
+Zambia,2025,Life,class,Health (written by life insurers),insurance_revenue,ZMW,881.5259,34.8764,25.275689,
+Zambia,2025,Life,class,Annuities,insurance_revenue,ZMW,235.0736,9.3004,25.275689,
+Zambia,2025,Life,class,Investment and savings,insurance_revenue,ZMW,235.0736,9.3004,25.275689,
+Zambia,2025,Life,total,Total,insurance_revenue,ZMW,2938.4198,116.2548,25.275689,
+Zambia,2025,Life,insurer,"Prudential Life (formerly Professional Life, PLAL)",gross_premium,ZMW,1012.9363,40.0755,25.275689,0.28
+Zambia,2025,Life,insurer,Sanlam Life (formerly African Life),gross_premium,ZMW,542.6444,21.469,25.275689,0.15
+Zambia,2025,Life,insurer,Madison Life,gross_premium,ZMW,434.1155,17.1752,25.275689,0.12
+Zambia,2025,Life,insurer,SES (Specialty Emergency Services),gross_premium,ZMW,397.9392,15.744,25.275689,0.11
+Zambia,2025,Life,insurer,One Life (Metropolitan Life to 2020),gross_premium,ZMW,397.9392,15.744,25.275689,0.11
+Zambia,2025,Life,insurer,ZSIC Life,gross_premium,ZMW,289.4104,11.4501,25.275689,0.08
+Zambia,2025,Life,insurer,Liberty Life,gross_premium,ZMW,289.4104,11.4501,25.275689,0.08
+Zambia,2025,Life,insurer,Hollard Life,gross_premium,ZMW,217.0578,8.5876,25.275689,0.06
+Zambia,2025,Life,insurer,Best Life,gross_premium,ZMW,36.1763,1.4313,25.275689,0.01

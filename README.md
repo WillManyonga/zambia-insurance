@@ -4,6 +4,8 @@ Zambia's life and non-life insurance market, from the reports of the Pensions an
 
 **Explorer:** https://claude.ai/artifact/N2TGo62sk7RR5eWZbUawJv
 
+**Country profile:** [COUNTRY_PROFILE.md](COUNTRY_PROFILE.md) has the main indicators, premium by class and every insurer's premium for the latest two years, in local currency and US dollars. The explorer's Country profile page shows the same for every year, and `data/processed/country_profile.csv` holds the table. Rebuild with `python tools/country_profile.py`.
+
 ## What is here
 
 PIA's annual reports hold market income statements and balance sheets for general and long-term insurance, and pie charts of insurers' market shares and of premium by class. The quarterly insurance reports continue the same figures, unaudited, to September 2026.
